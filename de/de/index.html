@@ -27,19 +27,33 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 
 /* Переключатель языков */
 .lang-switch {
-  position: fixed; top: 1.5rem; right: 1.5rem; z-index: 100;
-  display: flex; gap: .6rem;
+  position: fixed;
+  top: 1.2rem;
+  right: 1.2rem;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .4rem;
+  max-width: 220px;
   font-family: 'Orbitron', sans-serif;
-  font-size: .7rem; letter-spacing: .15em; text-transform: uppercase;
+  font-size: .62rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 .lang-switch a {
-  color: var(--text-muted); text-decoration: none;
-  padding: .35rem .6rem; border: 1px solid transparent; border-radius: 3px;
-  transition: all .3s ease; background: rgba(10,14,39,.6); backdrop-filter: blur(4px);
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: .3rem .5rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  transition: all .3s ease;
+  background: rgba(10,14,39,.7);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
 }
 .lang-switch a:hover { color:#fff; border-color: var(--gold); }
 .lang-switch a.active { color: var(--gold); border-color: var(--gold); }
-
 .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
 .hero-content { animation:fadeInUp 1s ease-out; }
 .hero h1 { font-family:'Cinzel',serif; font-size:clamp(3rem,8vw,6rem); background:linear-gradient(135deg,var(--gold),var(--purple) 50%,var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:1rem; letter-spacing:.05em; }
