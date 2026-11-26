@@ -19,15 +19,30 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 .star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
 @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
   .lang-switch {
-  position: fixed; top: 1.5rem; right: 1.5rem; z-index: 100;
-  display: flex; gap: .6rem;
+  position: fixed;
+  top: 1.2rem;
+  right: 1.2rem;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .4rem;
+  max-width: 220px;
   font-family: 'Orbitron', sans-serif;
-  font-size: .7rem; letter-spacing: .15em; text-transform: uppercase;
+  font-size: .62rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 .lang-switch a {
-  color: var(--text-muted); text-decoration: none;
-  padding: .35rem .6rem; border: 1px solid transparent; border-radius: 3px;
-  transition: all .3s ease; background: rgba(10,14,39,.6); backdrop-filter: blur(4px);
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: .3rem .5rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  transition: all .3s ease;
+  background: rgba(10,14,39,.7);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
 }
 .lang-switch a:hover { color:#fff; border-color: var(--gold); }
 .lang-switch a.active { color: var(--gold); border-color: var(--gold); }
