@@ -1,1 +1,48 @@
+{
+  "hero_title": "Glen Marso",
+  "hero_tagline": "A BOUTIQUE OF WORKS",
+  "hero_subtitle": "Poetry, prose, music, and visual artifacts at the intersection of fantasy and reality",
+  "hero_button": "Explore the Universe",
 
+  "about_title": "About the Author",
+  "about_text_1": "Glen Marso is a poet and world-builder working at the crossroads of literary tradition and grunge eclecticism. His works are a journey through the layers of reality, where classical verse meets experimental digressions, and existential depth meets irony and protest.",
+  "about_quote": "Creativity is not an escape from reality, but a way to create a new one where you can breathe freely.",
+  "about_text_2": "Every book, every art object, every musical composition is an invitation into a unique universe where fantasy becomes a mirror, and creativity becomes a way of knowing oneself and the world.",
+
+  "works_title": "Works",
+  "works": [
+    {
+      "type": "book",
+      "title": "Leonardo",
+      "description": "A romantic novella on the boundaries of genius and the power of feeling. The electronic version is available on all major platforms.",
+      "quote": "We paint not what we see, but what we cannot forget. Even if it costs us our sanity.",
+      "price": "Electronic edition",
+      "link": "https://www.litres.ru/chitatel/demarso-glen/",
+      "image": "images/leonardo-cover.png"
+    },
+    {
+      "type": "art",
+      "title": "Tapestry «Time»",
+      "description": "Handmade, limited series. Natural cotton, acrylic inks.",
+      "price": "8000 ₽",
+      "link": "#"
+    },
+    {
+      "type": "music",
+      "title": "Soundtrack «Cosmos»",
+      "description": "Atmospheric album. FLAC + MP3. Sounds of emptiness and stellar wind.",
+      "price": "500 ₽",
+      "link": "#"
+    }
+  ],
+
+  "club_title": "A Club of Interests",
+  "club_description": "A closed community for those who value fantasy, creativity, and deep meaning. Join the club of Glen Marso's universe lovers.",
+  "club_button": "Learn More",
+
+  "contact_title": "Contact",
+  "contact_text": "The full version of the boutique with shop and club is coming soon. Stay tuned and join the community.",
+  "email": "contact@glenmarso.com",
+  "telegram": "https://t.me/ваш_канал",
+  "footer_note": "A boutique of works and a club of fantasy lovers"
+}
