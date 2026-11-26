@@ -18,6 +18,19 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 .stars { position:fixed; inset:0; pointer-events:none; z-index:0; }
 .star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
 @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
+  .lang-switch {
+  position: fixed; top: 1.5rem; right: 1.5rem; z-index: 100;
+  display: flex; gap: .6rem;
+  font-family: 'Orbitron', sans-serif;
+  font-size: .7rem; letter-spacing: .15em; text-transform: uppercase;
+}
+.lang-switch a {
+  color: var(--text-muted); text-decoration: none;
+  padding: .35rem .6rem; border: 1px solid transparent; border-radius: 3px;
+  transition: all .3s ease; background: rgba(10,14,39,.6); backdrop-filter: blur(4px);
+}
+.lang-switch a:hover { color:#fff; border-color: var(--gold); }
+.lang-switch a.active { color: var(--gold); border-color: var(--gold); }
 .container { max-width:1200px; margin:0 auto; padding:0 20px; position:relative; z-index:1; }
 .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
 .hero-content { animation:fadeInUp 1s ease-out; }
@@ -51,6 +64,10 @@ footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55
 </style>
 </head>
 <body>
+  <nav class="lang-switch" aria-label="Язык">
+  <a href="/" class="active">RUS</a>
+  <a href="/en/">ENG</a>
+</nav>
 <div class="stars" id="stars"></div>
 
 <section class="hero">
