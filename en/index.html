@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Glen Marso — A Boutique of Works</title>
+  <!-- Критические стили для переключателя языков -->
+<style>
+.lang-switch { position:fixed; top:1rem; right:1rem; z-index:100; display:flex; flex-wrap:nowrap; align-items:center; gap:0.3rem; font-family:'Orbitron',sans-serif; font-size:0.55rem; letter-spacing:0.05em; text-transform:uppercase; }
+.lang-switch a { color:#a0a0b0; text-decoration:none; padding:0.25rem 0.4rem; border:1px solid transparent; border-radius:2px; transition:all 0.3s ease; background:rgba(10,14,39,0.85); backdrop-filter:blur(4px); white-space:nowrap; }
+.lang-switch a:hover { color:#fff; border-color:#d4af37; }
+.lang-switch a.active { color:#d4af37; border-color:#d4af37; background:rgba(212,175,55,0.1); }
+</style>
 <meta name="description" content="Author's boutique of books, music, and art by Glen Marso. A club of fantasy and creativity lovers.">
 
 <!-- hreflang для SEO -->
@@ -29,44 +36,6 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 .container { max-width:1200px; margin:0 auto; padding:0 20px; position:relative; z-index:1; }
 
 /* Переключатель языков */
-.lang-switch {
-  position: fixed;
-  top: 1rem;
-  right: 1rem;
-  z-index: 100;
-  display: flex;
-  flex-wrap: nowrap; /* Запрещаем перенос на новую строку */
-  align-items: center;
-  gap: 0.3rem;
-  font-family: 'Orbitron', sans-serif;
-  font-size: 0.55rem; /* Чуть меньше шрифт, чтобы всё влезло */
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.lang-switch a {
-  color: var(--text-muted);
-  text-decoration: none;
-  padding: 0.25rem 0.4rem;
-  border: 1px solid transparent;
-  border-radius: 2px;
-  transition: all 0.3s ease;
-  background: rgba(10, 14, 39, 0.85);
-  backdrop-filter: blur(4px);
-  white-space: nowrap;
-}
-
-.lang-switch a:hover { 
-  color: #fff; 
-  border-color: var(--gold); 
-}
-
-.lang-switch a.active { 
-  color: var(--gold); 
-  border-color: var(--gold); 
-  background: rgba(212, 175, 55, 0.1);
-}
-
 .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
 .hero-content { animation:fadeInUp 1s ease-out; }
 .hero h1 { font-family:'Cinzel',serif; font-size:clamp(3rem,8vw,6rem); background:linear-gradient(135deg,var(--gold),var(--purple) 50%,var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:1rem; letter-spacing:.05em; }
