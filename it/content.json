@@ -1,0 +1,48 @@
+{
+  "hero_title": "Glen Marso",
+  "hero_tagline": "UNA BOUTIQUE DELLE OPERE",
+  "hero_subtitle": "Poesia, prosa, musica e manufatti visivi all'incrocio tra fantasia e realtà",
+  "hero_button": "Esplorare l'Universo",
+
+  "about_title": "Sull'autore",
+  "about_text_1": "Glen Marso è un poeta e costruttore di mondi, che opera all'incrocio tra tradizione letteraria ed eclettismo grunge. Le sue opere sono un viaggio attraverso gli strati della realtà, dove la versificazione classica incontra le digressioni sperimentali, e la profondità esistenziale convive con l'ironia e la rivolta.",
+  "about_quote": "La creazione non è una fuga dalla realtà, ma un modo per inventarne una nuova in cui si possa respirare a pieni polmoni.",
+  "about_text_2": "Ogni libro, ogni oggetto d'arte, ogni composizione musicale è un invito in un universo singolare, dove la fantasia diventa specchio, e la creatività, un cammino per conoscere se stessi e il mondo.",
+
+  "works_title": "Opere",
+  "works": [
+    {
+      "type": "book",
+      "title": "Leonardo",
+      "description": "Una novella romantica sui confini del genio e la potenza del sentimento. La versione elettronica è disponibile su tutte le principali piattaforme.",
+      "quote": "Non dipingiamo ciò che vediamo, ma ciò che non possiamo dimenticare. Anche a costo della ragione.",
+      "price": "Edizione elettronica",
+      "link": "https://www.litres.ru/chitatel/demarso-glen/",
+      "image": "images/leonardo-cover.png"
+    },
+    {
+      "type": "art",
+      "title": "Arazzo «Tempo»",
+      "description": "Fatto a mano, serie limitata. Cotone naturale, inchiostri acrilici.",
+      "price": "8000 ₽",
+      "link": "#"
+    },
+    {
+      "type": "music",
+      "title": "Colonna sonora «Cosmo»",
+      "description": "Album atmosferico. FLAC + MP3. Suoni del vuoto e del vento stellare.",
+      "price": "500 ₽",
+      "link": "#"
+    }
+  ],
+
+  "club_title": "Un Circolo di Iniziati",
+  "club_description": "Una comunità chiusa per coloro che amano il fantastico, la creatività e il senso profondo. Unitevi al circolo degli appassionati dell'universo di Glen Marso.",
+  "club_button": "Scopri di più",
+
+  "contact_title": "Contatti",
+  "contact_text": "La versione completa della boutique, con negozio e circolo, aprirà presto. Restate sintonizzati e unitevi alla comunità.",
+  "email": "contact@glenmarso.com",
+  "telegram": "https://t.me/ваш_канал",
+  "footer_note": "Una boutique delle opere e un circolo di amanti del fantastico"
+}
