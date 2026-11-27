@@ -1,1 +1,206 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glen Marso — Eine Boutique der Werke</title>
+<meta name="description" content="Autorenboutique für Bücher, Musik und Kunst von Glen Marso. Ein Club für Liebhaber von Fantasie und Kreativität.">
+
+<!-- hreflang для SEO -->
+<link rel="alternate" hreflang="ru" href="https://glenmarso.com/" />
+<link rel="alternate" hreflang="en" href="https://glenmarso.com/en/" />
+<link rel="alternate" hreflang="de" href="https://glenmarso.com/de/" />
+<link rel="alternate" hreflang="x-default" href="https://glenmarso.com/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+:root { --bg-deep:#0a0e27; --gold:#d4af37; --purple:#6b4ee6; --cyan:#00ced1; --text-light:#fff; --text-muted:#a0a0b0; }
+body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--text-light); line-height:1.6; overflow-x:hidden; }
+.stars { position:fixed; inset:0; pointer-events:none; z-index:0; }
+.star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
+@keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
+.container { max-width:1200px; margin:0 auto; padding:0 20px; position:relative; z-index:1; }
+
+/* Переключатель языков */
+.lang-switch {
+  position: fixed; top: 1.5rem; right: 1.5rem; z-index: 100;
+  display: flex; gap: .6rem;
+  font-family: 'Orbitron', sans-serif;
+  font-size: .7rem; letter-spacing: .15em; text-transform: uppercase;
+}
+.lang-switch a {
+  color: var(--text-muted); text-decoration: none;
+  padding: .35rem .6rem; border: 1px solid transparent; border-radius: 3px;
+  transition: all .3s ease; background: rgba(10,14,39,.6); backdrop-filter: blur(4px);
+}
+.lang-switch a:hover { color:#fff; border-color: var(--gold); }
+.lang-switch a.active { color: var(--gold); border-color: var(--gold); }
+
+.hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
+.hero-content { animation:fadeInUp 1s ease-out; }
+.hero h1 { font-family:'Cinzel',serif; font-size:clamp(3rem,8vw,6rem); background:linear-gradient(135deg,var(--gold),var(--purple) 50%,var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:1rem; letter-spacing:.05em; }
+.tagline { font-family:'Orbitron',sans-serif; font-size:clamp(1rem,2.5vw,1.5rem); color:var(--text-muted); margin-bottom:2rem; letter-spacing:.1em; }
+.subtitle { font-size:clamp(1.1rem,2vw,1.3rem); max-width:600px; margin:0 auto 3rem; font-weight:300; line-height:1.8; }
+.cta-button { display:inline-block; padding:1rem 2.5rem; background:linear-gradient(135deg,var(--purple),var(--cyan)); color:#fff; text-decoration:none; border-radius:50px; font-weight:600; font-size:1.1rem; transition:.3s; box-shadow:0 4px 20px rgba(107,78,230,.4); }
+.cta-button:hover { transform:translateY(-3px); box-shadow:0 6px 30px rgba(107,78,230,.6); }
+section { padding:6rem 0; position:relative; }
+.section-title { font-family:'Cinzel',serif; font-size:clamp(2rem,5vw,3rem); text-align:center; margin-bottom:3rem; color:var(--gold); }
+.about { background:linear-gradient(180deg,transparent,rgba(26,26,46,.5)); }
+.about-content { max-width:800px; margin:0 auto; text-align:center; }
+.about-text { font-size:1.2rem; line-height:1.9; margin-bottom:2rem; }
+.about-quote { font-family:'Cinzel',serif; font-style:italic; font-size:1.4rem; color:var(--cyan); border-left:3px solid var(--gold); padding-left:2rem; margin:3rem auto; text-align:left; max-width:600px; }
+.works-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; margin-top:3rem; }
+.work-card { background:rgba(26,26,46,.6); border:1px solid rgba(212,175,55,.2); border-radius:15px; padding:2rem; transition:.3s; position:relative; overflow:hidden; }
+.work-card:hover { transform:translateY(-5px); border-color:var(--gold); box-shadow:0 10px 40px rgba(212,175,55,.2); }
+.work-icon { font-size:3rem; margin-bottom:1rem; }
+.work-card h3 { font-family:'Cinzel',serif; font-size:1.5rem; color:var(--gold); margin-bottom:1rem; }
+.work-card p { color:var(--text-muted); line-height:1.7; margin-bottom:1rem; }
+.work-quote { font-family:'Cinzel',serif; font-style:italic; color:var(--cyan); font-size:0.95rem; margin:1rem 0; padding-left:1rem; border-left:2px solid var(--gold); opacity:0.9; line-height:1.5; }
+.work-price { display:inline-block; padding:.5rem 1rem; background:rgba(212,175,55,.2); border:1px solid var(--gold); border-radius:20px; color:var(--gold); font-weight:600; margin-top:.5rem; }
+.work-link { display:inline-block; margin-top:1rem; color:var(--cyan); text-decoration:none; font-weight:600; transition:.3s; }
+.work-link:hover { color:var(--gold); }
+.club { background:linear-gradient(180deg,rgba(26,26,46,.5),transparent); text-align:center; }
+.club-content { max-width:700px; margin:0 auto; }
+.club-description { font-size:1.2rem; line-height:1.8; margin-bottom:2rem; }
+.contact { text-align:center; padding:4rem 0; }
+.social-links { display:flex; justify-content:center; gap:2rem; margin:2rem 0; flex-wrap:wrap; }
+.social-link { padding:.8rem 1.5rem; background:rgba(26,26,46,.8); border:1px solid var(--gold); border-radius:50px; color:var(--text-light); text-decoration:none; transition:.3s; }
+.social-link:hover { background:var(--gold); color:var(--bg-deep); transform:translateY(-2px); }
+footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55,.2); color:var(--text-muted); }
+@keyframes fadeInUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+@media (max-width:768px){ section{padding:4rem 0} .works-grid{grid-template-columns:1fr} .social-links{flex-direction:column;align-items:center} .lang-switch{top:1rem;right:1rem;font-size:.6rem;} }
+</style>
+</head>
+<body>
+
+<!-- Переключатель языков -->
+<nav class="lang-switch" aria-label="Sprache">
+  <a href="/">RUS</a>
+  <a href="/en/">ENG</a>
+  <a href="/de/" class="active">DEU</a>
+</nav>
+
+<div class="stars" id="stars"></div>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1 data-c="hero_title">Glen Marso</h1>
+    <p class="tagline" data-c="hero_tagline">EINE BOUTIQUE DER WERKE</p>
+    <p class="subtitle" data-c="hero_subtitle"></p>
+    <a href="#works" class="cta-button" data-c="hero_button">Das Universum erkunden</a>
+  </div>
+</section>
+
+<section class="about">
+  <div class="container">
+    <h2 class="section-title" data-c="about_title">Über den Autor</h2>
+    <div class="about-content">
+      <p class="about-text" data-c="about_text_1"></p>
+      <blockquote class="about-quote" data-c="about_quote"></blockquote>
+      <p class="about-text" data-c="about_text_2"></p>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="container">
+    <h2 class="section-title" data-c="works_title">Werke</h2>
+    <div class="works-grid" id="works-grid"></div>
+  </div>
+</section>
+
+<section class="club">
+  <div class="container">
+    <h2 class="section-title" data-c="club_title">Ein Club der Gleichgesinnten</h2>
+    <div class="club-content">
+      <p class="club-description" data-c="club_description"></p>
+      <a href="#contact" class="cta-button" data-c="club_button">Mehr erfahren</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title" data-c="contact_title">Kontakt</h2>
+    <p style="font-size:1.2rem;margin-bottom:2rem" data-c="contact_text"></p>
+    <div class="social-links">
+      <a class="social-link" id="mail" href="#">✉️ E-Mail</a>
+      <a class="social-link" id="tg" href="#">📖 Telegram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Glen Marso. Alle Rechte vorbehalten.</p>
+    <p style="margin-top:.5rem;font-size:.9rem" data-c="footer_note"></p>
+  </div>
+</footer>
+
+<script>
+const icons = { book: '📚', art: '🎨', music: '🎵' };
+
+fetch('content.json?v=' + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    document.querySelectorAll('[data-c]').forEach(el => {
+      const key = el.getAttribute('data-c');
+      if (data[key]) el.textContent = data[key];
+    });
+
+    if (data.works && data.works.length > 0) {
+      const grid = document.getElementById('works-grid');
+      data.works.forEach(work => {
+        const card = document.createElement('div');
+        card.className = 'work-card';
+
+        let imageHTML = '';
+        if (work.image) {
+          imageHTML = `<img src="/${work.image}" alt="${work.title}" style="width:100%; border-radius:10px; margin-bottom:1rem; object-fit: cover;">`;
+        }
+
+        let quoteHTML = '';
+        if (work.quote) {
+          quoteHTML = `<div class="work-quote">«${work.quote}»</div>`;
+        }
+
+        card.innerHTML = `
+          ${imageHTML}
+          <div class="work-icon">${icons[work.type] || '✨'}</div>
+          <h3>${work.title}</h3>
+          <p>${work.description}</p>
+          ${quoteHTML}
+          ${work.price ? `<div class="work-price">${work.price}</div>` : ''}
+          ${work.link && work.link !== '#' ? `<a href="${work.link}" class="work-link" target="_blank">Kaufen / Lesen →</a>` : ''}
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    if (data.email) document.getElementById('mail').href = 'mailto:' + data.email;
+    if (data.telegram) document.getElementById('tg').href = data.telegram;
+  })
+  .catch(e => console.warn('content.json konnte nicht geladen werden', e));
+
+const box = document.getElementById('stars');
+for (let i = 0; i < 150; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const size = Math.random() * 3 + 1;
+  s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+  box.appendChild(s);
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+</script>
+</body>
+</html>
