@@ -480,22 +480,12 @@ function injectZeroWidthSpaces() {
   const textNodes = document.querySelectorAll('.text-body p, .text-body .dialogue, .text-body .quote-inline');
   textNodes.forEach(node => {
     let text = node.innerHTML;
-    // Вставляем \u200B после каждой 3-й буквы в случайных местах
-    let result = '';
-    let counter = 0;
-    for (let i = 0; i < text.length; i++) {
-      result += text[i];
-      if (text[i] !== '<' && text[i] !== '>' && text[i] !== '&' && text[i] !== ' ') {
-        counter++;
-        if (counter % 3 === 0 && Math.random() > 0.7) {
-          result += '\u200B';
-        }
-      }
-    }
+    // Вставляем \u200B только после пробелов (между словами)
+    let result = text.replace(/(\s)/g, '$1\u200B');
     node.innerHTML = result;
   });
 }
-// injectZeroWidthSpaces();
+injectZeroWidthSpaces();
 
 // 6. Невидимый копирайт при копировании (если кто-то обойдёт защиту)
 document.addEventListener('copy', e => {
