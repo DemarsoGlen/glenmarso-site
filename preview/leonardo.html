@@ -184,12 +184,13 @@
 
   /* Основной текст */
   .text-body p {
-    font-size:1.2rem;
-    margin-bottom:1.3rem;
-    text-align:justify;
-    hyphens:auto;
-    -webkit-hyphens:auto;
-  }
+  font-size:1.2rem;
+  margin-bottom:1.3rem;
+  text-align:justify;
+  hyphens:none;
+  -webkit-hyphens:none;
+  word-break:keep-all;
+}
   .text-body p:first-of-type::first-letter {
     font-size:4.5rem;
     float:left;
