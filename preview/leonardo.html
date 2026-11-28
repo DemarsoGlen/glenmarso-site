@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Леонардо — ознакомительный фрагмент | Glen Marso</title>
+<meta name="description" content="Ознакомительный фрагмент романтической новеллы «Леонардо» Глена Марсо.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --bg:#0a0e27;
+    --text:#e8e8f0;
+    --text-muted:#a0a0b0;
+    --gold:#d4af37;
+    --purple:#6b4ee6;
+    --cyan:#00ced1;
+  }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:'Cormorant Garamond', serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.8;
+    min-height:100vh;
+    overflow-x:hidden;
+    /* ЗАЩИТА: запрет выделения */
+    -webkit-user-select:none;
+    -moz-user-select:none;
+    -ms-user-select:none;
+    user-select:none;
+    -webkit-touch-callout:none;
+  }
+
+  /* Звёзды фона */
+  .stars { position:fixed; inset:0; pointer-events:none; z-index:0; }
+  .star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
+  @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+  /* ВОДЯНОЙ ЗНАК — полупрозрачный паттерн поверх текста */
+  .watermark {
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:50;
+    overflow:hidden;
+    opacity:0.04;
+  }
+  .watermark::before {
+    content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;
+    top:0; left:0; right:0; bottom:0;
+    font-family:'Orbitron', sans-serif;
+    font-size:14px;
+    letter-spacing:8px;
+    line-height:3;
+    color:#fff;
+    transform:rotate(-15deg) scale(1.5);
+    white-space:pre-wrap;
+    word-break:break-all;
+  }
+
+  /* Навигация */
+  .top-bar {
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(10,14,39,0.95);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(212,175,55,0.2);
+    padding:1rem 2rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:1rem;
+  }
+  .top-bar .back {
+    font-family:'Orbitron', sans-serif;
+    font-size:0.75rem;
+    letter-spacing:0.15em;
+    color:var(--gold);
+    text-decoration:none;
+    text-transform:uppercase;
+    transition:color 0.3s;
+  }
+  .top-bar .back:hover { color:var(--cyan); }
+  .top-bar .title {
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-size:1.1rem;
+    color:var(--text-muted);
+  }
+
+  /* Контейнер текста */
+  .reader {
+    position:relative;
+    z-index:10;
+    max-width:720px;
+    margin:0 auto;
+    padding:4rem 2rem 6rem;
+  }
+
+  /* Титульная страница */
+  .title-page {
+    text-align:center;
+    padding:4rem 0 5rem;
+    border-bottom:1px solid rgba(212,175,55,0.3);
+    margin-bottom:3rem;
+  }
+  .title-page h1 {
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    font-size:clamp(3rem,8vw,5rem);
+    color:var(--gold);
+    letter-spacing:0.05em;
+    margin-bottom:1rem;
+  }
+  .title-page .subtitle {
+    font-style:italic;
+    font-size:clamp(1.2rem,2.5vw,1.6rem);
+    color:var(--text-muted);
+    margin-bottom:2rem;
+  }
+  .title-page .author {
+    font-family:'Orbitron', sans-serif;
+    font-size:1rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--text);
+    margin-bottom:0.5rem;
+  }
+  .title-page .meta {
+    font-size:0.95rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+
+  /* Аннотация */
+  .annotation {
+    background:rgba(107,78,230,0.08);
+    border-left:3px solid var(--gold);
+    padding:2rem 2.5rem;
+    margin:3rem 0;
+    font-style:italic;
+    font-size:1.15rem;
+    line-height:1.9;
+    color:var(--text);
+  }
+  .annotation .epigraph {
+    display:block;
+    text-align:right;
+    margin-top:1.5rem;
+    font-size:1.05rem;
+    color:var(--cyan);
+    border-top:1px solid rgba(212,175,55,0.3);
+    padding-top:1rem;
+  }
+
+  /* Заголовки глав */
+  .chapter-label {
+    font-family:'Orbitron', sans-serif;
+    font-size:0.75rem;
+    letter-spacing:0.3em;
+    text-transform:uppercase;
+    color:var(--cyan);
+    text-align:center;
+    margin-bottom:0.5rem;
+  }
+  .chapter-title {
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    font-size:clamp(2rem,5vw,2.8rem);
+    color:var(--gold);
+    text-align:center;
+    margin-bottom:3rem;
+    font-style:italic;
+  }
+
+  /* Основной текст */
+  .text-body p {
+    font-size:1.2rem;
+    margin-bottom:1.3rem;
+    text-align:justify;
+    hyphens:auto;
+    -webkit-hyphens:auto;
+  }
+  .text-body p:first-of-type::first-letter {
+    font-size:4.5rem;
+    float:left;
+    line-height:0.85;
+    padding:0.1rem 0.6rem 0 0;
+    color:var(--gold);
+    font-weight:600;
+  }
+
+  /* Диалоги */
+  .text-body .dialogue {
+    padding-left:1.5rem;
+    border-left:2px solid rgba(212,175,55,0.3);
+    margin:1.5rem 0;
+    font-style:italic;
+  }
+
+  /* Цитаты внутри текста */
+  .text-body .quote-inline {
+    font-style:italic;
+    color:var(--cyan);
+  }
+
+  /* Разделитель */
+  .divider {
+    text-align:center;
+    margin:3rem 0;
+    color:var(--gold);
+    font-size:1.5rem;
+    letter-spacing:1rem;
+    opacity:0.6;
+  }
+
+  /* Обрыв на клиффхэнгере */
+  .cliffhanger {
+    text-align:center;
+    padding:3rem 2rem;
+    margin-top:3rem;
+    border-top:1px solid rgba(212,175,55,0.3);
+    border-bottom:1px solid rgba(212,175,55,0.3);
+  }
+  .cliffhanger p {
+    font-style:italic;
+    font-size:1.3rem;
+    color:var(--text-muted);
+    margin-bottom:2rem;
+  }
+
+  /* Кнопка покупки */
+  .buy-button {
+    display:inline-block;
+    padding:1rem 2.5rem;
+    background:linear-gradient(135deg,var(--purple),var(--cyan));
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-family:'Orbitron', sans-serif;
+    font-size:0.85rem;
+    letter-spacing:0.15em;
+    text-transform:uppercase;
+    font-weight:600;
+    transition:all 0.3s;
+    box-shadow:0 4px 20px rgba(107,78,230,0.4);
+  }
+  .buy-button:hover {
+    transform:translateY(-3px);
+    box-shadow:0 6px 30px rgba(107,78,230,0.6);
+  }
+
+  .platforms {
+    margin-top:1.5rem;
+    font-size:0.9rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+  .platforms a {
+    color:var(--cyan);
+    text-decoration:none;
+    margin:0 0.5rem;
+    transition:color 0.3s;
+  }
+  .platforms a:hover { color:var(--gold); }
+
+  /* Футер превью */
+  .preview-footer {
+    text-align:center;
+    padding:3rem 2rem;
+    margin-top:4rem;
+    border-top:1px solid rgba(212,175,55,0.2);
+    font-size:0.85rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+
+  @media (max-width:600px) {
+    .reader { padding:2rem 1.2rem 4rem; }
+    .annotation { padding:1.5rem; }
+    .text-body p { font-size:1.05rem; }
+    .text-body p:first-of-type::first-letter { font-size:3.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Звёзды фона -->
+<div class="stars" id="stars"></div>
+
+<!-- Водяной знак -->
+<div class="watermark" aria-hidden="true"></div>
+
+<!-- Навигация -->
+<div class="top-bar">
+  <a href="/" class="back">← На главную</a>
+  <span class="title">Ознакомительный фрагмент</span>
+</div>
+
+<div class="reader">
+
+  <!-- Титул -->
+  <div class="title-page">
+    <h1>Леонардо</h1>
+    <div class="subtitle">Романтическая новелла</div>
+    <div class="author">Глен Марсо</div>
+    <div class="meta">Москва · 2026</div>
+  </div>
+
+  <!-- Аннотация -->
+  <div class="annotation">
+    «Леонардо» — книга о том, как любовь становится объясняющим мир откровением, а внимание — самым точным инструментом познания и творчества. Это повествование о том, что всё великое рождается не из усилий воли, а из способности настроиться на нужную частоту. И о том, что даже в самом запутанном лабиринте истории выход находится там, где два сердца начинают биться в унисон.
+    <br><br>
+    Книга требует неспешного чтения. Звучит мягко. И если вы готовы прислушаться, она откроет секрет, который Леонардо знал пятьсот лет назад, но забыл современный мир: всё, что мы ищем, уже внутри нас. Нужно лишь выровнять дыхание и настроиться на частоту прекрасного.
+    <span class="epigraph">«Мы не любим людей. Мы любим звучание, которое они в нас пробуждают. И потом строим вокруг пойманного созвучия собственный мир»</span>
+  </div>
+
+  <!-- ПРОЛОГ -->
+  <div class="chapter-label">Пролог</div>
+  <h2 class="chapter-title">Зал Четырёх Стихий</h2>
+
+  <div class="text-body">
+    <p>Зал Четырёх Стихий — фантастическая реальность! Встречался ли вам когда-нибудь ирреальный феномен в готическом антураже и с озоновой начинкой? Если да, то вы представляете, о чём я пытаюсь сказать, используя взаимоисключающую терминологию. А что ещё остаётся делать, когда хочешь объяснить необъяснимое, передать непередаваемое или поймать неуловимое? К этому архиву вербальная эклектика — самый точный язык описания. Но ни в коем случае не полагайте, что речь идёт о выдумке. Самая что ни на есть «действительная действительность», данная нам в ощущениях. И эта действительность освежает озоном с самого порога.</p>
+
+    <p>— Позвольте, какая свежесть, какой озон! Откуда, в архивах Ватикана? Бред какой-то, — шевельнётся Фома Неверующий в глубинах сознания пытливого читателя.</p>
+
+    <p>Так, мол, и думал — очередная фантастика. Не очередная, дорогой скептик, не очередная, а постоянно длящаяся. И прямо посреди дней наших суетных. В объятиях древнего города, ровесника цивилизации.</p>
+
+    <p>— Вы посетите, — говорю я, — тогда и обменяемся впечатлениями.</p>
+
+    <p>Об атмосфере здешней. О цветах и формах. Об ароматах чего-то неуловимого в осенних нюансах увядающих трав с неприметной примесью запахов старой бумаги, будто последние из людей обитали тут с тысячу лет назад. Но те, которые когда-то были в этих пространствах, оставили следы своих мыслей и их тонкое амбре. И вот оно — настоялось! Как аббатское вино в глиняных бутылках, опечатанных сургучом.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <!-- ГЛАВА 1 -->
+  <div class="chapter-label">Глава первая</div>
+  <h2 class="chapter-title">На пороге в Храм</h2>
+
+  <div class="text-body">
+    <p>АЛЕКС Кальдерон, посещающий это место уже несколько месяцев подряд, поймал себя на мысли, что подсел на эти ароматы и ходит в архив именно за ними, а не за поиском связи Леонардо и Атлантиды.</p>
+
+    <p>— Во всяком случае, они бодрят, как хороший кофе, — думал он про себя. И будоражат фантазию в самых неожиданных направлениях.</p>
+
+    <p>Алекс снял перчатки с тактильных датчиков, потер виски. Нейро-считыватель тих, всегда на той частоте, которую он принял как собственную и давно перестал замечать. На экране — маргиналии из «Кодекса Лестера», чернильные росчерки Леонардо, переведённые алгоритмом в трёхмерную сетку. Каждая линия — вопрос. Каждый пробел — молчание, жаждавшее ответа.</p>
+
+    <p>Всё вроде как всегда, но сегодня в сердце Алекса трепетало едва уловимое предчувствие какого-то закрытого для проникновения сознания события.</p>
+
+    <p>Тревоги не было, ощущения опасности не было, но щекотало под ложечкой, не давало покоя какое-то неясное смятение души, которое никак не поддавалось волевым усилиям и всячески препятствовало сосредоточению на исследовательской работе. Алекс уже намеревался оставить всё и пойти прогуляться до любимой кофейни, где варили потрясающий чёрный мусс, как вдруг.</p>
+
+    <p>— Ты опять пытаешься расшифровать воду, — раздался голос из-за стеллажа.</p>
+
+    <p>Алекс поднял голову. Девушка стояла в полутени, опираясь на край стола с манускриптом. На ней простой чёрный свитер, но глаза… О! Миндалевидные, с изумрудным отливом, будто в них отражалась не лампа, а утренний Тибр.</p>
+
+    <p>— Вода не требует расшифровки, — ответил он, неожиданно для себя улыбаясь. — Она требует медитации.</p>
+
+    <p>Девушка шагнула ближе. Свет настольной лампы выхватил профиль: чёткая линия носа, лёгкая усмешка в уголках губ.</p>
+
+    <p>— Наташа, — протянула она руку. — Розолли. По отцу — итальянка, по матери — из-под Пскова. Учусь в Болонье. Пишу о Петрарке и… кажется, тоже пытаюсь слушать.</p>
+
+    <p>Алекс пожал её ладонь. Кожа тёплая, шелковистая, пальцы — цепкие, явно знавшие, как держать перо или отстукивать бесконечные композиции на клавиатуре.</p>
+
+    <p>— Алекс. Кальдерон. История философии. Пишу о природе творчества. На примере… ну, ты знаешь.</p>
+
+    <p>— Леонардо, — кивнула она. — Тот, кто оставил больше вопросов, чем ответов. И правильно сделал.</p>
+
+    <p>— Чувствую связь его какую-то с Атлантидой. Отсюда и вода.</p>
+
+    <p>Наташа отодвинула стул, села напротив. На её экране тоже светились рукописи, но другие — сонеты, письма, заметки на полях. Рядом лежала раскрытая тетрадь, исписанная от руки. Алекс заметил, как её взгляд скользнул по его интерфейсу, задержался на пульсирующей спирали в углу экрана.</p>
+
+    <p>— Знаешь, — сказала она вдруг, — иногда кажется, что Ватикан не хранит книги. Он хранит мыслеформы. И пока не настроишься — всё остаётся текстом.</p>
+
+    <p>Алекс не ответил. Он уже не думал о кофейне. Машинально надел датчики снова. Система отозвалась мягким гулом. Перед глазами всплыл запрос:</p>
+
+    <p class="dialogue">Синхронизация с соседним узлом?<br>Рекомендуется для восстановления фрагментов 1490–1492 гг.</p>
+
+    <p>Он кивнул. Наташа, не спрашивая, коснулась панели на своём столе. В тот же момент атмосфера изменилась.</p>
+
+    <p>Без звуков. Не резко. Просто воздух стал чуть плотнее, свет — чуть ярче, запахи острее и чётче, а чернильные линии на экране перестали быть статичными. Они обрели ауру жизни и задышали. По спине Алекса пробежал холодок. Не страх. Узнавание. Вихри, углы, заметки о полёте птиц и течении рек сложились в узор, который он уже видел в своих снах. Наташа тихо ахнула.</p>
+
+    <p>— Да скифы мы, с раскосыми и жадными очами… — прошептала она, смеясь. — Прости. Блок. Не удержалась.</p>
+
+    <p>Алекс улыбнулся. Он знал эти строки наизусть. Но сейчас они звучали не как цитата. Как код.</p>
+
+    <p>— Блок, видимо, чувствовал. Взгляд — не оптика, память души, — сказал он мягко. — Платон писал: «Пчела, прилетевшая в сад Муз, пьёт нектар стихов не для себя, а для улья». Ты так же цитируешь — не памятью, а жаждой улья. Леонардо так же смотрел. Не на объект. На связь.</p>
+
+    <p>Наташа не ответила. Она глядела на экран, где линии сплелись в подобие глаза. Или водоворота. Или карты, у которой нет берегов.</p>
+
+    <p>А Алекс, кажется, стал догадываться, с чем связаны странные предчувствия нынешнего утра в архиве.</p>
+
+    <p>— Зеленоглазый вдохновитель, — улыбнулся он про себя, не меняя внешнего выражения лица. Ему почему-то вспомнились слова Петрарки:</p>
+
+    <p class="quote-inline">Я видел на земле ангельские обычаи<br>И небесные красоты,<br>Которые помнятся мне и радуют, и пугают,<br>Всё остальное кажется тенью, сном, дымкой.</p>
+
+    <p>За окном, за толстыми стенами Ватикана, гудел современный Рим. Неоновые вывески Трастевере, бас из ночного клуба за углом, шаги туристов по брусчатке. Но здесь, в зале, время замедлилось. Или ускорилось. Алекс уже не мог сказать. Он лишь чувствовал, как рядом, на расстоянии вытянутой руки, бьётся другое сердце. И как в этом биении проступает что-то древнее, узнаваемое, почти забытое.</p>
+
+    <p>— Он оставил это незавершённым, — прошептала Наташа. — Не потому что не успел. А потому что продолжение — не в руке. В том, кто смотрит.</p>
+
+    <p>Алекс снял датчики. Экран погас. Но узор остался — не на стекле, внутри.</p>
+
+    <p>— Знаешь, чем больше копаюсь в архивах, тем более убеждаюсь в космической масштабности личности Леонардо, и тем более понимаю, как ничтожна доля информации, собранная о нём. Но даже то, что есть — потрясает! И самое главное, как мне на данный момент кажется, у него неземное чутьё красоты, симметрии, пропорции. Я бы назвал его аристократом интеллектуального чутья, вкуса. Суди сама.</p>
+
+    <p>Имя окружено ореолом тайны. И мистики. Уникальность и универсальность интеллекта многократно превосходят среднестатистические способности представителей рода человеческого. И даже многих выдающихся. Обилие и уровень его талантов поражают. Но тот, кто умнее, талантливее, гениальнее, всегда кажется рядовым умам слегка сумасшедшим. Отсюда вечные кривотолки с намёками на всевозможные аномалии психики мыслителя, живописца, инженера, скульптора, архитектора и далее по перечню. И тем не менее, и при всём при том — внутренний трепет и восторг от соприкосновения с мирами гения. Таков человек. Восторг и зависть. Гремучая смесь. И страстное желание найти причину, первоэлемент, основу этого уникального мышления. Этого превосходства. Его божественность. Леонардо — аристократ ума. Его внутренняя свобода — первооснова творческой беспредельности. Там, где свобода мысли у большинства отступает под давлением ригидности и самоцензуры, ум Леонардо продолжает движение, поиск. Он ставит планку выше. Он черпает образы из источника, до которого не дотянуться в оковах самоограничений. Но здесь то самое «золотое сечение» истины. Врождённое, необъяснимое, удивительное, божественное благородство ума. То, что мы называем врождённым вкусом, интеллектуальным чутьём прекрасного. Многие пытаются нырнуть на ту же глубину, но не многим удаётся обнаружить там жемчужины. Наверх поднимают скорлупки да тину. Аристократизма нет, вкуса нет. Дурновкусие, пошлость, ангажированность мнениями, желание получить то, что замыслено, и т. д., и т. п. Истинный ювелир на глазок выхватывает из груды камушек с баснословными перспективами. Этому не научишься. Дано либо нет…</p>
+
+    <p>— У тебя должна получиться сногсшибательная работа! Ты настолько погружён в личность гения, — сказала Наташа.</p>
+
+    <p>— Не утонуть бы, — улыбаясь, ответил Алекс. — Это же океан, непредсказуемый, глубокий.</p>
+
+    <p>— Но ты неплохо плаваешь, да и мы наготове. Вот, пока тебя слушала...</p>
+
+    <p>Наташа чуть прикрыла глаза, откинулась на спинку стула, слегка приподняв голову, и начала декламировать…</p>
+  </div>
+
+  <!-- Клиффхэнгер -->
+  <div class="cliffhanger">
+    <p>Что прочитала Наташа? Что связывает Леонардо, Атлантиду и двух исследователей в зале Ватикана? Ответ — в полной версии новеллы.</p>
+    <a href="https://www.litres.ru/chitatel/demarso-glen/" class="buy-button" target="_blank" rel="noopener">Купить на Литрес</a>
+    <div class="platforms">
+      Также доступно на: 
+      <a href="#" target="_blank">Ридеро</a> · 
+      <a href="#" target="_blank">Amazon</a> · 
+      <a href="#" target="_blank">Apple Books</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Глен Марсо. Все права защищены.<br>
+    Ознакомительный фрагмент. Полная версия доступна на площадках-партнёрах.
+  </div>
+
+</div>
+
+<script>
+// ===== ЗАЩИТА КОНТЕНТА =====
+
+// 1. Блокировка правого клика
+document.addEventListener('contextmenu', e => { e.preventDefault(); return false; });
+
+// 2. Блокировка горячих клавиш
+document.addEventListener('keydown', e => {
+  // Ctrl+C, Ctrl+U, Ctrl+S, Ctrl+A, Ctrl+P
+  if (e.ctrlKey && ['c','u','s','a','p'].includes(e.key.toLowerCase())) {
+    e.preventDefault(); return false;
+  }
+  // F12
+  if (e.key === 'F12') { e.preventDefault(); return false; }
+  // Ctrl+Shift+I (DevTools)
+  if (e.ctrlKey && e.shiftKey && e.key === 'I') { e.preventDefault(); return false; }
+  // Ctrl+Shift+J (Console)
+  if (e.ctrlKey && e.shiftKey && e.key === 'J') { e.preventDefault(); return false; }
+  // Ctrl+Shift+C (Inspect)
+  if (e.ctrlKey && e.shiftKey && e.key === 'C') { e.preventDefault(); return false; }
+});
+
+// 3. Блокировка drag-and-drop
+document.addEventListener('dragstart', e => { e.preventDefault(); return false; });
+
+// 4. Блокировка выделения через touch
+document.addEventListener('touchstart', e => {
+  if (e.touches.length > 1) { e.preventDefault(); }
+}, { passive: false });
+
+// 5. «Цифровой яд» — невидимые нулевые символы в тексте
+// При попытке копирования через обход защиты текст будет «ломаться»
+function injectZeroWidthSpaces() {
+  const textNodes = document.querySelectorAll('.text-body p, .text-body .dialogue, .text-body .quote-inline');
+  textNodes.forEach(node => {
+    let text = node.innerHTML;
+    // Вставляем \u200B после каждой 3-й буквы в случайных местах
+    let result = '';
+    let counter = 0;
+    for (let i = 0; i < text.length; i++) {
+      result += text[i];
+      if (text[i] !== '<' && text[i] !== '>' && text[i] !== '&' && text[i] !== ' ') {
+        counter++;
+        if (counter % 3 === 0 && Math.random() > 0.7) {
+          result += '\u200B';
+        }
+      }
+    }
+    node.innerHTML = result;
+  });
+}
+injectZeroWidthSpaces();
+
+// 6. Невидимый копирайт при копировании (если кто-то обойдёт защиту)
+document.addEventListener('copy', e => {
+  e.preventDefault();
+  const copyright = '\n\n© Glen Marso, 2026. Источник: glenmarso.com/preview/leonardo.html';
+  if (e.clipboardData) {
+    e.clipboardData.setData('text/plain', (window.getSelection().toString() || '') + copyright);
+  }
+});
+
+// 7. Звёзды фона
+const box = document.getElementById('stars');
+for (let i = 0; i < 120; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const size = Math.random() * 2.5 + 0.5;
+  s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+  box.appendChild(s);
+}
+</script>
+</body>
+</html>
