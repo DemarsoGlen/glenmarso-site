@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo — Estratto | Glen Marso</title>
+<meta name="description" content="Estratto dalla novella romantica 'Leonardo' di Glen Marso.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="alternate" hreflang="ru" href="https://glenmarso.com/" />
+<link rel="alternate" hreflang="en" href="https://glenmarso.com/en/" />
+<link rel="alternate" hreflang="de" href="https://glenmarso.com/de/" />
+<link rel="alternate" hreflang="fr" href="https://glenmarso.com/fr/" />
+<link rel="alternate" hreflang="it" href="https://glenmarso.com/it/" />
+<link rel="alternate" hreflang="es" href="https://glenmarso.com/es/" />
+<link rel="alternate" hreflang="x-default" href="https://glenmarso.com/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --bg:#0a0e27;
+    --text:#e8e8f0;
+    --text-muted:#a0a0b0;
+    --gold:#d4af37;
+    --purple:#6b4ee6;
+    --cyan:#00ced1;
+  }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:'Cormorant Garamond', serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.8;
+    min-height:100vh;
+    overflow-x:hidden;
+    -webkit-user-select:none;
+    -moz-user-select:none;
+    -ms-user-select:none;
+    user-select:none;
+    -webkit-touch-callout:none;
+  }
+
+  .stars { position:fixed; inset:0; pointer-events:none; z-index:0; }
+  .star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
+  @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+  .watermark {
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:50;
+    overflow:hidden;
+    opacity:0.04;
+  }
+  .watermark::before {
+    content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;
+    top:0; left:0; right:0; bottom:0;
+    font-family:'Orbitron', sans-serif;
+    font-size:14px;
+    letter-spacing:8px;
+    line-height:3;
+    color:#fff;
+    transform:rotate(-15deg) scale(1.5);
+    white-space:pre-wrap;
+    word-break:break-all;
+  }
+
+  .top-bar {
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(10,14,39,0.95);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(212,175,55,0.2);
+    padding:1rem 2rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:1rem;
+  }
+  .top-bar .back {
+    font-family:'Orbitron', sans-serif;
+    font-size:0.75rem;
+    letter-spacing:0.15em;
+    color:var(--gold);
+    text-decoration:none;
+    text-transform:uppercase;
+    transition:color 0.3s;
+  }
+  .top-bar .back:hover { color:var(--cyan); }
+  .top-bar .title {
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-size:1.1rem;
+    color:var(--text-muted);
+  }
+
+  .reader {
+    position:relative;
+    z-index:10;
+    max-width:720px;
+    margin:0 auto;
+    padding:4rem 2rem 6rem;
+  }
+
+  .title-page {
+    text-align:center;
+    padding:4rem 0 5rem;
+    border-bottom:1px solid rgba(212,175,55,0.3);
+    margin-bottom:3rem;
+  }
+  .title-page h1 {
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    font-size:clamp(3rem,8vw,5rem);
+    color:var(--gold);
+    letter-spacing:0.05em;
+    margin-bottom:1rem;
+  }
+  .title-page .subtitle {
+    font-style:italic;
+    font-size:clamp(1.2rem,2.5vw,1.6rem);
+    color:var(--text-muted);
+    margin-bottom:2rem;
+  }
+  .title-page .author {
+    font-family:'Orbitron', sans-serif;
+    font-size:1rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--text);
+    margin-bottom:0.5rem;
+  }
+  .title-page .meta {
+    font-size:0.95rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+
+  .annotation {
+    background:rgba(107,78,230,0.08);
+    border-left:3px solid var(--gold);
+    padding:2rem 2.5rem;
+    margin:3rem 0;
+    font-style:italic;
+    font-size:1.15rem;
+    line-height:1.9;
+    color:var(--text);
+  }
+  .annotation .epigraph {
+    display:block;
+    text-align:right;
+    margin-top:1.5rem;
+    font-size:1.05rem;
+    color:var(--cyan);
+    border-top:1px solid rgba(212,175,55,0.3);
+    padding-top:1rem;
+  }
+
+  .chapter-label {
+    font-family:'Orbitron', sans-serif;
+    font-size:0.75rem;
+    letter-spacing:0.3em;
+    text-transform:uppercase;
+    color:var(--cyan);
+    text-align:center;
+    margin-bottom:0.5rem;
+  }
+  .chapter-title {
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    font-size:clamp(2rem,5vw,2.8rem);
+    color:var(--gold);
+    text-align:center;
+    margin-bottom:3rem;
+    font-style:italic;
+  }
+
+  .text-body p {
+    font-size:1.2rem;
+    margin-bottom:1.3rem;
+    text-align:left;
+    hyphens:none !important;
+    -webkit-hyphens:none !important;
+    -ms-hyphens:none !important;
+    word-break:normal !important;
+    overflow-wrap:break-word !important;
+    white-space:normal !important;
+    line-height:1.8;
+  }
+  .text-body p:first-of-type::first-letter {
+    font-size:4.5rem;
+    float:left;
+    line-height:0.85;
+    padding:0.1rem 0.6rem 0 0;
+    color:var(--gold);
+    font-weight:600;
+  }
+
+  .text-body .dialogue {
+    padding-left:1.5rem;
+    border-left:2px solid rgba(212,175,55,0.3);
+    margin:1.5rem 0;
+    font-style:italic;
+  }
+
+  .text-body .quote-inline {
+    font-style:italic;
+    color:var(--cyan);
+  }
+
+  .divider {
+    text-align:center;
+    margin:3rem 0;
+    color:var(--gold);
+    font-size:1.5rem;
+    letter-spacing:1rem;
+    opacity:0.6;
+  }
+
+  .cliffhanger {
+    text-align:center;
+    padding:3rem 2rem;
+    margin-top:3rem;
+    border-top:1px solid rgba(212,175,55,0.3);
+    border-bottom:1px solid rgba(212,175,55,0.3);
+  }
+  .cliffhanger p {
+    font-style:italic;
+    font-size:1.3rem;
+    color:var(--text-muted);
+    margin-bottom:2rem;
+  }
+
+  .buy-button {
+    display:inline-block;
+    padding:1rem 2.5rem;
+    background:linear-gradient(135deg,var(--purple),var(--cyan));
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-family:'Orbitron', sans-serif;
+    font-size:0.85rem;
+    letter-spacing:0.15em;
+    text-transform:uppercase;
+    font-weight:600;
+    transition:all 0.3s;
+    box-shadow:0 4px 20px rgba(107,78,230,0.4);
+  }
+  .buy-button:hover {
+    transform:translateY(-3px);
+    box-shadow:0 6px 30px rgba(107,78,230,0.6);
+  }
+
+  .platforms {
+    margin-top:1.5rem;
+    font-size:0.9rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+  .platforms a {
+    color:var(--cyan);
+    text-decoration:none;
+    margin:0 0.5rem;
+    transition:color 0.3s;
+  }
+  .platforms a:hover { color:var(--gold); }
+
+  .preview-footer {
+    text-align:center;
+    padding:3rem 2rem;
+    margin-top:4rem;
+    border-top:1px solid rgba(212,175,55,0.2);
+    font-size:0.85rem;
+    color:var(--text-muted);
+    font-style:italic;
+  }
+
+  @media (max-width:600px) {
+    .reader { padding:2rem 1.2rem 4rem; }
+    .annotation { padding:1.5rem; }
+    .text-body p { font-size:1.05rem; }
+    .text-body p:first-of-type::first-letter { font-size:3.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/it/" class="back">← Home</a>
+  <span class="title">Estratto</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <h1>Leonardo</h1>
+    <div class="subtitle">Una novella romantica</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Mosca · 2026</div>
+  </div>
+
+  <div class="annotation">
+    «Leonardo» è un libro su come l'amore diventi una rivelazione che spiega il mondo, e l'attenzione — lo strumento più preciso della conoscenza e della creazione. È un racconto su come tutto ciò che è grande non nasca dagli sforzi della volontà, ma dalla capacità di sintonizzarsi sulla frequenza giusta. E su come anche nel labirinto più intricato della storia, l'uscita si trovi là dove due cuori iniziano a battere all'unisono.
+    <br><br>
+    Il libro esige una lettura posata. Risuona dolcemente. E se siete pronti ad ascoltare, aprirà un segreto che Leonardo conosceva cinquecento anni fa, ma che il mondo moderno ha dimenticato: tutto ciò che cerchiamo è già dentro di noi. Basta placare il respiro e sintonizzarsi sulla frequenza del bello.
+    <span class="epigraph">«Non amiamo le persone. Amiamo la risonanza che risvegliano in noi. E poi costruiamo il nostro mondo attorno all'armonia catturata.»</span>
+  </div>
+
+  <div class="chapter-label">Prologo</div>
+  <h2 class="chapter-title">La Sala dei Quattro Elementi</h2>
+
+  <div class="text-body">
+    <p>La Sala dei Quattro Elementi — una realtà fantastica! Vi siete mai imbattuti in un fenomeno irreale in un'ambientazione gotica e impregnata di ozono? Se sì, capite cosa sto cercando di dire, anche usando una terminologia contraddittoria. E cos'altro resta da fare quando si vuole spiegare l'inesplicabile, trasmettere l'intrasmissibile o catturare l'inafferrabile? Per questo archivio, l'eclettismo verbale è il linguaggio di descrizione più preciso. Ma non credete affatto che si tratti di finzione. È la più vera delle «realtà della realtà», data attraverso la sensazione. E questa realtà vi rinfresca con l'ozono fin dalla soglia.</p>
+
+    <p>«Perdonate, che freschezza, che ozono! Da dove viene, dagli archivi del Vaticano? Che assurdità», si agita Tommaso l'incredulo nelle profondità della mente del lettore curioso.</p>
+
+    <p>Pensavate dunque — ancora una fantasia. Non ancora una, caro scettico, non ancora una, ma una che dura costantemente. E proprio nel mezzo dei giorni della nostra vanità. Nell'abbraccio di una città antica, contemporanea della civiltà.</p>
+
+    <p>«La visiterete», dico io, «e poi scambieremo le nostre impressioni.»</p>
+
+    <p>Sull'atmosfera di qui. Sui colori e le forme. Sui profumi di qualcosa di inafferrabile nelle sfumature autunnali delle erbe appassite, con una mescolanza impercettibile di odori di carta vecchia, come se gli ultimi degli umani avessero abitato qui mille anni fa. Ma coloro che un tempo furono in questi spazi hanno lasciato tracce dei loro pensieri e il loro sottile ambré. Ed eccolo — ha infuso! Come il vino d'abbazia in bottiglie d'argilla sigillate con la ceralacca.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Capitolo Uno</div>
+  <h2 class="chapter-title">Sulla soglia del Tempio</h2>
+
+  <div class="text-body">
+    <p>ALEX Calderon, che frequenta questo luogo da diversi mesi di fila, si sorprese a pensare che era diventato dipendente da questi profumi e veniva all'archivio per loro, piuttosto che per cercare il legame tra Leonardo e l'Atlantide.</p>
+
+    <p>«In ogni caso, tonificano come un buon caffè», pensò tra sé. «E stimolano l'immaginazione nelle direzioni più inaspettate.»</p>
+
+    <p>Alex si tolse i guanti con i sensori tattili e si strofinò le tempie. Il neuro-lettore è silenzioso, sempre su quella frequenza che ha adottato come propria e che ha smesso di notare da tempo. Sullo schermo — marginalia dal Codice Leicester, i tratti d'inchiostro di Leonardo, tradotti da un algoritmo in una griglia tridimensionale. Ogni linea una domanda. Ogni spazio un silenzio assetato di risposta.</p>
+
+    <p>Tutto sembrava come al solito, ma oggi, nel cuore di Alex, tremava un presentimento quasi impercettibile di un evento chiuso alla penetrazione della coscienza.</p>
+
+    <p>Non c'era ansia, non c'era senso di pericolo, eppure c'era un solletico sotto lo stomaco, un turbamento oscuro dell'anima che non dava tregua, che non cedeva a nessuno sforzo di volontà e ostacolava in ogni modo la concentrazione sulla ricerca. Alex era già sul punto di lasciare tutto e andare a fare una passeggiata fino al suo caffè preferito, dove preparavano una mousse nera stupefacente, quando improvvisamente—</p>
+
+    <p>«Stai ancora cercando di decifrare l'acqua», risuonò una voce dietro gli scaffali.</p>
+
+    <p>Alex alzò la testa. Una giovane donna stava in penombra, appoggiata al bordo di un tavolo con un manoscritto. Indossava una semplice maglia nera, ma i suoi occhi… Oh! A mandorla, con un riflesso smeraldo, come se ciò che vi si rifletteva non fosse la lampada, ma il Tevere mattutino.</p>
+
+    <p>«L'acqua non ha bisogno di essere decifrata», rispose, sorridendo in modo inaspettato per se stesso. «Ha bisogno di meditazione.»</p>
+
+    <p>La giovane donna si avvicinò. La luce della lampada da scrivania catturò il suo profilo: una linea netta del naso, un leggero sorriso agli angoli delle labbra.</p>
+
+    <p>«Nataša», disse tendendo la mano. «Rosolli. Italiana da parte di padre, dei dintorni di Pskov da parte di madre. Studio a Bologna. Scrivo su Petrarca e… sembra che stia cercando di ascoltare, anch'io.»</p>
+
+    <p>Alex le strinse il palmo. Pelle calda, setosa, dita — tenaci, che sapevano chiaramente come tenere una penna o battere composizioni infinite su una tastiera.</p>
+
+    <p>«Alex. Calderon. Storia della filosofia. Scrivo sulla natura della creatività. Sull'esempio di… beh, lo sai.»</p>
+
+    <p>«Leonardo», annuì lei. «Colui che ha lasciato più domande che risposte. E ha fatto bene.»</p>
+
+    <p>«Sento un certo suo legame con l'Atlantide. Da qui l'acqua.»</p>
+
+    <p>Nataša tirò indietro la sedia e si sedette di fronte. Sul suo schermo, anche, brillavano manoscritti, ma diversi — sonetti, lettere, note a margine. Accanto giaceva un taccuino aperto, coperto di scrittura a mano. Alex notò il suo sguardo scivolare sulla sua interfaccia, indugiando su una spirale pulsante nell'angolo dello schermo.</p>
+
+    <p>«Sai», disse improvvisamente, «a volte sembra che il Vaticano non conservi libri. Conserva forme-pensiero. E finché non ti sintonizzi — tutto resta un semplice testo.»</p>
+
+    <p>Alex non rispose. Non pensava più al caffè. Meccanicamente rimise i sensori. Il sistema rispose con un dolce ronzio. Davanti ai suoi occhi apparve una richiesta:</p>
+
+    <p class="dialogue">Sincronizzare con il nodo vicino?<br>Consigliato per il ripristino dei frammenti del 1490–1492.</p>
+
+    <p>Annuì. Nataša, senza chiedere, toccò il pannello sulla sua scrivania. In quello stesso momento, l'atmosfera cambiò.</p>
+
+    <p>Senza rumore. Non bruscamente. Semplicemente, l'aria divenne leggermente più densa, la luce leggermente più viva, i profumi più netti e più chiari, e le linee d'inchiostro sullo schermo cessarono di essere statiche. Acquisirono un'aura di vita e iniziarono a respirare. Un brivido corse lungo la schiena di Alex. Non paura. Riconoscimento. Vortici, angoli, note sul volo degli uccelli e il corso dei fiumi si fusero in un motivo che aveva già visto nei suoi sogni. Nataša emise un leggero sospiro.</p>
+
+    <p>«Да скифы мы, с раскосыми и жадными очами…» — <em>«Sì, siamo Sciti, dagli occhi obliqui e avidi…»</em> (Blok) — sussurrò, ridendo. «Scusa. Blok. Non ho potuto trattenermi.»</p>
+
+    <p>Alex sorrise. Conosceva questi versi a memoria. Ma ora non suonavano come una citazione. Come un codice.</p>
+
+    <p>«Blok l'ha visibilmente sentito. Lo sguardo non è un'ottica, ma la memoria dell'anima», disse dolcemente. «Platone scriveva: "L'ape che vola nel giardino delle Muse beve il nettare della poesia non per se stessa, ma per l'alveare." Tu citi allo stesso modo — non per memoria, ma per sete dell'alveare. Leonardo guardava allo stesso modo. Non l'oggetto. La connessione.»</p>
+
+    <p>Nataša non rispose. Guardava lo schermo, dove le linee si erano intrecciate a formare la somiglianza di un occhio. O di un vortice. O di una mappa senza rive.</p>
+
+    <p>E Alex, sembrava, stava iniziando a indovinare a cosa fossero legati gli strani presentimenti di quella mattina nell'archivio.</p>
+
+    <p>«Ispiratrice dagli occhi verdi», sorrise tra sé, senza tradire la sua espressione. Per qualche ragione, gli tornarono in mente le parole di Petrarca:</p>
+
+    <p class="quote-inline">Vidi in terra angelici costumi<br>E bellezze celesti,<br>Che mi rimangono in memoria, rallegrandomi e spaventandomi;<br>Tutto il resto mi pare ombra, sogno e nebbia.</p>
+
+    <p>Oltre la finestra, dietro le spesse mura del Vaticano, ronzava la Roma moderna. Le insegne al neon di Trastevere, il basso del night-club all'angolo, i passi dei turisti sul sanpietrini. Ma qui, nella sala, il tempo aveva rallentato. O accelerato. Alex non riusciva più a dirlo. Sentiva solo che lì vicino, a portata di mano, un altro cuore batteva. E che in quel battito, qualcosa di antico, di riconoscibile, di quasi dimenticato, traspariva.</p>
+
+    <p>«L'ha lasciato incompiuto», sussurrò Nataša. «Non perché gli sia mancato il tempo. Ma perché il seguito non è nella mano. È in chi guarda.»</p>
+
+    <p>Alex si tolse i sensori. Lo schermo si spense. Ma il motivo rimase — non sul vetro, dentro.</p>
+
+    <p>«Sai, più frugo negli archivi, più sono convinto della scala cosmica della personalità di Leonardo, e più capisco quanto sia infinitesimale la frazione di informazioni raccolte su di lui. Ma anche ciò che esiste — è stupefacente! E la cosa più importante, come mi sembra per ora, è che ha un istinto sovrumano per la bellezza, la simmetria, la proporzione. Lo chiamerei un aristocratico dell'istinto intellettuale, del gusto. Giudica tu stessa.»</p>
+
+    <p>Il nome è circondato da un'aura di mistero. E di misticismo. L'unicità e l'universalità del suo intelletto superano di molte volte le capacità medie dei rappresentanti della specie umana. E anche di molti di loro che sono eminenti. L'abbondanza e il livello dei suoi talenti sono stupefacenti. Ma colui che è più intelligente, più dotato, più geniale, sembra sempre leggermente folle alle menti ordinarie. Da qui le eterne dicerie con allusioni a ogni sorta di anomalie della psiche del pensatore, pittore, ingegnere, scultore, architetto, e così via sulla lista. E tuttavia, nonostante tutto ciò — un tremito interiore e un rapimento al contatto con i mondi di un genio. Tale è l'uomo. Rapimento e invidia. Una miscela volatile. E un desiderio appassionato di trovare la causa, il primo elemento, il fondamento di questo pensiero unico. Di questa superiorità. La sua divinità. Leonardo — un aristocratico della mente. La sua libertà interiore — il primo fondamento dell'illimitato creativo. Là dove la libertà di pensiero della maggioranza indietreggia sotto la pressione della rigidità e dell'autocensura, la mente di Leonardo continua il suo movimento, la sua ricerca. Egli alza l'asticella più in alto. Attinge immagini da una fonte inaccessibile nelle catene dell'auto-limitazione. Ma qui risiede quella stessa «sezione aurea» della verità. Innata, inspiegabile, stupefacente, nobiltà divina della mente. Ciò che chiamiamo gusto innato, istinto intellettuale del bello. Molti cercano di immergersi alla stessa profondità, ma pochi riescono a trovarvi perle. Risalgono con gusci e fango. Niente aristocrazia, niente gusto. Cattivo gusto, volgarità, ostaggio delle opinioni, il desiderio di ottenere ciò che è concepito, e così via, e così via. Un vero gioielliere, con un colpo d'occhio, estrae da un mucchio un sassolino dalle prospettive favolose. Questo non si impara. O è dato, o non lo è…</p>
+
+    <p>«Il tuo lavoro sarà per forza stupefacente! Sei così immerso nella personalità del genio», disse Nataša.</p>
+
+    <p>«Se solo non dovessi annegare», rispose Alex sorridendo. «È un oceano, imprevedibile, profondo.»</p>
+
+    <p>«Ma nuoti abbastanza bene, e noi siamo in allerta. Tieni, mentre ti ascoltavo…»</p>
+
+    <p>Nataša chiuse a metà gli occhi, si appoggiò allo schienale della sedia, alzando leggermente la testa, e iniziò a recitare…</p>
+  </div>
+
+  <div class="cliffhanger">
+    <p>Cosa recitava Nataša? Cosa lega Leonardo, l'Atlantide e i due ricercatori nella sala del Vaticano? La risposta si trova nella versione completa della novella.</p>
+    <a href="#" class="buy-button" target="_blank" rel="noopener">Acquista il libro completo</a>
+    <div class="platforms">
+      Disponibile anche su:
+      <a href="#" target="_blank" rel="noopener">Amazon</a> ·
+      <a href="#" target="_blank" rel="noopener">Apple Books</a> ·
+      <a href="#" target="_blank" rel="noopener">Kobo</a> ·
+      <a href="#" target="_blank" rel="noopener">Draft2Digital</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Tutti i diritti riservati.<br>
+    Estratto. La versione completa è disponibile sulle piattaforme partner.
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu', e => { e.preventDefault(); return false; });
+
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey && ['c','u','s','a','p'].includes(e.key.toLowerCase())) {
+    e.preventDefault(); return false;
+  }
+  if (e.key === 'F12') { e.preventDefault(); return false; }
+  if (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key)) { e.preventDefault(); return false; }
+});
+
+document.addEventListener('dragstart', e => { e.preventDefault(); return false; });
+
+document.addEventListener('touchstart', e => {
+  if (e.touches.length > 1) { e.preventDefault(); }
+}, { passive: false });
+
+function injectZeroWidthSpaces() {
+  const textNodes = document.querySelectorAll('.text-body p, .text-body .dialogue, .text-body .quote-inline');
+  textNodes.forEach(node => {
+    let text = node.innerHTML;
+    let result = text.replace(/(\s)/g, '$1\u200B');
+    node.innerHTML = result;
+  });
+}
+injectZeroWidthSpaces();
+
+document.addEventListener('copy', e => {
+  e.preventDefault();
+  const copyright = '\n\n© Glen Marso, 2026. Fonte: glenmarso.com/it/';
+  if (e.clipboardData) {
+    e.clipboardData.setData('text/plain', (window.getSelection().toString() || '') + copyright);
+  }
+});
+
+const box = document.getElementById('stars');
+for (let i = 0; i < 120; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const size = Math.random() * 2.5 + 0.5;
+  s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+  box.appendChild(s);
+}
+</script>
+</body>
+</html>
