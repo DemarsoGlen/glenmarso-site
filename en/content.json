@@ -33,6 +33,15 @@
       "description": "Atmospheric album. FLAC + MP3. Sounds of emptiness and stellar wind.",
       "price": "",
       "link": "#"
+    }, 
+        {
+      "type": "book",
+      "title": "Grunge",
+      "description": "A diagnosis of the age. In basements that smell of damp plaster and overheated tubes, nobody is looking for fame — they are looking for a sound that cuts the soul.",
+      "quote": "We do not seek answers. We record the vibration.",
+      "price": "",
+      "link": "/preview/grange-en.html",
+      "image": "images/grange-cover.png"
     }
   ],
 
