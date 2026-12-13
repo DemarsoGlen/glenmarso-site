@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гранж — ознакомительный фрагмент | Глен Марсо</title>
+<meta name="description" content="Ознакомительный фрагмент книги «Гранж. Книга первая. Хозяйка Медной Горы» Глена Марсо.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0c0a09;
+    --text:#ece7e0;
+    --text-muted:#9a8f86;
+    --rust:#e8452c;
+    --ember:#ff7a18;
+    --amber:#ff9d3b;
+    --grad-rust:linear-gradient(120deg,#ff3b1f,#ff7a18 55%,#ffb347);
+    --line:rgba(232,69,44,0.35);
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Cormorant Garamond',serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.85;
+    min-height:100vh;
+    overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
+    -webkit-touch-callout:none;
+    background-image:radial-gradient(ellipse at 50% 0%,rgba(232,69,44,0.10) 0%,transparent 60%);
+  }
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:tw 3s infinite;}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}
+
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.045;}
+  .watermark::before{
+    content:"Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо © Глен Марсо ©";
+    position:absolute;inset:0;
+    font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;
+    transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;
+  }
+
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(12,10,9,0.95);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--ember);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--amber);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+
+  /* ТИТУЛ */
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;position:relative;}
+  .stamp{position:absolute;top:0;right:0;font-family:'Oswald',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--rust);border:1.5px solid var(--rust);padding:.3rem .6rem;transform:rotate(6deg);opacity:.7;}
+  .cover{display:block;max-width:300px;width:70%;margin:0 auto 2.5rem;border-radius:4px;
+    box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(232,69,44,.25);}
+  .title-page h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;
+    font-size:clamp(3.4rem,12vw,6.5rem);letter-spacing:.02em;line-height:.9;
+    background:var(--grad-rust);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    margin-bottom:.4rem;}
+  .brush{width:60%;height:6px;margin:0 auto 1.4rem;background:var(--grad-rust);
+    clip-path:polygon(0 40%,8% 0,20% 60%,33% 10%,46% 70%,60% 0,74% 55%,88% 10%,100% 50%,100% 100%,0 100%);}
+  .title-page .book-no{font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);margin-bottom:.5rem;}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--text);margin-bottom:1.6rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+
+  /* ЭПИГРАФ */
+  .epigraph-top{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .epigraph-top .who{display:block;margin-top:.6rem;font-style:normal;font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);}
+
+  /* АННОТАЦИЯ */
+  .annotation{background:rgba(232,69,44,0.07);border-left:3px solid var(--rust);padding:2rem 2.2rem;margin:2.5rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);}
+  .annotation .diag{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:.8rem;}
+  .annotation .welcome{display:block;margin-top:1.2rem;font-style:italic;font-weight:600;font-size:1.25rem;color:var(--ember);}
+
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--rust);}
+
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;
+    hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body.verse p{margin-bottom:.55rem;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--rust);font-weight:600;font-family:'Oswald',sans-serif;}
+  .text-body .quote-inline{font-style:italic;color:var(--amber);}
+  .text-body .lyric{padding-left:1.4rem;border-left:2px solid var(--line);margin:1.2rem 0;font-style:italic;color:var(--text);}
+
+  .divider{text-align:center;margin:2.8rem 0;color:var(--rust);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+
+  .cliffhanger{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cliffhanger p{font-style:italic;font-size:1.25rem;color:var(--text-muted);margin-bottom:1.8rem;}
+  .buy-button{display:inline-block;padding:1rem 2.4rem;background:var(--grad-rust);color:#1a0a05;text-decoration:none;border-radius:50px;
+    font-family:'Oswald',sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;box-shadow:0 4px 20px rgba(232,69,44,.4);}
+  .buy-button:hover{transform:translateY(-3px);box-shadow:0 6px 30px rgba(232,69,44,.6);}
+  .platforms{margin-top:1.4rem;font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  .platforms a{color:var(--ember);text-decoration:none;margin:0 .4rem;transition:color .3s;}
+  .platforms a:hover{color:var(--amber);}
+
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  .preview-footer .press{font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--rust);margin-top:.5rem;}
+
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation{padding:1.5rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}.cover{max-width:240px;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/" class="back">← На главную</a>
+  <span class="title">Ознакомительный фрагмент</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <span class="stamp">Рок-н-ролл</span>
+    <img class="cover" src="/images/grange-cover.jpg" alt="Обложка книги «Гранж» — подвал с гитарами и бас-бочкой «Медь Горы»">
+    <h1>Гранж</h1>
+    <div class="brush"></div>
+    <div class="book-no">Книга первая</div>
+    <div class="subtitle">Хозяйка Медной Горы</div>
+    <div class="author">Глен Марсо</div>
+    <div class="meta">Москва · 2026</div>
+  </div>
+
+  <div class="epigraph-top">
+    «В этом пространстве рождается странный, но неизбежный обмен: глухой протест реципиента встречается с восторженными судорогами донора».
+    <span class="who">— Александр</span>
+  </div>
+
+  <div class="annotation">
+    <span class="diag">Диагноз эпохе</span>
+    В подвалах, пахнущих влажной штукатуркой и перегретыми лампами, не ищут славы — ищут звук, который режет душу.
+    Александр, лидер группы «Медь Горы», хочет, чтобы его гитара весила больше, чем слова.
+    Но гранж не терпит одиночества. Рядом оказывается Марина — девушка с редким даром слышать тишину между ударами барабана, и Семён — вчерашний враг, трэш-музыкант, чья скорость не находит выхода. Вместе они создают магию, перед которой не устоять.
+    От гаражных скетчей до главной сцены столичного фестиваля. От драк за спиной до честного рукопожатия. От первой записи на дешёвую плёнку до альбома, взорвавшего музыкальную индустрию.
+    Это история о том, как ржавчина становится золотом, а грязь — искусством. Это история о музыке, в которой нет фальши, и о любви, которая звучит громче любого усилителя.
+    <span class="welcome">Добро пожаловать в Земноводное Царство. Снимите маски. Здесь всё по-честному.</span>
+  </div>
+
+  <div class="chapter-label">Пролог</div>
+  <h2 class="chapter-title">Камертон</h2>
+  <div class="text-body verse">
+    <p>Это не жанр. Это выдох, который копился годами, пока челюсти сводило от чужих правил.</p>
+    <p>Он рождается не на сцене, а в щелях между потёртыми буднями и неглаженным бытом.</p>
+    <p>Там, где лоск трескается, обнажая живую ткань.</p>
+    <p>И начинается музыка.</p>
+    <p>И начинается поэзия.</p>
+    <p>Мы называем это гламурной рванью.</p>
+    <p>Не от безысходности, а от честности.</p>
+    <p>Растоптанный лоск под ногами — не мусор, а карта пути.</p>
+    <p>Это рваный стиль жизни, где искусственный комфорт уступил место сквозняку откровенности, а маска сползла, оставив лицо без грима.</p>
+    <p>Здесь правит бестия хлама, возведённая в ранг священного текста, и воспетая драма, которую не прячут за дежурной улыбкой, а выносят на свет как единственное доказательство пульса.</p>
+    <p>В этом пространстве рождается странный, но неизбежный обмен: глухой протест реципиента встречается с восторженными судорогами донора.</p>
+    <p>Слово, звук, жест — всё передаётся через разряд.</p>
+    <p>И в этом хаосе проступает шик кляксы в индиго — случайный, но фатальный узор, который нельзя исправить, можно только принять как отпечаток момента.</p>
+    <p>Это «лощёная критика лоска», отточенная до бритвы: чтобы разбить стекло витрины, нужен не кулак, а точный удар смысла.</p>
+    <p>Гранж смеётся над навязанной слащавостью. Это бунт Карлсона против клубничного варенья — осознанный отказ от приторных обещаний, от инфантильного «всё будет хорошо».</p>
+    <p>Это экзистенциальная тошнота белокурой бестии, которая смотрит в зеркало и видит не лицо, а вопрос без ответа, завёрнутый в яркую обёртку.</p>
+    <p>Мы не ищем ответов. Мы фиксируем вибрацию.</p>
+    <p>В сухом остатке остаётся тёртая сторона гламура. Не отполированная, а выстраданная. Не для показа, а для дыхания.</p>
+    <p>Эти стихи и эта новелла — не приукрашенная реальность, а её честный срез. Откройте страницу. Вдохните прелые ароматы осенней травы. Здесь ничего не прилизано. Здесь всё дышит.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Глава 1</div>
+  <h2 class="chapter-title">Гранж-баллистика</h2>
+  <div class="text-body">
+    <p>Подвал «благоухал» влажной штукатуркой, окурками и перегретой электроникой. Единственная лампа под потолком мигала, синхронизируясь с гудением старого «Fender Bassman».</p>
+    <p>Александр сидел на корточках, крутя ручки на педали дисторшна. Он не спешил. Для него звук не просто громкость — это вес. Ему нужно было, чтобы гитара надрывалась, давила. Чтобы воздух в комнате сгустился до состояния желе.</p>
+    <p>— Готово? — голос Пашки, барабанщика, прозвучал как скрежет металла о бетон. Он уже сидел за установкой, палочки вращались в пальцах, готовые к удару.</p>
+    <p>Александр кивнул, поднимаясь. Перекинул ремень через плечо. Пальцы почувствовали холодок струн.</p>
+    <p>Он закрыл глаза. За веками — картина города снаружи: витрины, неоновые вывески, люди в брендах, бегущие по своим делам. И тихий, давящий контраст с тем, что происходит здесь, в этом бетонном мешке, вызывая зуд под кожей.</p>
+    <p>И ударил по струнам.</p>
+    <p>Аккорд вылетел тяжёлым, грязным сгустком. Эхо ударилось в стены и вернулось, смазанное, но мощное.</p>
+    <p class="lyric">— Татуировки,<br>— барабаны,<br>— бренды... — прохрипел Александр, почти не попадая в мелодию, а скорее выдыхая слова в такт ударам бочки, которые начал отбивать Пашка.</p>
+    <p>Басист, молчаливый атлет по кличке «Блок», вступил своей партией. Звук стал плотным.</p>
+    <p>— ...осколки молний в битых зеркалах...</p>
+    <p>Александр открыл глаза. В отражении потускневшего стекла, закрывающего вентиляцию, он видел их троих. Искажённых, потных, но единых.</p>
+    <p>— Баллистика гитарных переборов, — он начал играть рифф, жёсткий, угловатый. Каждая нота была как выстрел.</p>
+    <p>— Брутальный рёв безумных бунтарей!</p>
+    <p>Александр разошёлся. Ноги сами начали двигаться, тело качалось в такт.</p>
+    <p>— Эклектика клинических миноров! — издевательским тоном крикнул он, нажимая на педаль фузза. Звук превратился в стену.</p>
+    <p>— Постапокалипсис гламурных пузырей!</p>
+    <p>Эта строчка застряла у него в горле. Она была самой важной. Весь этот внешний мир, этот глянец — он был фальшивым. А это... Это больно. Это грязно. Это настоящее.</p>
+    <p class="lyric">— Без тормозов…<br>— до визга в повороте!</p>
+    <p>Пашка начал ускоряться, сбивая ритм, создавая то самое ощущение падения. Александр скользнул ладонью по струнам, извлекая визг, похожий на сирену.</p>
+    <p>— Со сцены рухнул — будто град прошёл!</p>
+    <p>Он упал на колени, не переставая играть. Гитара стонала под его пальцами.</p>
+    <p class="lyric">— Рифлёный гений мрачных подворотен!<br>— Заряженный, скребущий рок-н-ролл!</p>
+    <p>Последний аккорд повис в воздухе, медленно затухая в feedback'е. В подвале стало тихо, только тяжёлое дыхание и гудение лампы.</p>
+    <p>Александр медленно поднял голову. Пашка крутил палочки. Блок кивнул.</p>
+    <p>— Нормально, — тихо сказал Александр. — Это оно.</p>
+    <p>Сквозь толстые стены подвала, откуда-то сверху, донёсся глухой, ритмичный стук. Кто-то другой играл в соседнем боксе. Чётко, технично, но без той грязи, без той боли.</p>
+    <p>Александр скривился. — Соседи, — пробормотал он. — Опять «хиты» свои лупасят.</p>
+  </div>
+
+  <div class="cliffhanger">
+    <p>Кто играет за стеной? Как ржавчина станет золотом, а вчерашний враг — частью звука? Ответ — в полной версии книги.</p>
+    <a href="#" class="buy-button" target="_blank" rel="noopener">Купить</a>
+    <div class="platforms">
+      Также доступно на:
+      <a href="#" target="_blank">Amazon</a> ·
+      <a href="#" target="_blank">Apple Books</a> ·
+      <a href="#" target="_blank">Kobo</a> ·
+      <a href="#" target="_blank">Draft2Digital</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Глен Марсо. Все права защищены.<br>
+    Ознакомительный фрагмент. Полная версия доступна на площадках-партнёрах.
+    <div class="press">Rebel Press</div>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p, .text-body .lyric, .text-body .quote-inline, .epigraph-top, .annotation').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Глен Марсо, 2026. Источник: glenmarso.com';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+const box=document.getElementById('stars');
+for(let i=0;i<120;i++){const s=document.createElement('div');s.className='star';const z=Math.random()*2.5+0.5;
+  s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;box.appendChild(s);}
+</script>
+</body>
+</html>
