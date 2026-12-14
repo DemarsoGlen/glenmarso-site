@@ -1,4 +1,12 @@
 {
+  "hero_title": "Glen Marso",
+  "hero_tagline": "A BOUTIQUE OF WORKS",
+  "hero_subtitle": "Poetry, prose, music and visual artifacts at the intersection of fantasy and reality",
+  "hero_button": "Explore the Universe",
+  "about_title": "About the author",
+  "about_text_1": "Glen Marso is a poet and world-builder working at the intersection of literary tradition and grunge eclecticism. His works are a journey through layers of reality, where classical verse meets experimental departures.",
+  "about_text_2": "Creativity is not an escape from reality, but a way to create a new one — where you can breathe deeply.",
+  "about_text_3": "Every book, every art object, every musical composition is an invitation into a unique universe, where fantasy becomes a mirror, and creativity becomes a way of knowing yourself and the world.",
   "works": [
     {
       "type": "book",
