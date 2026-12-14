@@ -34,13 +34,13 @@
       "price": "",
       "link": "#"
     },
-        {
+            {
       "type": "book",
-      "title": "Grunge",
-      "description": "A diagnosis of the age. In basements that smell of damp plaster and overheated tubes, nobody is looking for fame — they are looking for a sound that cuts the soul.",
-      "quote": "We do not seek answers. We record the vibration.",
+      "title": "Гранж",
+      "description": "Диагноз эпохе. В подвалах, пахнущих влажной штукатуркой и перегретыми лампами, не ищут славы — ищут звук, который режет душу.",
+      "quote": "Мы не ищем ответов. Мы фиксируем вибрацию.",
       "price": "",
-      "link": "/preview/grange-en.html",
+      "link": "/preview/grange.html",
       "image": "images/grange-cover.png"
     }
   ],
