@@ -19,6 +19,10 @@
       "price": "Электронная версия",
       "link": "/preview/leonardo.html",
       "image": "images/leonardo-cover.png"
+      "link": "/preview/leonardo.html",
+      "image": "images/leonardo-cover.png",
+      "tilt": -2,
+      "pos": 0
     },
       {
       "type": "book",
@@ -28,7 +32,11 @@
       "price": "",
       "link": "/preview/grange.html",
       "image": "images/grange-cover.png"
-    },
+      "link": "/preview/grange.html",
+      "image": "images/grange-cover.png",
+      "tilt": 3,
+      "pos": 20
+      },
       {
       "type": "book",
       "title": "Последний луч",
@@ -37,7 +45,11 @@
       "price": "",
       "link": "#",
       "image": "images/last-ray.png.png"
-    },
+      "link": "#",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
+      },
     {
       "type": "book",
       "title": "Scarlet Abyss",
@@ -46,6 +58,10 @@
       "price": "",
       "link": "#",
       "image": "images/scarlet-abyss.png.png"
+            "link": "#",
+      "image": "images/scarlet-abyss.png.png",
+      "tilt": 4,
+      "pos": 25
     },
         {
       "type": "book",
@@ -55,6 +71,10 @@
       "price": "",
       "link": "#",
       "image": "images/phlox.png"
+            "link": "#",
+      "image": "images/phlox.png",
+      "tilt": -2,
+      "pos": 0
     },
     {
       "type": "book",
@@ -64,8 +84,16 @@
       "price": "",
       "link": "#",
       "image": "images/black-phoenix.png"
+            "link": "#",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ],
+    ,
+  "fragments": [
+    "Мгновение — не жертва, время не убийца. Одно другое оплодотворяет. И в этом парадокс: короче жизнь, и тем она полнее."
+  ]
 
   "club_title": "Клуб по интересам",
   "club_description": "Закрытое сообщество для тех, кто ценит фантастику, креатив и глубокие смыслы. Присоединяйтесь к клубу любителей вселенной Глена Марсо.",
