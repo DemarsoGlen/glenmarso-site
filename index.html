@@ -50,6 +50,10 @@ section { padding:6rem 0; position:relative; }
 .about-text { font-size:1.2rem; line-height:1.9; margin-bottom:2rem; }
 .about-quote { font-family:'Cinzel',serif; font-style:italic; font-size:1.4rem; color:var(--cyan); border-left:3px solid var(--gold); padding-left:2rem; margin:3rem auto; text-align:left; max-width:600px; }
 .works-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; margin-top:3rem; }
+.work-card { transition:transform 0.4s ease, box-shadow 0.4s ease; transform-origin:center center; }
+.work-card:hover { transform:translateY(-6px) !important; box-shadow:0 12px 40px rgba(212,175,55,0.3); }
+.work-card img { aspect-ratio:2/3; object-fit:cover; }
+.fragment-bridge { grid-column:1/-1; text-align:center; padding:3rem 2rem; margin:1rem 0; font-family:'Cinzel',serif; font-style:italic; font-size:1.15rem; line-height:1.9; color:var(--gold); opacity:0.85; border-top:1px solid rgba(212,175,55,0.2); border-bottom:1px solid rgba(212,175,55,0.2); }
 .work-card p { color:var(--text-muted); line-height:1.7; margin-bottom:1rem; }
 .work-quote { font-family:'Cinzel',serif; font-style:italic; color:var(--cyan); font-size:0.95rem; margin:1rem 0; padding-left:1rem; border-left:2px solid var(--gold); opacity:0.9; line-height:1.5; }
 .work-price { display:inline-block; padding:.5rem 1rem; background:rgba(212,175,55,.2); border:1px solid var(--gold); border-radius:20px; color:var(--gold); font-weight:600; margin-top:.5rem; }
@@ -64,7 +68,7 @@ section { padding:6rem 0; position:relative; }
 .social-link:hover { background:var(--gold); color:var(--bg-deep); transform:translateY(-2px); }
 footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55,.2); color:var(--text-muted); }
 @keyframes fadeInUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
-@media (max-width:768px){ section{padding:4rem 0} .works-grid{grid-template-columns:1fr} .social-links{flex-direction:column;align-items:center} }
+@media (max-width:768px){ section{padding:4rem 0} .works-grid{grid-template-columns:1fr} .work-card{transform:none !important} .social-links{flex-direction:column;align-items:center} }
 </style>
 </head>
 <body>
@@ -148,9 +152,28 @@ fetch('content.json?v=' + Date.now())
    // Генерируем карточки произведений
 if (data.works && data.works.length > 0) {
   const grid = document.getElementById('works-grid');
-  data.works.forEach(work => {
+  const fragments = data.fragments || [];
+  let fragIndex = 0;
+  
+  data.works.forEach((work, idx) => {
+    // Вставляем поэтический мост перед 4-й карточкой (между рядами)
+    if (idx === 3 && fragments.length > 0) {
+      const bridge = document.createElement('div');
+      bridge.className = 'fragment-bridge';
+      bridge.textContent = fragments[0];
+      grid.appendChild(bridge);
+    }
+    
     const card = document.createElement('div');
     card.className = 'work-card';
+    
+    // Применяем наклон и сдвиг, если указаны
+    if (work.tilt) {
+      card.style.transform = `rotate(${work.tilt}deg)`;
+    }
+    if (work.pos) {
+      card.style.marginTop = `${work.pos}px`;
+    }
     
     let imageHTML = '';
     if (work.image) {
