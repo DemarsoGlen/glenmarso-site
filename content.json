@@ -58,7 +58,7 @@
       "price": "",
       "link": "#",
       "image": "images/scarlet-abyss.png.png"
-            "link": "#",
+      "link": "#",
       "image": "images/scarlet-abyss.png.png",
       "tilt": 4,
       "pos": 25
@@ -71,7 +71,7 @@
       "price": "",
       "link": "#",
       "image": "images/phlox.png"
-            "link": "#",
+      "link": "#",
       "image": "images/phlox.png",
       "tilt": -2,
       "pos": 0
@@ -83,17 +83,15 @@
       "quote": "Они брали, не возвращая. А потом наступил день, когда возвращать было уже нечего.",
       "price": "",
       "link": "#",
-      "image": "images/black-phoenix.png"
-            "link": "#",
       "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
     }
   ],
-    ,
   "fragments": [
     "Мгновение — не жертва, время не убийца. Одно другое оплодотворяет. И в этом парадокс: короче жизнь, и тем она полнее."
   ]
+}
 
   "club_title": "Клуб по интересам",
   "club_description": "Закрытое сообщество для тех, кто ценит фантастику, креатив и глубокие смыслы. Присоединяйтесь к клубу любителей вселенной Глена Марсо.",
