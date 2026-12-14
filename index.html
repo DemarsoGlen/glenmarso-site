@@ -6,10 +6,16 @@
 <title>Глен Марсо — Бутик произведений</title>
   <!-- Критические стили для переключателя языков -->
 <style>
-.lang-switch { position:fixed; top:1rem; right:1rem; z-index:100; display:flex; flex-wrap:nowrap; align-items:center; gap:0.3rem; font-family:'Orbitron',sans-serif; font-size:0.55rem; letter-spacing:0.05em; text-transform:uppercase; width:max-content; min-width:280px; }
-.lang-switch a { color:#a0a0b0; text-decoration:none; padding:0.25rem 0.4rem; border:1px solid transparent; border-radius:2px; transition:all 0.3s ease; background:rgba(10,14,39,0.85); backdrop-filter:blur(4px); white-space:nowrap; }
-.lang-switch a:hover { color:#fff; border-color:#d4af37; }
-.lang-switch a.active { color:#d4af37; border-color:#d4af37; background:rgba(212,175,55,0.1); }
+.lang-switch { position:fixed; top:1rem; right:1rem; z-index:100; display:flex; align-items:center; gap:0.5rem; font-family:'Orbitron',sans-serif; }
+.lang-switch a { width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.6rem; font-weight:700; letter-spacing:0.03em; color:#e8e8f0; text-decoration:none; border:1px solid var(--orbit); background:rgba(10,14,39,0.85); backdrop-filter:blur(4px); box-shadow:0 0 6px var(--orbit); transition:all 0.35s ease; position:relative; }
+.lang-switch a:hover { transform:scale(1.18); box-shadow:0 0 14px var(--orbit); color:#fff; }
+.lang-switch a.active { background:var(--orbit); color:#0a0e27; box-shadow:0 0 16px var(--orbit); }
+.lang-switch a:nth-child(1){--orbit:#d4af37}
+.lang-switch a:nth-child(2){--orbit:#00ced1}
+.lang-switch a:nth-child(3){--orbit:#6b4ee6}
+.lang-switch a:nth-child(4){--orbit:#ff7a18}
+.lang-switch a:nth-child(5){--orbit:#4ade80}
+.lang-switch a:nth-child(6){--orbit:#e8452c}
 </style>
 <meta name="description" content="Авторский бутик книг, музыки и артов Глена Марсо. Клуб любителей фантастики и креатива.">
   <link rel="alternate" hreflang="ru" href="https://glenmarso.com/" />
@@ -27,7 +33,7 @@
 :root { --bg-deep:#0a0e27; --gold:#d4af37; --purple:#6b4ee6; --cyan:#00ced1; --text-light:#fff; --text-muted:#a0a0b0; }
 body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--text-light); line-height:1.6; overflow-x:hidden; }
 .stars { position:fixed; inset:0; pointer-events:none; z-index:0; }
-.star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 3s infinite; }
+.star { position:absolute; background:#fff; border-radius:50%; animation:twinkle 6s infinite; }
 @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
   .container { max-width:1200px; margin:0 auto; padding:0 20px; position:relative; z-index:1; }
 .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
@@ -63,12 +69,12 @@ footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55
 </head>
 <body>
  <nav class="lang-switch" aria-label="Язык">
-  <a href="/" class="active">RUS</a>
-  <a href="/en/">ENG</a>
-  <a href="/de/">DEU</a>
-  <a href="/fr/">FRA</a>
-  <a href="/it/">ITA</a>
-  <a href="/es/">ESP</a>
+  <a href="/" class="active" title="Русский">R</a>
+  <a href="/en/" title="English">EN</a>
+  <a href="/de/" title="Deutsch">DE</a>
+  <a href="/fr/" title="Français">FR</a>
+  <a href="/it/" title="Italiano">IT</a>
+  <a href="/es/" title="Español">ES</a>
 </nav>
 <div class="stars" id="stars"></div>
 
@@ -181,7 +187,7 @@ for (let i = 0; i < 150; i++) {
   const s = document.createElement('div');
   s.className = 'star';
   const size = Math.random() * 3 + 1;
-  s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+  s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*6}s;animation-duration:${5+Math.random()*5}s`;
   box.appendChild(s);
 }
 
