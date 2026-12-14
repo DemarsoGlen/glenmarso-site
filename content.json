@@ -84,6 +84,8 @@
       "price": "",
       "link": "#",
       "image": "images/black-phoenix.png",
+            "link": "#",
+      "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
     }
