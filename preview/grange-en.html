@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grunge — Sample Excerpt | Glen Marso</title>
+<meta name="description" content="Sample excerpt from 'Grunge. Book One. The Mistress of the Copper Mountain' by Glen Marso.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0c0a09;--text:#ece7e0;--text-muted:#9a8f86;--rust:#e8452c;--ember:#ff7a18;--amber:#ff9d3b;
+    --grad-rust:linear-gradient(120deg,#ff3b1f,#ff7a18 55%,#ffb347);--line:rgba(232,69,44,0.35);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;
+    background-image:radial-gradient(ellipse at 50% 0%,rgba(232,69,44,0.10) 0%,transparent 60%);}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:tw 3s infinite;}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.045;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(12,10,9,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--ember);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--amber);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;position:relative;}
+  .stamp{position:absolute;top:0;right:0;font-family:'Oswald',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);border:1.5px solid var(--rust);padding:.3rem .6rem;transform:rotate(6deg);opacity:.7;}
+  .cover{display:block!important;max-width:300px!important;width:70%!important;margin:0 auto 2.5rem!important;border-radius:4px!important;box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(232,69,44,.25);}
+  .title-page h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(3.4rem,12vw,6.5rem);letter-spacing:.02em;line-height:.9;background:var(--grad-rust);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.4rem;}
+  .brush{width:60%;height:6px;margin:0 auto 1.4rem;background:var(--grad-rust);clip-path:polygon(0 40%,8% 0,20% 60%,33% 10%,46% 70%,60% 0,74% 55%,88% 10%,100% 50%,100% 100%,0 100%);}
+  .title-page .book-no{font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);margin-bottom:.5rem;}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--text);margin-bottom:1.6rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph-top{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .epigraph-top .who{display:block;margin-top:.6rem;font-style:normal;font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);}
+  .annotation{background:rgba(232,69,44,0.07);border-left:3px solid var(--rust);padding:2rem 2.2rem;margin:2.5rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);}
+  .annotation .diag{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:.8rem;}
+  .annotation .welcome{display:block;margin-top:1.2rem;font-style:italic;font-weight:600;font-size:1.25rem;color:var(--ember);}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--rust);}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body.verse p{margin-bottom:.55rem;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--rust);font-weight:600;font-family:'Oswald',sans-serif;}
+  .text-body .lyric{padding-left:1.4rem;border-left:2px solid var(--line);margin:1.2rem 0;font-style:italic;color:var(--text);}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--rust);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .cliffhanger{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cliffhanger p{font-style:italic;font-size:1.25rem;color:var(--text-muted);margin-bottom:1.8rem;}
+  .buy-button{display:inline-block;padding:1rem 2.4rem;background:var(--grad-rust);color:#1a0a05;text-decoration:none;border-radius:50px;font-family:'Oswald',sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;box-shadow:0 4px 20px rgba(232,69,44,.4);}
+  .buy-button:hover{transform:translateY(-3px);box-shadow:0 6px 30px rgba(232,69,44,.6);}
+  .platforms{margin-top:1.4rem;font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  .platforms a{color:var(--ember);text-decoration:none;margin:0 .4rem;transition:color .3s;}
+  .platforms a:hover{color:var(--amber);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  .preview-footer .press{font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--rust);margin-top:.5rem;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation{padding:1.5rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}.cover{max-width:240px;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/en/" class="back">← Home</a>
+  <span class="title">Sample Excerpt</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <span class="stamp">Rock-n-Roll</span>
+    <img class="cover" src="/images/grange-cover.png" alt="Cover of 'Grunge' — basement with guitars and bass drum 'Copper Mountain'">
+    <h1>Grunge</h1>
+    <div class="brush"></div>
+    <div class="book-no">Book One</div>
+    <div class="subtitle">The Mistress of the Copper Mountain</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Moscow · 2026</div>
+  </div>
+
+  <div class="epigraph-top">
+    "In this space, a strange but inevitable exchange is born: the muffled protest of the receiver meets the ecstatic convulsions of the donor."
+    <span class="who">— Alexander</span>
+  </div>
+
+  <div class="annotation">
+    <span class="diag">A diagnosis of the age</span>
+    In basements that smell of damp plaster and overheated tubes, nobody is looking for fame — they are looking for a sound that cuts the soul. Alexander, the leader of Copper Mountain, wants his guitar to weigh more than words. But grunge does not tolerate loneliness. Next to him appears Marina — a girl with the rare gift of hearing the silence between drumbeats — and Semyon — yesterday's enemy, a thrash musician whose speed finds no outlet. Together they forge a magic that cannot be resisted. From garage sketches to the main stage of a capital festival. From brawls behind your back to an honest handshake. From the first recording onto cheap tape to an album that blew up the music industry. This is a story about how rust turns into gold, and dirt into art. About music without a single false note, and about a love louder than any amplifier.
+    <span class="welcome">Welcome to the Amphibian Kingdom. Take off your masks. Here everything is played straight.</span>
+  </div>
+
+  <div class="chapter-label">Prologue</div>
+  <h2 class="chapter-title">Tuning Fork</h2>
+  <div class="text-body verse">
+    <p>This is not a genre. This is an exhale that built up for years, while jaws ached from other people's rules. It is born not on stage, but in the cracks between worn-out kennels and an unironed everyday life. Where the gloss cracks open, exposing the living tissue. And the music begins. And the poetry begins. We call it glamorous raggedness. Not out of despair, but out of honesty. The trampled gloss underfoot is not garbage — it is a map of the road. This is a torn style of life, where artificial comfort gave way to the draught of candour, where the mask slid off and left a face without makeup. Here reigns the beast of junk, raised to the rank of sacred text, and the sung drama that is not hidden behind a polite smile but brought into the light as the only proof of a pulse. In this space a strange yet inevitable exchange is born: the muffled protest of the receiver meets the ecstatic convulsions of the donor. Word, sound, gesture — everything is transmitted through a discharge. And in this chaos emerges the chic of an indigo blot — a random yet fatal pattern that cannot be corrected, only accepted as the fingerprint of a moment. This is a polished critique of polish, honed to a razor: to shatter a shop window you need not a fist, but a precise strike of meaning. Grunge laughs at imposed sweetness. It is Karlsson's revolt against strawberry jam — a deliberate refusal of saccharine promises, of the infantile "everything will be fine." It is the existential nausea of the blond beast, who looks into the mirror and sees not a face but a question without an answer, wrapped in bright packaging. We do not seek answers. We record the vibration. In the dry residue remains the abraded side of glamour. Not polished — suffered through. Not for display, but for breathing. These poems and this novella are not a beautified reality, but its honest cross-section. Open the page. Breathe in the mellow scents of autumn grass. Nothing here is slicked down. Everything here breathes.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Chapter 1</div>
+  <h2 class="chapter-title">Grunge Ballistics</h2>
+  <div class="text-body">
+    <p>The basement "perfumed" of damp plaster, cigarette butts and overheated electronics. The single lamp on the ceiling flickered, syncing with the hum of an old Fender Bassman. Alexander sat squatting, turning the knobs on a distortion pedal. He was in no hurry. For him, sound is not volume — it is weight. He needed the guitar to tear, to press down. He needed the air in the room to thicken to the state of jelly.</p>
+    <p>— Ready? — Pashka's voice, the drummer, rang out like metal scraping on concrete. He was already behind the kit, sticks spinning in his fingers, poised to strike.</p>
+    <p>Alexander nodded and rose. Threw the strap over his shoulder. His fingers felt the chill of the strings.</p>
+    <p>He closed his eyes. Behind the lids lay the city outside: shop windows, neon signs, people in brands, hurrying about their business. And the quiet, crushing contrast with what was happening here, in this concrete sack, set an itch under his skin.</p>
+    <p>And he struck the strings.</p>
+    <p>The chord flew out as a heavy, dirty clot. The echo hit the walls and came back, smeared, but powerful.</p>
+    <p class="lyric">— Tattoos, — Alexander rasped, barely hitting the melody, more exhaling the words in time with the kick-drum Pashka had started beating, — drums, brands...</p>
+    <p>The bassist, a silent athlete nicknamed Blok, came in with his part. The sound grew dense.</p>
+    <p>— ...shards of lightning in broken mirrors...</p>
+    <p>Alexander opened his eyes. In the reflection of the tarnished glass covering the ventilation, he saw the three of them. Distorted, sweaty, but as one.</p>
+    <p>— Ballistics of guitar arpeggios — he began to play a riff, hard, angular. Every note was like a gunshot. — Brutal roar of mad rebels!</p>
+    <p>Alexander was in full swing now. His legs moved on their own, his body swayed to the beat.</p>
+    <p>— Eclecticism of clinical minors! — he shouted in a mocking tone, stomping the fuzz pedal. The sound turned into a wall. — Post-apocalypse of glamour bubbles!</p>
+    <p>This line stuck in his throat. It was the most important one. All this outer world, this gloss — it was fake. But this... This hurts. This is dirty. This is real.</p>
+    <p class="lyric">— No brakes... — to the shriek in the turn!</p>
+    <p>Pashka began to speed up, breaking the rhythm, creating that very sensation of falling. Alexander slid his palm along the strings, drawing out a shriek like a siren.</p>
+    <p>— Fell off the stage — as if a hailstorm had passed!</p>
+    <p>He dropped to his knees, still playing. The guitar groaned under his fingers.</p>
+    <p class="lyric">— The ribbed genius of gloomy back alleys! Charged, scraping rock-and-roll!</p>
+    <p>The last chord hung in the air, slowly dying out in feedback. The basement fell silent — only heavy breathing and the hum of the lamp.</p>
+    <p>Alexander raised his head slowly. Pashka was spinning his sticks. Blok nodded.</p>
+    <p>— Not bad, — Alexander said quietly. — That's it.</p>
+    <p>Through the thick basement walls, from somewhere above, came a muffled, rhythmic pounding. Someone else was playing in the next box. Clean, technical, but without that dirt, without that pain.</p>
+    <p>Alexander winced. — The neighbours, — he muttered. — Beating out their "hits" again.</p>
+  </div>
+
+  <div class="cliffhanger">
+    <p>Who is playing behind the wall? How will rust become gold, and yesterday's enemy — part of the sound? The answer is in the full version of the book.</p>
+    <a href="#" class="buy-button" target="_blank" rel="noopener">Buy</a>
+    <div class="platforms">
+      Also available on:
+      <a href="#" target="_blank">Amazon</a> ·
+      <a href="#" target="_blank">Apple Books</a> ·
+      <a href="#" target="_blank">Kobo</a> ·
+      <a href="#" target="_blank">Draft2Digital</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. All rights reserved.<br>
+    Sample excerpt. The full version is available on partner platforms.
+    <div class="press">Rebel Press</div>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p, .text-body .lyric, .text-body .quote-inline, .epigraph-top, .annotation').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/en/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+const box=document.getElementById('stars');
+for(let i=0;i<120;i++){const s=document.createElement('div');s.className='star';const z=Math.random()*2.5+0.5;
+  s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;box.appendChild(s);}
+</script>
+</body>
+</html>
