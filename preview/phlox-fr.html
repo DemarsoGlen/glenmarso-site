@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phlox — Extrait | Glen Marso</title>
+<meta name="description" content="Extrait de 'Phlox' de Glen Marso. Un roman de science-fiction.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0f0a08;--text:#ece7e0;--text-muted:#9a8f86;--crimson:#dc143c;--fire:#ff8c00;--gold:#ffd700;
+    --grad-fire:linear-gradient(120deg,#dc143c,#ff8c00 55%,#ffd700);--line:rgba(255,140,0,0.35);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;
+    background-image:radial-gradient(ellipse at 50% 0%,rgba(220,20,60,0.08) 0%,transparent 60%);}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:tw 5s infinite;}
+  @keyframes tw{0%,100%{opacity:.2}50%{opacity:.7}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(15,10,8,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--fire);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--gold);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;position:relative;}
+  .stamp{position:absolute;top:0;right:0;font-family:'Oswald',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--crimson);border:1.5px solid var(--crimson);padding:.3rem .6rem;transform:rotate(6deg);opacity:.7;}
+  .cover{display:block!important;max-width:300px!important;width:70%!important;margin:0 auto 2.5rem!important;border-radius:4px!important;box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(255,140,0,.25);}
+  .title-page h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(3.4rem,12vw,6.5rem);letter-spacing:.02em;line-height:.9;background:var(--grad-fire);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.4rem;}
+  .brush{width:60%;height:6px;margin:0 auto 1.4rem;background:var(--grad-fire);clip-path:polygon(0 40%,8% 0,20% 60%,33% 10%,46% 70%,60% 0,74% 55%,88% 10%,100% 50%,100% 100%,0 100%);}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--text);margin-bottom:1.6rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph-top{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .annotation{background:rgba(255,140,0,0.07);border-left:3px solid var(--fire);padding:2rem 2.2rem;margin:2.5rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);}
+  .annotation .diag{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--crimson);}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--crimson);font-weight:600;font-family:'Oswald',sans-serif;}
+  .gloss{border-left:2px solid var(--fire);padding-left:1.5rem;margin:2rem 0;font-style:italic;color:var(--text-muted);font-size:1.1rem;line-height:1.8;}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--fire);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .cliffhanger{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cliffhanger p{font-style:italic;font-size:1.25rem;color:var(--text-muted);margin-bottom:1.8rem;}
+  .buy-button{display:inline-block;padding:1rem 2.4rem;background:var(--grad-fire);color:#0f0a08;text-decoration:none;border-radius:50px;font-family:'Oswald',sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;box-shadow:0 4px 20px rgba(255,140,0,.4);}
+  .buy-button:hover{transform:translateY(-3px);box-shadow:0 6px 30px rgba(255,140,0,.6);}
+  .platforms{margin-top:1.4rem;font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  .platforms a{color:var(--fire);text-decoration:none;margin:0 .4rem;transition:color .3s;}
+  .platforms a:hover{color:var(--gold);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  .preview-footer .press{font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--crimson);margin-top:.5rem;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation,.gloss{padding-left:1rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}.cover{max-width:240px;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/fr/" class="back">← Retour</a>
+  <span class="title">Extrait</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <span class="stamp">Science-fiction</span>
+    <img class="cover" src="/images/phlox.png" alt="Couverture de 'Phlox' — une fleur-étoile de feu">
+    <h1>Phlox</h1>
+    <div class="brush"></div>
+    <div class="subtitle">Quand l'Univers regarde en retour</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Moscou · 2026</div>
+  </div>
+
+  <div class="epigraph-top">
+    « La science ne ment pas quand elle se tait sur l'inexplicable — elle le met simplement en file d'attente, poliment mais fermement, comme un fonctionnaire écartant une demande sans le bon cachet. »
+  </div>
+
+  <div class="annotation">
+    <span class="diag">Une percée</span>
+    Il a brillé dans un spectre pour lequel il n'y avait pas d'étagère dans la base de données. Il a regardé en retour. Et il est entré dans un homme qui avait désappris à sentir pour ne pas se tromper. Une histoire sur ce qui arrive quand l'Univers cesse d'être un objet d'observation et devient un interlocuteur. Et que l'intuition devient le seul moyen de survivre.
+  </div>
+
+  <div class="chapter-label">Prologue</div>
+  <h2 class="chapter-title">AT2024-something</h2>
+  <div class="text-body">
+    <p>Les télescopes d'observation automatisés — la Zwicky Transient Facility, ATLAS, une douzaine d'autres nommés par des acronymes secs, comme s'ils avaient honte de leur propre fonction poétique — scrutent le ciel chaque nuit à la recherche de ce qui change. Un sursaut de supernova, un astéroïde, une comète, un pixel surexposé par un avion. Une machine ne sait pas s'étonner — elle ne sait que classer, et en cela réside peut-être la principale tragicomédie de l'astronomie moderne : l'univers est encore capable d'un véritable miracle, mais le premier à le rencontrer est un convoyeur entraîné à trier les miracles dans les rubriques d'une base de données.</p>
+    <p>La nuit dont il sera question, l'algorithme a enregistré un objet qui a brillé dans un spectre pour lequel il n'y avait pas d'étagère prête. Pas une nova, pas une supernova, pas une variable de type Mira — la luminosité croissait de manière non linéaire, la couleur changeait non selon la loi d'un corps refroidissant, mais comme par caprice propre, facultatif : du rubis profond à l'or presque solaire et retour, sautant toutes les nuances intermédiaires convenables à la physique.</p>
+  </div>
+
+  <div class="gloss">
+    <p>Glose première, méthodologique. La science ne ment pas quand elle se tait sur l'inexplicable — elle le met simplement en file d'attente, poliment mais fermement, comme un fonctionnaire écartant une demande sans le bon cachet. L'objet a reçu un indice temporaire — AT2024-something — et a été passé dans la file d'attente pour « observation ultérieure », ce qui, en termes humains, signifiait l'oubli, poliment emballé dans la bureaucratie de l'urgence.</p>
+  </div>
+
+  <div class="text-body">
+    <p>Personne n'a remarqué que dans les trois secondes avant de disparaître du champ de vision, l'objet a réussi à faire quelque chose qu'aucune étoile ne fait : il a regardé en retour. Pas au sens optique — un télescope enregistre des photons, pas des regards — mais le vecteur de son dernier, plus brillant impulse est tombé précisément sur ce point de la surface terrestre où, à cette même heure, contemplant le même ciel sans aucun télescope, se tenait un ingénieur très fatigué.</p>
+  </div>
+
+  <div class="gloss">
+    <p>Glose seconde, ironique, mais non sans sympathie. L'humanité a longtemps eu une solution technique pour presque tout — sauf une : elle n'a jamais inventé un instrument qui détermine quand on la regarde. Nous captons les ondes gravitationnelles de la collision de trous noirs à un milliard d'années-lumière, mais nous manquons un regard dirigé ici et maintenant — parce qu'un regard, contrairement à une onde, ne laisse de trace dans aucune équation.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Chapitre 1</div>
+  <h2 class="chapter-title">Centre de données « Aurore », secteur D</h2>
+  <div class="text-body">
+    <p>Viktor Stoujine n'aimait pas le mot « intuition » — il le considérait comme un pseudonyme poli pour des données non traitées que le cerveau avait été trop paresseux pour traiter honnêtement. Douze ans dans l'industrie lui avaient appris : tout ce qui semble un pressentiment, à y regarder de plus près, s'avère être une corrélation que personne ne s'est donné la peine de calculer. Il dirigeait le département responsable du système adaptatif de distribution de charge dans l'un des plus grands centres de données de la région médiane — précisément l'« Aurore », secteur D, où les racks étaient refroidis par immersion dans un fluide diélectrique, et les décisions sur quel serveur décharger, lequel redémarrer, lequel déclarer sans espoir et radier, n'étaient pas prises par un humain, mais par un modèle que Viktor lui-même avait un jour entraîné à être plus rapide et plus objectif que tout ingénieur de service.</p>
+    <p>Il en était fier non par vanité, mais comme un chirurgien est fier d'une couture propre : moins de souffrance par unité de décision — telle était toute son éthique, simple comme une table de vérité. Viktor avait depuis longtemps résolu pour lui-même la principale question morale du siècle — non philosophiquement, mais à la manière d'un ingénieur : là où le sentiment gêne la précision, le sentiment doit être éliminé, non parce que le sentiment est mauvais en soi, mais parce que le prix d'une erreur causée par l'affect est toujours plus élevé que le prix d'une décision froidement pesée. Il n'était pas un homme sans sentiments. Il était un homme qui avait méthodiquement, année après année, désappris à laisser le sentiment voter.</p>
+    <p>Cette nuit-là, le système de refroidissement du secteur D a connu une panne — une panne banale, ennuyeuse d'un point de vue technique, de celles qui arrivent une fois par trimestre et dont on parle ensuite dans un rapport en une seule ligne : surtension, défaillance du circuit de secours, surchauffe des disques du rack 14. L'automatisation aurait dû réagir avant un humain — et elle a réagi, seulement incorrectement : le modèle, entraîné à minimiser le temps d'arrêt, a décidé de continuer à charger le rack en feu pendant encore quatre-vingt-dix secondes, jusqu'à ce que la transaction critique soit terminée. Quatre-vingt-dix secondes — pas grand-chose à l'échelle humaine. À l'échelle du fluide diélectrique bouillant lors de la rupture d'isolation — une toute petite éternité.</p>
+    <p>Viktor était dans la salle des serveurs quand le rack 14 a brillé — non pas de flamme au sens habituel, mais d'un éclair rapide, presque silencieux de vapeurs surchauffées qui a léché le plafond et s'est éteint une seconde avant le déclenchement du système d'extinction. Il se tenait à trois mètres, trop près pour le protocole et trop loin pour réparer quoi que ce soit avec ses mains — il regardait simplement, comme on regarde une chose irréparable, déjà arrivée.</p>
+  </div>
+
+  <div class="gloss">
+    <p>Note en marge, physique. Le rayonnement d'un corps noir obéit à la loi de Planck sans faille, à une condition : le corps doit rester noir, c'est-à-dire ne pas avoir de volonté propre quant à la couleur dans laquelle il brille. L'éclair au-dessus du rack 14, capturé sur les caméras de surveillance, n'a pas obéi à cette condition. Les ingénieurs qui ont examiné la vidéo une semaine plus tard attribueraient le spectre rouge-or anormal de l'éclair à un artefact de la matrice de la caméra — l'explication la plus ennuyeuse et la plus commode de toutes les possibles, et donc la plus probable pour un rapport que personne ne voulait compliquer.</p>
+  </div>
+
+  <div class="text-body">
+    <p>Viktor n'a pas senti de brûlure. C'était la première chose qu'il s'est notée à lui-même avec un calme professionnel — non de la gratitude, mais précisément de l'observation, l'habitude de cataloguer les données avant l'émotion : la peau de sa main gauche, la plus proche de l'éclair, a rougi comme d'un long soleil, mais n'a pas fait de cloques, n'a pas fait mal, et une minute plus tard la couleur a complètement disparu, ne laissant qu'une sensation étrange, inexplicable — non de douleur, mais de saturation, comme si la main avait pour la première fois depuis longtemps reçu exactement ce qu'elle voulait, bien qu'une main, bien sûr, ne puisse rien vouloir, et Viktor a immédiatement corrigé la formulation dans sa tête à la correcte : « une sensation interprétée comme saturation ».</p>
+    <p>Il n'a pas perdu conscience. Il n'a vu aucune vision. Rien de cinématographique ne s'est produit — et cette absence de drame était peut-être le détail le plus dramatique de toute la scène : une créature qui s'était tirée de l'échelle de la floraison galactique dans les limites d'un seul tronc nerveux est entrée en lui silencieusement, comme entre dans une pièce celui qui a depuis longtemps appris que frapper attire plus d'attention qu'une porte ouverte.</p>
+    <p>Le premier signe que quelque chose s'était tout de même produit n'était pas une pensée, mais son absence : pendant les quarante minutes suivantes, Viktor a rédigé le rapport d'incident avec une facilité inhabituelle, presque étrangère, choisissant les formulations non par analyse, mais — comme il lui a semblé un instant et qu'il a immédiatement rejeté, l'attribuant à la fatigue — par reconnaissance, comme s'il avait déjà une fois vu le texte fini de ce rapport et s'en souvenait maintenant mot pour mot.</p>
+    <p>Il a levé la tête de l'écran une fois — quand il a ressenti, sans aucune raison visible, un désir aigu, physiquement palpable, de casser quelque chose à mains nues. Le désir a duré trois secondes, exactement aussi longtemps que le dernier impulse de l'objet AT2024-something avait duré avant de disparaître des télescopes — et Viktor, habitué à ne pas faire confiance aux données non traitées, l'a attribué par habitude à la fatigue, au stress, au manque de sommeil, à n'importe quoi de la longue liste des causes rationnellement admissibles.</p>
+    <p>Il ne savait pas que cette liste, dans son cas, devait être complétée d'un point pour lequel il n'existait pas encore de case : quelque part à la jonction du rubis et de l'or, dans un corps qui jusqu'à cette nuit n'avait pas pu vouloir plus fort que ne l'exigeait la fiche de poste, pour la première fois en douze ans quelque chose s'est agité qui refusait d'être compté.</p>
+  </div>
+
+  <div class="gloss">
+    <p>Glose troisième, la dernière dans ce chapitre, sans prétention à la conclusion. Une créature habituée à voir l'histoire d'une espèce en un seul souffle respire maintenant par les mêmes poumons qu'un homme pour qui un souffle est exactement un souffle — mesuré, efficace, dépourvu de gaspillage. Qui dans cette union sera le maître et qui l'élève est une question à laquelle l'univers ne semble pas pressé de répondre. Peut-être parce que la réponse n'existe pas encore. Peut-être parce qu'elle doit encore être soufferte — par les deux à la fois, d'un seul, maintenant commun, corps.</p>
+  </div>
+
+  <div class="cliffhanger">
+    <p>Qu'est-il arrivé à Viktor ? Qui le regardait depuis les profondeurs du spectre ? La réponse se trouve dans la version complète du livre.</p>
+    <a href="#" class="buy-button" target="_blank" rel="noopener">Acheter</a>
+    <div class="platforms">
+      Également disponible sur :
+      <a href="#" target="_blank">Amazon</a> ·
+      <a href="#" target="_blank">Apple Books</a> ·
+      <a href="#" target="_blank">Kobo</a> ·
+      <a href="#" target="_blank">Draft2Digital</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Tous droits réservés.<br>
+    Extrait. La version complète est disponible sur les plateformes partenaires.
+    <div class="press">Rebel Press</div>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p, .gloss, .annotation, .epigraph-top').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Source : glenmarso.com/fr/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+const box=document.getElementById('stars');
+for(let i=0;i<120;i++){const s=document.createElement('div');s.className='star';const z=Math.random()*2.5+0.5;
+  s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*5}s`;box.appendChild(s);}
+</script>
+</body>
+</html>
