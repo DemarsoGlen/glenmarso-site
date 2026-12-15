@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Phoenix — Sample Excerpt | Glen Marso</title>
+<meta name="description" content="Sample excerpt from 'Black Phoenix' by Glen Marso. A post-apocalyptic horror parable.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0f0f14;--text:#d8d4cc;--text-muted:#8a8580;--ash:#7b68ae;--smoke:#9b88ce;--ember:#a898d8;
+    --grad-ash:linear-gradient(120deg,#4a4a5e,#7b68ae 55%,#9b88ce);--line:rgba(123,104,174,0.35);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;
+    background-image:radial-gradient(ellipse at 50% 0%,rgba(123,104,174,0.08) 0%,transparent 60%);}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:tw 5s infinite;}
+  @keyframes tw{0%,100%{opacity:.2}50%{opacity:.7}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(15,15,20,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--smoke);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--ember);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;position:relative;}
+  .stamp{position:absolute;top:0;right:0;font-family:'Oswald',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ash);border:1.5px solid var(--ash);padding:.3rem .6rem;transform:rotate(6deg);opacity:.7;}
+  .cover{display:block!important;max-width:300px!important;width:70%!important;margin:0 auto 2.5rem!important;border-radius:4px!important;box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(123,104,174,.25);}
+  .title-page h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(3.4rem,12vw,6.5rem);letter-spacing:.02em;line-height:.9;background:var(--grad-ash);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.4rem;}
+  .brush{width:60%;height:6px;margin:0 auto 1.4rem;background:var(--grad-ash);clip-path:polygon(0 40%,8% 0,20% 60%,33% 10%,46% 70%,60% 0,74% 55%,88% 10%,100% 50%,100% 100%,0 100%);}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--text);margin-bottom:1.6rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph-top{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .annotation{background:rgba(123,104,174,0.07);border-left:3px solid var(--ash);padding:2rem 2.2rem;margin:2.5rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);}
+  .annotation .diag{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ember);display:block;margin-bottom:.8rem;}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ember);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--ash);}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--ash);font-weight:600;font-family:'Oswald',sans-serif;}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--ash);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .prologue-copy{background:rgba(123,104,174,0.04);border:1px solid rgba(123,104,174,0.15);padding:1.5rem 1.8rem;margin:1.5rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);border-radius:2px;}
+  .prologue-copy .copy-label{font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--smoke);display:block;margin-bottom:.8rem;opacity:.7;}
+  .cliffhanger{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cliffhanger p{font-style:italic;font-size:1.25rem;color:var(--text-muted);margin-bottom:1.8rem;}
+  .buy-button{display:inline-block;padding:1rem 2.4rem;background:var(--grad-ash);color:#0f0f14;text-decoration:none;border-radius:50px;font-family:'Oswald',sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;box-shadow:0 4px 20px rgba(123,104,174,.4);}
+  .buy-button:hover{transform:translateY(-3px);box-shadow:0 6px 30px rgba(123,104,174,.6);}
+  .platforms{margin-top:1.4rem;font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  .platforms a{color:var(--smoke);text-decoration:none;margin:0 .4rem;transition:color .3s;}
+  .platforms a:hover{color:var(--ember);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  .preview-footer .press{font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ash);margin-top:.5rem;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation{padding:1.5rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}.cover{max-width:240px;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/en/" class="back">← Home</a>
+  <span class="title">Sample Excerpt</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <span class="stamp">Horror Parable</span>
+    <img class="cover" src="/images/black-phoenix.png" alt="Cover of 'Black Phoenix' — black bird on ashen-violet background">
+    <h1>Black Phoenix</h1>
+    <div class="brush"></div>
+    <div class="subtitle">If hell exists, it lies ahead of humanity</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Moscow · 2026</div>
+  </div>
+
+  <div class="epigraph-top">
+    "The fire still burns, but it consumes nothing. Wounds do not close. The dead remain among the living."
+  </div>
+
+  <div class="annotation">
+    <span class="diag">A Warning</span>
+    There is no villain in this book and no punishment from above. There is only what remains when a civilization accustomed to consuming exhausts its time limit for returning what it has taken. The world did not die — it stopped at the moment when humanity took everything it could from it and gave nothing back. The phoenix in it is black: it has already done its work.
+  </div>
+
+  <div class="chapter-label">Prologue</div>
+  <h2 class="chapter-title">The Article That Loses Paragraphs</h2>
+  
+  <p style="font-style:italic;color:var(--text-muted);text-align:center;margin-bottom:2rem;font-size:1.05rem;">From the archive of the settlement of Podkova. Six copies of a single article were found. Copied by hand: the ink does not dry, the sheets cannot be folded, they were laid out on tables. The order was restored by length.</p>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy One</span>
+    <p>PHOENIX (Gr. φοῖνιξ) — a mythical bird, existing in a single specimen. In the Egyptian tradition it is associated with the bird Bennu, the soul of Ra. According to Herodotus, it came from Arabia once every five hundred years and carried to the Temple of the Sun the body of its father, enclosed in an egg of myrrh. In Roman authors it builds its own nest of incense, burns, and from the ashes (according to Pliny, from the bone marrow) emerges a worm that becomes a new bird. Christians saw in it an image of resurrection. In modern times — a symbol of renewal through destruction.</p>
+  </div>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy Two</span>
+    <p>PHOENIX (Gr. φοῖνιξ) — a mythical bird, existing in a single specimen. In the Egyptian tradition it is associated with the bird Bennu, the soul of Ra. According to Herodotus, it came from Arabia once every five hundred years and carried to the Temple of the Sun the body of its father, enclosed in an egg of myrrh. In Roman authors it builds its own nest of incense and burns.</p>
+  </div>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy Three</span>
+    <p>PHOENIX — a mythical bird, existing in a single specimen. In the Egyptian tradition it is associated with the bird Bennu, the soul of Ra. According to Herodotus, it came from Arabia once every five hundred years and carried to the Temple of the Sun the body of its father, enclosed in an egg of myrrh.</p>
+  </div>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy Four</span>
+    <p>PHOENIX — a bird, existing in a single specimen. It came once every five hundred years and carried the body of its father.</p>
+  </div>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy Five</span>
+    <p>PHOENIX — a bird. There was one.</p>
+  </div>
+
+  <div class="prologue-copy">
+    <span class="copy-label">Copy Six</span>
+    <p>PHOENIX</p>
+  </div>
+
+  <p style="font-style:italic;color:var(--text-muted);text-align:center;margin:2rem 0;font-size:1.1rem;line-height:1.8;">All the scribes omitted different things, but each omitted the same thing: the word about rebirth. Not one could explain why the hand would not write it. I give the copies in this order because someone must remember the order in which we forget.</p>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Chapter 1</div>
+  <h2 class="chapter-title">Six in the Morning</h2>
+  <div class="text-body">
+    <p>The end of the world was awaited as an event. It turned out to be a condition. A lingering one.</p>
+    <p>The furnace was lit at six, as it had been every morning before. By that day there had been one thousand one hundred and thirteen of them.</p>
+    <p>Anfisa opened the valve, waited for the click, and stepped back. The flame rose — blue at the base, yellow at the tip. The sound was the same: low, with a slight tremor by which one used to tell by ear whether it was burning well. The thermometer on the panel read nine hundred. The figure went into the log below yesterday's: "Day 1113. 06:02. 900." Above it ran pages of identical lines, written in one hand and one pressure.</p>
+    <p>The chimney above the crematorium had not smoked since the very first day. This was noticed before anything else. Smoke was the only thing visible from a distance in Podkova, and by it people knew that someone in the area was being sent off. Now the chimney stood above the roof like a middle finger raised to no one in particular in an empty room.</p>
+    <p>A red stripe crossed the palm of her right hand. The burn remained from the first week: Anfisa had grabbed the door without a glove, not yet knowing that the pain would never pass. The stripe was exactly as it had been in that minute: neither darker nor paler, the edges unhealed. There was no point in bandaging it. One could get used to it, and Anfisa got used to it, as one gets used to a neighbour on the stairwell: you stop saying hello, but you never stop noticing.</p>
+    <p>She drank tea in sips. The thirst was not quenched, but the stomach filled, and two sips came out to more than the volumes allowed. They learned this at once and learned it dearly. In the first autumn in Podkova there were people who drank as long as they could, and now they sit on the porches of their houses as sacks of water. Alive. Anfisa passed them in the mornings and did not look.</p>
+    <p>On chamber number two hung a tag, and she read it every morning the way one reads a schedule. The surname on the tag was her surname. They had brought him the evening before, the cremation was scheduled for eight the next morning, and Anfisa already knew then that she would do everything herself, without entrusting it to anyone. The next morning came. Boris remained lying. The hair on his forehead lay as she had placed it with her palm that evening, and for three years the flame had stood over it without moving a single strand. She did not lift the chamber lid. To lift it meant to decide, and decisions in this world cost too much, and no one was in a hurry to make them.</p>
+    <p>The ash box was empty. She took it out as she always did, ran the brush over the bottom, and put it back. The brush came out clean. Twenty-three years of work had taught Anfisa to value the moment when nothing remains in the box. Now that moment did not end.</p>
+    <p>Cooling remained. Why they left precisely that, they argued for a long time and to no avail.</p>
+    <p>Someone knocked twice, quietly. Anfisa did not go to open at once. First she closed the valve, then checked that it was closed. She put the log in the desk drawer and pushed it in all the way. The flame died slowly, and in this too there was a habit — not hers, but the world's: even it knew what a decent end looked like, and showed it once a day, in one room, to one woman.</p>
+    <p>The knock came again. Anfisa wiped her hands on her apron. The red stripe on her palm was as red as it had always been.</p>
+  </div>
+
+  <div class="cliffhanger">
+    <p>Who knocked at the door of the crematorium? What became of a world where fire burns but does not consume? The answer is in the full version of the book.</p>
+    <a href="#" class="buy-button" target="_blank" rel="noopener">Buy</a>
+    <div class="platforms">
+      Also available on:
+      <a href="#" target="_blank">Amazon</a> ·
+      <a href="#" target="_blank">Apple Books</a> ·
+      <a href="#" target="_blank">Kobo</a> ·
+      <a href="#" target="_blank">Draft2Digital</a>
+    </div>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. All rights reserved.<br>
+    Sample excerpt. The full version is available on partner platforms.
+    <div class="press">Rebel Press</div>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p, .prologue-copy p, .annotation, .epigraph-top').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/en/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+const box=document.getElementById('stars');
+for(let i=0;i<120;i++){const s=document.createElement('div');s.className='star';const z=Math.random()*2.5+0.5;
+  s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*5}s`;box.appendChild(s);}
+</script>
+</body>
+</html>
