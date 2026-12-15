@@ -45,6 +45,17 @@
     },
         {
       "type": "book",
+      "title": "Phlox",
+      "description": "Fantascienza su un oggetto misterioso — metà stella, metà essere vivente, intelligente e altamente sviluppato, che cerca di penetrare nella civiltà umana per porre le proprie domande su altre forme di mente e vita.",
+      "quote": "È brillato in uno spettro per cui non c'era posto nel database. Ha ricambiato lo sguardo.",
+      "price": "",
+      "link": "/preview/phlox-it.html",
+      "image": "images/phlox.png",
+      "tilt": -2,
+      "pos": 0
+    },
+        {
+      "type": "book",
       "title": "La Fenice Nera",
       "description": "Una parabola horror post-apocalittica su una civiltà che prendeva senza restituire — e su ciò che accade quando non c'è più nulla da restituire. La fenice in esso è nera: ha già fatto il suo lavoro.",
       "quote": "Il fuoco brucia ancora, ma non consuma nulla. Le ferite non si chiudono. I morti restano tra i vivi.",
