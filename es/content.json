@@ -42,6 +42,17 @@
       "price": "",
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
+    },
+        {
+      "type": "book",
+      "title": "El Fénix Negro",
+      "description": "Una parábola de terror post-apocalíptica sobre una civilización que tomaba sin devolver — y sobre lo que ocurre cuando ya no hay nada que devolver. El fénix en ella es negro: ya ha hecho su trabajo.",
+      "quote": "El fuego sigue ardiendo, pero no consume nada. Las heridas no se cierran. Los muertos permanecen entre los vivos.",
+      "price": "",
+      "link": "/preview/black-phoenix-es.html",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ],
 
