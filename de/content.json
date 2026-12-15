@@ -42,6 +42,17 @@
       "price": "",
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
+    },
+        {
+      "type": "book",
+      "title": "Der Schwarze Phönix",
+      "description": "Eine postapokalyptische Horror-Parabel über eine Zivilisation, die nahm, ohne zurückzugeben — und darüber, was kommt, wenn es nichts mehr zurückzugeben gibt. Der Phönix in ihr ist schwarz: er hat seine Arbeit bereits getan.",
+      "quote": "Das Feuer brennt noch, aber es verzehrt nichts. Wunden schließen sich nicht. Die Toten bleiben unter den Lebenden.",
+      "price": "",
+      "link": "/preview/black-phoenix-de.html",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ],
 
