@@ -42,6 +42,17 @@
       "price": "",
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
+    },
+        {
+      "type": "book",
+      "title": "La Fenice Nera",
+      "description": "Una parabola horror post-apocalittica su una civiltà che prendeva senza restituire — e su ciò che accade quando non c'è più nulla da restituire. La fenice in esso è nera: ha già fatto il suo lavoro.",
+      "quote": "Il fuoco brucia ancora, ma non consuma nulla. Le ferite non si chiudono. I morti restano tra i vivi.",
+      "price": "",
+      "link": "/preview/black-phoenix-it.html",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ],
 
