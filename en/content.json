@@ -28,6 +28,17 @@
     },
         {
       "type": "book",
+      "title": "Phlox",
+      "description": "Science fiction about a mysterious object — half-star, half-living being, intelligent and highly advanced, trying to break into human civilization to ask its own questions about other forms of mind and life.",
+      "quote": "It flared in a spectrum for which there was no shelf in the database. It looked back.",
+      "price": "",
+      "link": "/preview/phlox-en.html",
+      "image": "images/phlox.png",
+      "tilt": -2,
+      "pos": 0
+    },
+        {
+      "type": "book",
       "title": "Black Phoenix",
       "description": "A post-apocalyptic horror parable about a civilization that took without giving back — and about what comes when there is nothing left to return. The phoenix in it is black: it has already done its work.",
       "quote": "The fire still burns, but it consumes nothing. Wounds do not close. The dead remain among the living.",
