@@ -25,6 +25,17 @@
       "price": "",
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
+    },
+        {
+      "type": "book",
+      "title": "Black Phoenix",
+      "description": "A post-apocalyptic horror parable about a civilization that took without giving back — and about what comes when there is nothing left to return. The phoenix in it is black: it has already done its work.",
+      "quote": "The fire still burns, but it consumes nothing. Wounds do not close. The dead remain among the living.",
+      "price": "",
+      "link": "/preview/black-phoenix-en.html",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ]
 }
