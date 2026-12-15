@@ -45,6 +45,17 @@
     },
         {
       "type": "book",
+      "title": "Phlox",
+      "description": "Ciencia ficción sobre un objeto misterioso — mitad estrella, mitad ser vivo, inteligente y altamente desarrollado, que intenta penetrar en la civilización humana para hacer sus propias preguntas sobre otras formas de mente y vida.",
+      "quote": "Brilló en un espectro para el que no había estante en la base de datos. Miró de vuelta.",
+      "price": "",
+      "link": "/preview/phlox-es.html",
+      "image": "images/phlox.png",
+      "tilt": -2,
+      "pos": 0
+    },
+        {
+      "type": "book",
       "title": "El Fénix Negro",
       "description": "Una parábola de terror post-apocalíptica sobre una civilización que tomaba sin devolver — y sobre lo que ocurre cuando ya no hay nada que devolver. El fénix en ella es negro: ya ha hecho su trabajo.",
       "quote": "El fuego sigue ardiendo, pero no consume nada. Las heridas no se cierran. Los muertos permanecen entre los vivos.",
