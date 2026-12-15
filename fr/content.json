@@ -43,6 +43,17 @@
       "price": "",
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
+    },
+        {
+      "type": "book",
+      "title": "Le Phénix Noir",
+      "description": "Une parabole horrifique post-apocalyptique sur une civilisation qui prenait sans rendre — et sur ce qui arrive quand il n'y a plus rien à rendre. Le phénix y est noir : il a déjà fait son travail.",
+      "quote": "Le feu brûle encore, mais il ne consume rien. Les plaies ne se ferment pas. Les morts restent parmi les vivants.",
+      "price": "",
+      "link": "/preview/black-phoenix-fr.html",
+      "image": "images/black-phoenix.png",
+      "tilt": 3,
+      "pos": -20
     }
   ],
 
