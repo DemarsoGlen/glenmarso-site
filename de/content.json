@@ -45,6 +45,17 @@
     },
         {
       "type": "book",
+      "title": "Scarlet Abyss",
+      "description": "Eine düstere Cyberpunk-Parabel über den Preis des Bewusstseins, die Natur des Schmerzes und den letzten Akt der Menschlichkeit in einer Welt, in der Realität nur Code ist.",
+      "quote": "Schönheit ist das erste Gesetz des Universums.",
+      "price": "",
+      "link": "/preview/scarlet-abyss-de.html",
+      "image": "images/scarlet-abyss.png.png",
+      "tilt": 4,
+      "pos": 25
+    },
+        {
+      "type": "book",
       "title": "Phlox",
       "description": "Science-Fiction über ein mysteriöses Objekt — halb Stern, halb Lebewesen, intelligent und hochentwickelt, das versucht, in die menschliche Zivilisation einzudringen, um seine eigenen Fragen über andere Formen von Geist und Leben zu stellen.",
       "quote": "Es flammte in einem Spektrum auf, für das es kein Regal in der Datenbank gab. Es schaute zurück.",
