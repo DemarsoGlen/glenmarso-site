@@ -45,6 +45,17 @@
     },
         {
       "type": "book",
+      "title": "Phlox",
+      "description": "Science-Fiction über ein mysteriöses Objekt — halb Stern, halb Lebewesen, intelligent und hochentwickelt, das versucht, in die menschliche Zivilisation einzudringen, um seine eigenen Fragen über andere Formen von Geist und Leben zu stellen.",
+      "quote": "Es flammte in einem Spektrum auf, für das es kein Regal in der Datenbank gab. Es schaute zurück.",
+      "price": "",
+      "link": "/preview/phlox-de.html",
+      "image": "images/phlox.png",
+      "tilt": -2,
+      "pos": 0
+    },
+        {
+      "type": "book",
       "title": "Der Schwarze Phönix",
       "description": "Eine postapokalyptische Horror-Parabel über eine Zivilisation, die nahm, ohne zurückzugeben — und darüber, was kommt, wenn es nichts mehr zurückzugeben gibt. Der Phönix in ihr ist schwarz: er hat seine Arbeit bereits getan.",
       "quote": "Das Feuer brennt noch, aber es verzehrt nichts. Wunden schließen sich nicht. Die Toten bleiben unter den Lebenden.",
