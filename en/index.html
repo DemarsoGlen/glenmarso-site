@@ -156,44 +156,18 @@ fetch('content.json?v=' + Date.now())
     });
 
     if (data.works && data.works.length > 0) {
-  const grid = document.getElementById('works-grid');
-  const fragments = data.fragments || [];
-  let fragIndex = 0;
-  
-  data.works.forEach((work, idx) => {
-    // Вставляем поэтический мост перед 4-й карточкой (между рядами)
-    if (idx === 3 && fragments.length > 0) {
-      const bridge = document.createElement('div');
-      bridge.className = 'fragment-bridge';
-      bridge.textContent = fragments[0];
-      grid.appendChild(bridge);
-    }
-    
-    const card = document.createElement('div');
-    card.className = 'work-card';
+      const grid = document.getElementById('works-grid');
+      const fragments = data.fragments || [];
 
-    let imageHTML = '';
-    if (work.image) {
-      imageHTML = `<img src="/${work.image}" alt="${work.title}" style="width:100%; border-radius:10px; margin-bottom:1rem; object-fit: cover;">`;
-    }
+      data.works.forEach((work, idx) => {
+        // Вставляем поэтический мост перед 4-й карточкой (между рядами)
+        if (idx === 3 && fragments.length > 0) {
+          const bridge = document.createElement('div');
+          bridge.className = 'fragment-bridge';
+          bridge.textContent = fragments[0];
+          grid.appendChild(bridge);
+        }
 
-    let quoteHTML = '';
-    if (work.quote) {
-      quoteHTML = `<div class="work-quote">«${work.quote}»</div>`;
-    }
-
-    card.innerHTML = `
-      ${imageHTML}
-      <div class="work-icon">${icons[work.type] || '✨'}</div>
-      <h3>${work.title}</h3>
-      <p>${work.description}</p>
-      ${quoteHTML}
-      ${work.price ? `<div class="work-price">${work.price}</div>` : ''}
-      ${work.link && work.link !== '#' ? `<a href="${work.link}" class="work-link" target="_blank">Buy / Read →</a>` : ''}
-    `;
-    grid.appendChild(card);
-  });
-}
         const card = document.createElement('div');
         card.className = 'work-card';
 
@@ -243,3 +217,4 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 </script>
 </body>
 </html>
+
