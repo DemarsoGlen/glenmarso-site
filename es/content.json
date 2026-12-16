@@ -20,21 +20,7 @@
       "link": "/preview/leonardo-es.html",
       "image": "images/leonardo-cover.png"
     },
-    {
-      "type": "art",
-      "title": "Tapiz «Tiempo»",
-      "description": "Hecho a mano, serie limitada. Algodón natural, tintas acrílicas.",
-      "price": "",
-      "link": "#"
-    },
-    {
-      "type": "music",
-      "title": "Banda sonora «Cosmos»",
-      "description": "Álbum atmosférico. FLAC + MP3. Sonidos del vacío y del viento estelar.",
-      "price": "",
-      "link": "#"
-    }, 
-        {
+         {
       "type": "book",
       "title": "Grunge",
       "description": "A diagnosis of the age. In basements that smell of damp plaster and overheated tubes, nobody is looking for fame — they are looking for a sound that cuts the soul.",
