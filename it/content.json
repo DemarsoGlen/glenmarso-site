@@ -58,6 +58,17 @@
       "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
+    },
+    {
+      "type": "book",
+      "title": "L'Ultimo Raggio",
+      "description": "Una collezione di novelle letterarie e filosofiche sulla fragilità di un istante che contiene un'intera vita.",
+      "quote": "Sul tramonto come finestra sull'eternità, sulla solitudine non come vuoto, ma come uno spazio in cui lo spirito incontra se stesso.",
+      "price": "",
+      "link": "/preview/last-ray-it.html",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
     }
   ],
   "fragments": [
