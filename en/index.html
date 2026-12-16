@@ -56,6 +56,7 @@ section { padding:6rem 0; position:relative; }
 .work-card:hover { transform:translateY(-5px); border-color:var(--gold); box-shadow:0 10px 40px rgba(212,175,55,.2); }
 .work-icon { font-size:3rem; margin-bottom:1rem; }
 .work-card h3 { font-family:'Cinzel',serif; font-size:1.5rem; color:var(--gold); margin-bottom:1rem; }
+.fragment-bridge { grid-column:1/-1; text-align:center; padding:3rem 2rem; margin:1rem 0; font-family:'Cinzel',serif; font-style:italic; font-size:1.15rem; line-height:1.9; color:var(--gold); opacity:0.85; border-top:1px solid rgba(212,175,55,0.2); border-bottom:1px solid rgba(212,175,55,0.2); }
 .work-card p { color:var(--text-muted); line-height:1.7; margin-bottom:1rem; }
 .work-quote { font-family:'Cinzel',serif; font-style:italic; color:var(--cyan); font-size:0.95rem; margin:1rem 0; padding-left:1rem; border-left:2px solid var(--gold); opacity:0.9; line-height:1.5; }
 .work-price { display:inline-block; padding:.5rem 1rem; background:rgba(212,175,55,.2); border:1px solid var(--gold); border-radius:20px; color:var(--gold); font-weight:600; margin-top:.5rem; }
@@ -155,8 +156,44 @@ fetch('content.json?v=' + Date.now())
     });
 
     if (data.works && data.works.length > 0) {
-      const grid = document.getElementById('works-grid');
-      data.works.forEach(work => {
+  const grid = document.getElementById('works-grid');
+  const fragments = data.fragments || [];
+  let fragIndex = 0;
+  
+  data.works.forEach((work, idx) => {
+    // Вставляем поэтический мост перед 4-й карточкой (между рядами)
+    if (idx === 3 && fragments.length > 0) {
+      const bridge = document.createElement('div');
+      bridge.className = 'fragment-bridge';
+      bridge.textContent = fragments[0];
+      grid.appendChild(bridge);
+    }
+    
+    const card = document.createElement('div');
+    card.className = 'work-card';
+
+    let imageHTML = '';
+    if (work.image) {
+      imageHTML = `<img src="/${work.image}" alt="${work.title}" style="width:100%; border-radius:10px; margin-bottom:1rem; object-fit: cover;">`;
+    }
+
+    let quoteHTML = '';
+    if (work.quote) {
+      quoteHTML = `<div class="work-quote">«${work.quote}»</div>`;
+    }
+
+    card.innerHTML = `
+      ${imageHTML}
+      <div class="work-icon">${icons[work.type] || '✨'}</div>
+      <h3>${work.title}</h3>
+      <p>${work.description}</p>
+      ${quoteHTML}
+      ${work.price ? `<div class="work-price">${work.price}</div>` : ''}
+      ${work.link && work.link !== '#' ? `<a href="${work.link}" class="work-link" target="_blank">Buy / Read →</a>` : ''}
+    `;
+    grid.appendChild(card);
+  });
+}
         const card = document.createElement('div');
         card.className = 'work-card';
 
