@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Dernier Rayon — Collection | Glen Marso</title>
+<meta name="description" content="Une collection de nouvelles littéraires et philosophiques 'Le Dernier Rayon' de Glen Marso.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0a0a0a;--text:#e0e0e0;--text-muted:#8a8a8a;--gold:#d4af37;
+    --line:rgba(212,175,55,0.3);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,10,10,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:900px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .collection-header{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:3rem;}
+  .cover{display:block!important;max-width:280px!important;width:60%!important;margin:0 auto 2rem!important;border-radius:4px!important;box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(212,175,55,.25);}
+  .collection-header h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,8vw,4rem);letter-spacing:.05em;color:var(--gold);margin-bottom:1rem;}
+  .collection-header .subtitle{font-style:italic;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--text-muted);margin-bottom:2rem;}
+  .annotation{background:rgba(212,175,55,0.05);border-left:3px solid var(--gold);padding:2rem 2.2rem;margin:2rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);text-align:left;}
+  .works-list{margin-top:3rem;}
+  .works-list h2{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:2rem;}
+  .work-item{background:rgba(212,175,55,0.03);border:1px solid rgba(212,175,55,0.15);padding:2rem;margin-bottom:1.5rem;border-radius:4px;transition:all .3s;}
+  .work-item:hover{background:rgba(212,175,55,0.06);border-color:rgba(212,175,55,0.3);}
+  .work-item .type{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;opacity:.7;}
+  .work-item h3{font-family:'Cinzel',serif;font-size:1.5rem;color:var(--text);margin-bottom:1rem;}
+  .work-item p{font-size:1.05rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem;}
+  .work-item .read-btn{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .work-item .read-btn:hover{background:var(--gold);color:#0a0a0a;}
+  .lang-note{text-align:center;font-size:.85rem;color:var(--text-muted);font-style:italic;margin-top:2rem;padding:1rem;border:1px dashed rgba(212,175,55,0.2);border-radius:4px;}
+  .footer-note{text-align:center;padding:2rem 0;margin-top:3rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation{padding:1.5rem;}.work-item{padding:1.5rem;}.cover{max-width:220px;}}
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/fr/" class="back">← Retour</a>
+  <span class="title">Collection</span>
+</div>
+
+<div class="reader">
+
+  <div class="collection-header">
+    <img class="cover" src="/images/last-ray.png.png" alt="Couverture de la collection 'Le Dernier Rayon' — hiéroglyphes de l'éternité et de l'achèvement sur fond noir">
+    <h1>Le Dernier Rayon</h1>
+    <div class="subtitle">Une Collection Littéraire et Philosophique</div>
+  </div>
+
+  <div class="annotation">
+    « Le Dernier Rayon » est une collection de nouvelles littéraires et philosophiques sur la fragilité d'un instant qui contient toute une vie. Sur le coucher de soleil comme une fenêtre sur l'éternité, sur la solitude non comme un vide, mais comme un espace où l'esprit se rencontre lui-même. Sur l'amour — le seul trésor qui circule au-delà du temps. Sur le fait que chaque fin est le commencement de quelqu'un, et que l'âme, en quittant un corps, retourne là où elle a toujours été attendue.
+  </div>
+
+  <div class="works-list">
+    <h2>Œuvres de la collection</h2>
+    
+    <div class="work-item">
+      <span class="type">Nouvelle</span>
+      <h3>Le Dernier Rayon</h3>
+      <p>Le tempo lent d'une vie qui s'efface, enfermée dans la roue du samsara. L'histoire d'un vieil homme, de son coucher de soleil, de son amour et de son retour.</p>
+      <a href="/preview/last-ray-novella.html" class="read-btn">Lire</a>
+    </div>
+
+    <div class="work-item">
+      <span class="type">Récit</span>
+      <h3>Cerise Sombre</h3>
+      <p>Une parabole cyberpunk sur un jeune homme qui se réveille chaque matin avec le goût de la cerise sur les lèvres. Ce n'est pas un rêve, ni un bug de capteur. C'est un appel. Une histoire sur la façon dont la mémoire s'avère plus forte que le code, et les racines plus profondes que le réseau.</p>
+      <a href="/preview/dark-cherry.html" class="read-btn">Lire</a>
+    </div>
+
+    <div class="work-item">
+      <span class="type">Essai</span>
+      <h3>Okolitsa</h3>
+      <p>Un essai littéro-philosophique sur un vieil homme, un cheval et une petite-fille, sur les cloches et les bleuets, sur la mémoire qui retient la Russie. Une histoire sur la façon dont la simplicité ne crie pas. Elle est tout simplement.</p>
+      <a href="/preview/okolica.html" class="read-btn">Lire</a>
+    </div>
+
+  </div>
+
+  <div class="lang-note">
+    Les œuvres de la collection sont présentées dans leur langue originale russe. Les traductions sont en cours.
+  </div>
+
+  <div class="footer-note">
+    La collection s'enrichit de nouvelles œuvres. Restez à l'écoute des mises à jour.
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Source : glenmarso.com/fr/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+</script>
+</body>
+</html>
