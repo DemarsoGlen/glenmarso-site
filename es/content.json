@@ -1,38 +1,35 @@
 {
   "hero_title": "Glen Marso",
   "hero_tagline": "UNA BOUTIQUE DE OBRAS",
-  "hero_subtitle": "Poesía, prosa, música y artefactos visuales en la encrucijada entre fantasía y realidad",
-  "hero_button": "Explorar el Universo",
-
+  "hero_subtitle": "Poesía, prosa, música y artefactos visuales en la intersección de la fantasía y la realidad",
+  "hero_button": "Explorar el universo",
   "about_title": "Sobre el autor",
-  "about_text_1": "Glen Marso es un poeta y constructor de mundos que trabaja en la encrucijada entre la tradición literaria y el eclecticismo grunge. Sus obras son un viaje a través de las capas de la realidad, donde la versificación clásica se encuentra con las digresiones experimentales, y la profundidad existencial convive con la ironía y la rebeldía.",
-  "about_quote": "La creación no es una huida de la realidad, sino una forma de inventar una nueva en la que se pueda respirar a pleno pulmón.",
-  "about_text_2": "Cada libro, cada objeto de arte, cada composición musical es una invitación a un universo singular, donde la fantasía se convierte en espejo, y la creatividad, en un camino para conocerse a sí mismo y al mundo.",
-
-  "works_title": "Obras",
+  "about_text_1": "Glen Marso es un poeta y constructor de mundos que trabaja en la intersección de la tradición literaria y el eclecticismo grunge. Sus obras son un viaje a través de las capas de la realidad, donde el verso clásico se encuentra con las desviaciones experimentales.",
+  "about_text_2": "La creatividad no es una fuga de la realidad, sino una forma de crear una nueva — donde se puede respirar profundamente.",
+  "about_text_3": "Cada libro, cada objeto de arte, cada composición musical es una invitación a un universo único, donde la fantasía se convierte en un espejo, y la creatividad en un camino para conocerse a uno mismo y al mundo.",
   "works": [
     {
       "type": "book",
       "title": "Leonardo",
-      "description": "Una novela romántica sobre los límites del genio y el poder del sentimiento. La versión electrónica está disponible en todas las principales plataformas.",
-      "quote": "No pintamos lo que vemos, sino lo que no podemos olvidar. Incluso a costa de la razón.",
-      "price": "Edición electrónica",
-      "link": "/preview/leonardo-es.html",
+      "description": "Una novela romántica sobre los límites del genio y el poder del sentimiento.",
+      "quote": "No pintamos lo que vemos, sino lo que no podemos olvidar. Aunque nos cueste la razón.",
+      "price": "",
+      "link": "/preview/leonardo.html",
       "image": "images/leonardo-cover.png"
     },
-         {
+    {
       "type": "book",
       "title": "Grunge",
-      "description": "A diagnosis of the age. In basements that smell of damp plaster and overheated tubes, nobody is looking for fame — they are looking for a sound that cuts the soul.",
-      "quote": "We do not seek answers. We record the vibration.",
+      "description": "Un diagnóstico de la época. En sótanos que huelen a yeso húmedo y tubos sobrecalentados, nadie busca la fama — se busca un sonido que corte el alma.",
+      "quote": "No buscamos respuestas. Registramos la vibración.",
       "price": "",
-      "link": "/preview/grange-en.html",
+      "link": "/preview/grange.html",
       "image": "images/grange-cover.png"
     },
-        {
+    {
       "type": "book",
       "title": "Scarlet Abyss",
-      "description": "Una oscura parábola cyberpunk sobre el precio de la conciencia, la naturaleza del dolor y el último acto de humanidad en un mundo donde la realidad es solo código.",
+      "description": "Una parábola cyberpunk oscura sobre el precio de la conciencia, la naturaleza del dolor y el último acto de humanidad en un mundo donde la realidad es solo código.",
       "quote": "La belleza es la primera ley del universo.",
       "price": "",
       "link": "/preview/scarlet-abyss-es.html",
@@ -40,7 +37,7 @@
       "tilt": 4,
       "pos": 25
     },
-        {
+    {
       "type": "book",
       "title": "Phlox",
       "description": "Ciencia ficción sobre un objeto misterioso — mitad estrella, mitad ser vivo, inteligente y altamente desarrollado, que intenta penetrar en la civilización humana para hacer sus propias preguntas sobre otras formas de mente y vida.",
@@ -51,9 +48,9 @@
       "tilt": -2,
       "pos": 0
     },
-        {
+    {
       "type": "book",
-      "title": "El Fénix Negro",
+      "title": "Black Phoenix",
       "description": "Una parábola de terror post-apocalíptica sobre una civilización que tomaba sin devolver — y sobre lo que ocurre cuando ya no hay nada que devolver. El fénix en ella es negro: ya ha hecho su trabajo.",
       "quote": "El fuego sigue ardiendo, pero no consume nada. Las heridas no se cierran. Los muertos permanecen entre los vivos.",
       "price": "",
@@ -63,14 +60,7 @@
       "pos": -20
     }
   ],
-
-  "club_title": "Un Círculo de Iniciados",
-  "club_description": "Una comunidad cerrada para quienes valoran lo fantástico, la creatividad y el sentido profundo. Únanse al círculo de amantes del universo de Glen Marso.",
-  "club_button": "Saber más",
-
-  "contact_title": "Contacto",
-  "contact_text": "La versión completa de la boutique, con tienda y círculo, abrirá pronto. Manténganse al tanto y únanse a la comunidad.",
-  "email": "contact@glenmarso.com",
-  "telegram": "https://t.me/ваш_канал",
-  "footer_note": "Una boutique de obras y un círculo de amantes de lo fantástico"
+  "fragments": [
+    "Un instante no es un sacrificio, el tiempo no es un asesino. Uno fecunda al otro. Y en esta paradoja: cuanto más breve es la vida, más plena es."
+  ]
 }
