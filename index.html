@@ -222,5 +222,102 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 </script>
+  <!-- Фоновая музыка -->
+<audio id="bg-music" loop src="/audio/ambient-theme.mp3"></audio>
+<button id="music-toggle" aria-label="Включить фоновую музыку" title="Саундтрек: Ambient Theme">
+  <span class="music-icon">🎵</span>
+</button>
+
+<style>
+  #music-toggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(10, 14, 39, 0.7);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    color: var(--gold, #d4af37);
+    font-size: 1.2rem;
+    cursor: pointer;
+    backdrop-filter: blur(5px);
+    transition: all 0.4s ease;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  }
+  #music-toggle:hover {
+    background: rgba(212, 175, 55, 0.15);
+    border-color: var(--gold, #d4af37);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+  }
+  #music-toggle.active {
+    border-color: var(--cyan, #00ced1);
+    color: var(--cyan, #00ced1);
+    animation: pulse-music 2s infinite;
+  }
+  @keyframes pulse-music {
+    0% { box-shadow: 0 0 0 0 rgba(0, 206, 209, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(0, 206, 209, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 206, 209, 0); }
+  }
+  /* Скрываем на очень маленьких экранах, чтобы не мешало */
+  @media (max-width: 480px) {
+    #music-toggle { bottom: 1rem; right: 1rem; width: 40px; height: 40px; font-size: 1rem; }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const music = document.getElementById('bg-music');
+    const btn = document.getElementById('music-toggle');
+    let isPlaying = false;
+
+    // Устанавливаем начальную громкость на 0 для плавного старта
+    music.volume = 0;
+
+    btn.addEventListener('click', () => {
+      if (!isPlaying) {
+        music.play().then(() => {
+          // Плавное нарастание громкости (fade-in) до 30% (чтобы не было слишком громко)
+          let vol = 0;
+          const fadeInterval = setInterval(() => {
+            if (vol < 0.3) {
+              vol += 0.05;
+              music.volume = Math.min(vol, 0.3);
+            } else {
+              clearInterval(fadeInterval);
+            }
+          }, 100);
+          
+          btn.classList.add('active');
+          btn.querySelector('.music-icon').textContent = '🔊';
+          btn.title = 'Выключить музыку';
+          isPlaying = true;
+        }).catch(e => console.log('Autoplay prevented:', e));
+      } else {
+        // Плавное затухание (fade-out)
+        let vol = music.volume;
+        const fadeInterval = setInterval(() => {
+          if (vol > 0) {
+            vol -= 0.05;
+            music.volume = Math.max(vol, 0);
+          } else {
+            clearInterval(fadeInterval);
+            music.pause();
+            btn.classList.remove('active');
+            btn.querySelector('.music-icon').textContent = '🎵';
+            btn.title = 'Включить фоновую музыку';
+            isPlaying = false;
+          }
+        }, 100);
+      }
+    });
+  });
+</script>
 </body>
 </html>
