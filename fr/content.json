@@ -58,6 +58,17 @@
       "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
+    },
+    {
+      "type": "book",
+      "title": "Le Dernier Rayon",
+      "description": "Une collection de nouvelles littéraires et philosophiques sur la fragilité d'un instant qui contient toute une vie.",
+      "quote": "Sur le coucher de soleil comme une fenêtre sur l'éternité, sur la solitude non comme un vide, mais comme un espace où l'esprit se rencontre lui-même.",
+      "price": "",
+      "link": "/preview/last-ray-fr.html",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
     }
   ],
   "fragments": [
