@@ -58,6 +58,17 @@
       "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
+    },
+    {
+      "type": "book",
+      "title": "Der Letzte Strahl",
+      "description": "Eine Sammlung literarisch-philosophischer Novellen über die Zerbrechlichkeit eines Augenblicks, der ein ganzes Leben enthält.",
+      "quote": "Über den Sonnenuntergang als Fenster in die Ewigkeit, über die Einsamkeit nicht als Leere, sondern als einen Raum, in dem der Geist sich selbst begegnet.",
+      "price": "",
+      "link": "/preview/last-ray-de.html",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
     }
   ],
   "fragments": [
