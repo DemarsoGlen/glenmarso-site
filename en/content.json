@@ -26,7 +26,7 @@
       "link": "/preview/grange-en.html",
       "image": "images/grange-cover.png"
     },
-        {
+    {
       "type": "book",
       "title": "Scarlet Abyss",
       "description": "A dark cyberpunk parable about the price of consciousness, the nature of pain, and the last act of humanity in a world where reality is just code.",
@@ -37,7 +37,7 @@
       "tilt": 4,
       "pos": 25
     },
-        {
+    {
       "type": "book",
       "title": "Phlox",
       "description": "Science fiction about a mysterious object — half-star, half-living being, intelligent and highly advanced, trying to break into human civilization to ask its own questions about other forms of mind and life.",
@@ -48,7 +48,7 @@
       "tilt": -2,
       "pos": 0
     },
-        {
+    {
       "type": "book",
       "title": "Black Phoenix",
       "description": "A post-apocalyptic horror parable about a civilization that took without giving back — and about what comes when there is nothing left to return. The phoenix in it is black: it has already done its work.",
@@ -59,9 +59,8 @@
       "tilt": 3,
       "pos": -20
     }
-    ],
+  ],
   "fragments": [
     "A moment is not a sacrifice, time is not a killer. One fertilizes the other. And in this paradox: the shorter the life, the fuller it is."
   ]
 }
-  }
