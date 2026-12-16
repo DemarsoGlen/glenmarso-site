@@ -58,6 +58,17 @@
       "image": "images/black-phoenix.png",
       "tilt": 3,
       "pos": -20
+    },
+    {
+      "type": "book",
+      "title": "El Último Rayo",
+      "description": "Una colección de novelas literarias y filosóficas sobre la fragilidad de un instante que contiene toda una vida.",
+      "quote": "Sobre el ocaso como una ventana a la eternidad, sobre la soledad no como un vacío, sino como un espacio donde el espíritu se encuentra consigo mismo.",
+      "price": "",
+      "link": "/preview/last-ray-es.html",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
     }
   ],
   "fragments": [
