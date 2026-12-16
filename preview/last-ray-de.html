@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Der Letzte Strahl — Sammlung | Glen Marso</title>
+<meta name="description" content="Eine Sammlung literarisch-philosophischer Novellen 'Der Letzte Strahl' von Glen Marso.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#0a0a0a;--text:#e0e0e0;--text-muted:#8a8a8a;--gold:#d4af37;
+    --line:rgba(212,175,55,0.3);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,10,10,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:900px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .collection-header{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:3rem;}
+  .cover{display:block!important;max-width:280px!important;width:60%!important;margin:0 auto 2rem!important;border-radius:4px!important;box-shadow:0 18px 50px rgba(0,0,0,.7),0 0 0 1px rgba(212,175,55,.25);}
+  .collection-header h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,8vw,4rem);letter-spacing:.05em;color:var(--gold);margin-bottom:1rem;}
+  .collection-header .subtitle{font-style:italic;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--text-muted);margin-bottom:2rem;}
+  .annotation{background:rgba(212,175,55,0.05);border-left:3px solid var(--gold);padding:2rem 2.2rem;margin:2rem 0;font-size:1.1rem;line-height:1.85;color:var(--text);text-align:left;}
+  .works-list{margin-top:3rem;}
+  .works-list h2{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:2rem;}
+  .work-item{background:rgba(212,175,55,0.03);border:1px solid rgba(212,175,55,0.15);padding:2rem;margin-bottom:1.5rem;border-radius:4px;transition:all .3s;}
+  .work-item:hover{background:rgba(212,175,55,0.06);border-color:rgba(212,175,55,0.3);}
+  .work-item .type{font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;opacity:.7;}
+  .work-item h3{font-family:'Cinzel',serif;font-size:1.5rem;color:var(--text);margin-bottom:1rem;}
+  .work-item p{font-size:1.05rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem;}
+  .work-item .read-btn{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .work-item .read-btn:hover{background:var(--gold);color:#0a0a0a;}
+  .lang-note{text-align:center;font-size:.85rem;color:var(--text-muted);font-style:italic;margin-top:2rem;padding:1rem;border:1px dashed rgba(212,175,55,0.2);border-radius:4px;}
+  .footer-note{text-align:center;padding:2rem 0;margin-top:3rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--text-muted);font-style:italic;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.annotation{padding:1.5rem;}.work-item{padding:1.5rem;}.cover{max-width:220px;}}
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/de/" class="back">← Zurück</a>
+  <span class="title">Sammlung</span>
+</div>
+
+<div class="reader">
+
+  <div class="collection-header">
+    <img class="cover" src="/images/last-ray.png.png" alt="Cover der Sammlung 'Der Letzte Strahl' — Hieroglyphen der Ewigkeit und Vollendung auf schwarzem Hintergrund">
+    <h1>Der Letzte Strahl</h1>
+    <div class="subtitle">Eine Literarisch-Philosophische Sammlung</div>
+  </div>
+
+  <div class="annotation">
+    "Der Letzte Strahl" ist eine Sammlung literarisch-philosophischer Novellen über die Zerbrechlichkeit eines Augenblicks, der ein ganzes Leben enthält. Über den Sonnenuntergang als Fenster in die Ewigkeit, über die Einsamkeit nicht als Leere, sondern als einen Raum, in dem der Geist sich selbst begegnet. Über die Liebe — den einzigen Schatz, der jenseits der Zeit zirkuliert. Darüber, dass jedes Ende jemandes Anfang ist und dass die Seele, die einen Körper verlässt, dorthin zurückkehrt, wo sie immer erwartet wurde.
+  </div>
+
+  <div class="works-list">
+    <h2>Werke in der Sammlung</h2>
+    
+    <div class="work-item">
+      <span class="type">Novelle</span>
+      <h3>Der Letzte Strahl</h3>
+      <p>Das langsame Tempo eines verblassenden Lebens, geschlossen im Rad des Samsara. Eine Geschichte von einem alten Mann, seinem Sonnenuntergang, seiner Liebe und seiner Rückkehr.</p>
+      <a href="/preview/last-ray-novella.html" class="read-btn">Lesen</a>
+    </div>
+
+    <div class="work-item">
+      <span class="type">Kurzgeschichte</span>
+      <h3>Dunkle Kirsche</h3>
+      <p>Eine Cyberpunk-Parabel über einen jungen Mann, der jeden Morgen mit dem Geschmack von Kirschen auf den Lippen aufwacht. Es ist kein Traum, kein Sensorfehler. Es ist ein Ruf. Eine Geschichte darüber, wie Erinnerung stärker beweist als Code und Wurzeln tiefer als das Netzwerk.</p>
+      <a href="/preview/dark-cherry.html" class="read-btn">Lesen</a>
+    </div>
+
+    <div class="work-item">
+      <span class="type">Essay</span>
+      <h3>Okoliza</h3>
+      <p>Ein literarisch-philosophisches Essay über einen alten Mann, ein Pferd und eine Enkelin, über Glocken und Kornblumen, über Erinnerung, die Russland hält. Eine Geschichte darüber, wie Einfachheit nicht schreit. Sie ist einfach.</p>
+      <a href="/preview/okolica.html" class="read-btn">Lesen</a>
+    </div>
+
+  </div>
+
+  <div class="lang-note">
+    Die Werke der Sammlung werden im russischen Original präsentiert. Übersetzungen sind in Arbeit.
+  </div>
+
+  <div class="footer-note">
+    Die Sammlung wird um neue Werke erweitert. Bleiben Sie dran für Updates.
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Quelle: glenmarso.com/de/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+</script>
+</body>
+</html>
