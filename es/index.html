@@ -4,22 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Glen Marso — Una Boutique de Obras</title>
-  <!-- Критические стили для переключателя языков -->
-<style>
-.lang-switch { position:fixed; top:1rem; right:1rem; z-index:100; display:flex; flex-wrap:nowrap; align-items:center; gap:0.3rem; font-family:'Orbitron',sans-serif; font-size:0.55rem; letter-spacing:0.05em; text-transform:uppercase; width:max-content; min-width:280px; }
-.lang-switch a { color:#a0a0b0; text-decoration:none; padding:0.25rem 0.4rem; border:1px solid transparent; border-radius:2px; transition:all 0.3s ease; background:rgba(10,14,39,0.85); backdrop-filter:blur(4px); white-space:nowrap; }
-.lang-switch a:hover { color:#fff; border-color:#d4af37; }
-.lang-switch a.active { color:#d4af37; border-color:#d4af37; background:rgba(212,175,55,0.1); }
-</style>
-<meta name="description" content="Boutique de autor de libros, música y arte de Glen Marso. Un círculo de amantes de lo fantástico y la creatividad.">
-
-<link rel="alternate" hreflang="ru" href="https://glenmarso.com/" />
-<link rel="alternate" hreflang="en" href="https://glenmarso.com/en/" />
-<link rel="alternate" hreflang="de" href="https://glenmarso.com/de/" />
-<link rel="alternate" hreflang="fr" href="https://glenmarso.com/fr/" />
-<link rel="alternate" hreflang="it" href="https://glenmarso.com/it/" />
-<link rel="alternate" hreflang="es" href="https://glenmarso.com/es/" />
-<link rel="alternate" hreflang="x-default" href="https://glenmarso.com/" />
+<meta name="description" content="Boutique de autor para libros, música y arte de Glen Marso. Un club para amantes de la fantasía y la creatividad.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +18,11 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 @keyframes twinkle { 0%,100%{opacity:.3} 50%{opacity:1} }
 .container { max-width:1200px; margin:0 auto; padding:0 20px; position:relative; z-index:1; }
 
+.lang-switch { position: fixed; top: 1.5rem; right: 1.5rem; z-index: 100; display: flex; gap: .6rem; font-family: 'Orbitron', sans-serif; font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; }
+.lang-switch a { color: var(--text-muted); text-decoration: none; padding: .35rem .6rem; border: 1px solid transparent; border-radius: 3px; transition: all .3s ease; background: rgba(10,14,39,.6); backdrop-filter: blur(4px); }
+.lang-switch a:hover { color:#fff; border-color: var(--gold); }
+.lang-switch a.active { color: var(--gold); border-color: var(--gold); }
+
 .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:radial-gradient(ellipse at center, rgba(107,78,230,.15) 0%, transparent 70%); }
 .hero-content { animation:fadeInUp 1s ease-out; }
 .hero h1 { font-family:'Cinzel',serif; font-size:clamp(3rem,8vw,6rem); background:linear-gradient(135deg,var(--gold),var(--purple) 50%,var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:1rem; letter-spacing:.05em; }
@@ -42,11 +32,14 @@ body { font-family:'Inter',sans-serif; background:var(--bg-deep); color:var(--te
 .cta-button:hover { transform:translateY(-3px); box-shadow:0 6px 30px rgba(107,78,230,.6); }
 section { padding:6rem 0; position:relative; }
 .section-title { font-family:'Cinzel',serif; font-size:clamp(2rem,5vw,3rem); text-align:center; margin-bottom:3rem; color:var(--gold); }
+
 .about { background:linear-gradient(180deg,transparent,rgba(26,26,46,.5)); }
 .about-content { max-width:800px; margin:0 auto; text-align:center; }
 .about-text { font-size:1.2rem; line-height:1.9; margin-bottom:2rem; }
 .about-quote { font-family:'Cinzel',serif; font-style:italic; font-size:1.4rem; color:var(--cyan); border-left:3px solid var(--gold); padding-left:2rem; margin:3rem auto; text-align:left; max-width:600px; }
-.works-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; margin-top:3rem; }
+
+.works-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:3rem; margin-top:3rem; align-items:start; }
+.fragment-bridge { grid-column:1/-1; text-align:center; padding:3rem 2rem; margin:1rem 0; font-family:'Cinzel',serif; font-style:italic; font-size:1.15rem; line-height:1.9; color:var(--gold); opacity:0.85; border-top:1px solid rgba(212,175,55,0.2); border-bottom:1px solid rgba(212,175,55,0.2); }
 .work-card { background:rgba(26,26,46,.6); border:1px solid rgba(212,175,55,.2); border-radius:15px; padding:2rem; transition:.3s; position:relative; overflow:hidden; }
 .work-card:hover { transform:translateY(-5px); border-color:var(--gold); box-shadow:0 10px 40px rgba(212,175,55,.2); }
 .work-icon { font-size:3rem; margin-bottom:1rem; }
@@ -56,6 +49,7 @@ section { padding:6rem 0; position:relative; }
 .work-price { display:inline-block; padding:.5rem 1rem; background:rgba(212,175,55,.2); border:1px solid var(--gold); border-radius:20px; color:var(--gold); font-weight:600; margin-top:.5rem; }
 .work-link { display:inline-block; margin-top:1rem; color:var(--cyan); text-decoration:none; font-weight:600; transition:.3s; }
 .work-link:hover { color:var(--gold); }
+
 .club { background:linear-gradient(180deg,rgba(26,26,46,.5),transparent); text-align:center; }
 .club-content { max-width:700px; margin:0 auto; }
 .club-description { font-size:1.2rem; line-height:1.8; margin-bottom:2rem; }
@@ -86,17 +80,20 @@ footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55
     <h1 data-c="hero_title">Glen Marso</h1>
     <p class="tagline" data-c="hero_tagline">UNA BOUTIQUE DE OBRAS</p>
     <p class="subtitle" data-c="hero_subtitle"></p>
-    <a href="#works" class="cta-button" data-c="hero_button">Explorar el Universo</a>
+    <div class="hero-buttons">
+      <a href="#works" class="cta-button" data-c="hero_button">Explorar el universo</a>
+      <a href="#about" class="cta-button ghost">Sobre el autor</a>
+    </div>
   </div>
 </section>
 
-<section class="about">
+<section class="about" id="about">
   <div class="container">
     <h2 class="section-title" data-c="about_title">Sobre el autor</h2>
     <div class="about-content">
       <p class="about-text" data-c="about_text_1"></p>
-      <blockquote class="about-quote" data-c="about_quote"></blockquote>
-      <p class="about-text" data-c="about_text_2"></p>
+      <blockquote class="about-quote" data-c="about_text_2"></blockquote>
+      <p class="about-text" data-c="about_text_3"></p>
     </div>
   </div>
 </section>
@@ -110,10 +107,10 @@ footer { text-align:center; padding:2rem 0; border-top:1px solid rgba(212,175,55
 
 <section class="club">
   <div class="container">
-    <h2 class="section-title" data-c="club_title">Un Círculo de Iniciados</h2>
+    <h2 class="section-title" data-c="club_title">Un Club de Intereses</h2>
     <div class="club-content">
       <p class="club-description" data-c="club_description"></p>
-      <a href="#contact" class="cta-button" data-c="club_button">Saber más</a>
+      <a href="#contact" class="cta-button" data-c="club_button">Descubre más</a>
     </div>
   </div>
 </section>
@@ -149,7 +146,16 @@ fetch('content.json?v=' + Date.now())
 
     if (data.works && data.works.length > 0) {
       const grid = document.getElementById('works-grid');
-      data.works.forEach(work => {
+      const fragments = data.fragments || [];
+
+      data.works.forEach((work, idx) => {
+        if (idx === 3 && fragments.length > 0) {
+          const bridge = document.createElement('div');
+          bridge.className = 'fragment-bridge';
+          bridge.textContent = fragments[0];
+          grid.appendChild(bridge);
+        }
+
         const card = document.createElement('div');
         card.className = 'work-card';
 
@@ -179,7 +185,7 @@ fetch('content.json?v=' + Date.now())
     if (data.email) document.getElementById('mail').href = 'mailto:' + data.email;
     if (data.telegram) document.getElementById('tg').href = data.telegram;
   })
-  .catch(e => console.warn('No se pudo cargar content.json', e));
+  .catch(e => console.warn('content.json failed to load', e));
 
 const box = document.getElementById('stars');
 for (let i = 0; i < 150; i++) {
