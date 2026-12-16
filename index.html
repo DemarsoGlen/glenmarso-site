@@ -223,7 +223,10 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 });
 </script>
   <!-- Фоновая музыка -->
-   <source src="/ambient-theme.mp3" type="audio/mpeg">
+<audio id="bg-music" loop preload="auto">
+  <source src="/ambient-theme.mp3" type="audio/mpeg">
+</audio>
+
 <button id="music-toggle" aria-label="Включить фоновую музыку" title="Саундтрек: Ambient Theme">
   <span class="music-icon">🎵</span>
 </button>
@@ -265,7 +268,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     70% { box-shadow: 0 0 0 10px rgba(0, 206, 209, 0); }
     100% { box-shadow: 0 0 0 0 rgba(0, 206, 209, 0); }
   }
-  /* Скрываем на очень маленьких экранах, чтобы не мешало */
   @media (max-width: 480px) {
     #music-toggle { bottom: 1rem; right: 1rem; width: 40px; height: 40px; font-size: 1rem; }
   }
@@ -277,13 +279,17 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     const btn = document.getElementById('music-toggle');
     let isPlaying = false;
 
-    // Устанавливаем начальную громкость на 0 для плавного старта
+    // Проверка на случай, если элемент не найден
+    if (!music) {
+      console.error('Аудиоэлемент не найден! Проверьте HTML.');
+      return;
+    }
+
     music.volume = 0;
 
     btn.addEventListener('click', () => {
       if (!isPlaying) {
         music.play().then(() => {
-          // Плавное нарастание громкости (fade-in) до 30% (чтобы не было слишком громко)
           let vol = 0;
           const fadeInterval = setInterval(() => {
             if (vol < 0.3) {
@@ -300,7 +306,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
           isPlaying = true;
         }).catch(e => console.log('Autoplay prevented:', e));
       } else {
-        // Плавное затухание (fade-out)
         let vol = music.volume;
         const fadeInterval = setInterval(() => {
           if (vol > 0) {
