@@ -60,6 +60,18 @@
       "pos": -20
     }
   ],
+   ,
+    {
+      "type": "book",
+      "title": "The Last Ray",
+      "description": "A collection of literary-philosophical novellas about the fragility of a moment that contains an entire life.",
+      "quote": "About the sunset as a window into eternity, about solitude not as emptiness, but as a space where the spirit meets itself.",
+      "price": "",
+      "link": "/preview/last-ray-en.html",
+      "image": "images/last-ray.png.png",
+      "tilt": -3,
+      "pos": -15
+    },
   "fragments": [
     "A moment is not a sacrifice, time is not a killer. One fertilizes the other. And in this paradox: the shorter the life, the fuller it is."
      {
