@@ -59,7 +59,6 @@
       "tilt": 3,
       "pos": -20
     },
-        ,
     {
       "type": "book",
       "title": "The Last Ray",
@@ -71,7 +70,8 @@
       "tilt": -3,
       "pos": -15
     }
+  ],
+  "fragments": [
+    "A moment is not a sacrifice, time is not a killer. One fertilizes the other. And in this paradox: the shorter the life, the fuller it is."
   ]
- 
-  
-
+}
