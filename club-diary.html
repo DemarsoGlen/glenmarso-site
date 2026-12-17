@@ -1,1 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дневник | Glen Marso</title>
+<meta name="description" content="Дневник Глена Марсо: хронология мысли, наблюдений, встреч с текстами и людьми.">
+<meta name="robots" content="noindex, nofollow">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--purple:#6b4ee6;--cyan:#00ced1;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.8;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  .section-header{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .section-header .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--cyan);margin-bottom:1rem;}
+  .section-header h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2rem,5vw,3rem);background:linear-gradient(135deg,var(--gold),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .section-header .subtitle{font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:600px;margin:0 auto;line-height:1.7;}
+  
+  /* Записи дневника */
+  .diary-entry{background:rgba(26,26,46,0.4);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:2.5rem;margin-bottom:2.5rem;position:relative;}
+  .diary-entry::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+  .entry-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(212,175,55,0.15);flex-wrap:wrap;gap:1rem;}
+  .entry-date{font-family:'Caveat',cursive;font-size:1.4rem;color:var(--cyan);font-weight:500;}
+  .entry-mood{font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);padding:.4rem 1rem;border:1px solid rgba(212,175,55,0.3);border-radius:20px;}
+  .entry-title{font-family:'Cinzel',serif;font-size:clamp(1.5rem,3.5vw,2rem);color:var(--gold);margin-bottom:1.5rem;line-height:1.3;}
+  .entry-body{font-size:1.15rem;line-height:1.9;color:var(--text-light);}
+  .entry-body p{margin-bottom:1.3rem;text-align:justify;}
+  .entry-body p:last-child{margin-bottom:0;}
+  .entry-footer{text-align:right;margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(212,175,55,0.1);font-family:'Caveat',cursive;font-size:1.1rem;color:var(--text-muted);font-style:italic;}
+  
+  /* Заглушка */
+  .diary-placeholder{text-align:center;padding:4rem 2rem;background:rgba(26,26,46,0.3);border:1px dashed rgba(212,175,55,0.2);border-radius:12px;}
+  .diary-placeholder .candle{font-size:4rem;margin-bottom:1.5rem;opacity:.6;}
+  .diary-placeholder h3{font-family:'Cinzel',serif;font-size:1.4rem;color:var(--gold);margin-bottom:1rem;}
+  .diary-placeholder p{color:var(--text-muted);font-size:1.1rem;font-style:italic;line-height:1.8;}
+  
+  .back-to-club{text-align:center;margin-top:3rem;}
+  .back-to-club a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-club a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.diary-entry{padding:1.8rem 1.5rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/club.html" class="back">← В клуб</a>
+  <span class="title">Хроника мысли</span>
+</div>
+
+<div class="container">
+
+  <div class="section-header">
+    <div class="label">Хроника</div>
+    <h1>Дневник</h1>
+    <p class="subtitle">Записи по мере того, как они рождаются. Хронология мысли, наблюдений, встреч с текстами и людьми. Тихий голос автора.</p>
+  </div>
+
+  <!-- ЗАПИСЬ 1 (пример) -->
+  <article class="diary-entry">
+    <div class="entry-header">
+      <span class="entry-date">17 декабря 2026</span>
+      <span class="entry-mood">Созерцание</span>
+    </div>
+    
+    <h2 class="entry-title">Первая запись</h2>
+    
+    <div class="entry-body">
+      <p>Сегодня сайт обрёл новое измерение. Три окна в одно пространство — лаборатория, диалог, хроника. Каждая из этих частей живёт своей жизнью, но вместе они создают нечто большее, чем просто набор страниц.</p>
+      
+      <p>Дневник — это самое интимное из трёх окон. Здесь нет полировки, нет редактуры. Только голос, который звучит здесь и сейчас. Мысль, которая родилась утром и к вечеру уже кажется другой.</p>
+      
+      <p>Посмотрим, что из этого получится. Доска чиста. Перо в руке. Время идёт.</p>
+    </div>
+    
+    <div class="entry-footer">
+      — Glen Marso
+    </div>
+  </article>
+
+  <!-- ЗАПИСЬ 2 (пример структуры) -->
+  <!--
+  <article class="diary-entry">
+    <div class="entry-header">
+      <span class="entry-date">16 декабря 2026</span>
+      <span class="entry-mood">Размышление</span>
+    </div>
+    
+    <h2 class="entry-title">О чём-то важном</h2>
+    
+    <div class="entry-body">
+      <p>Текст записи...</p>
+    </div>
+    
+    <div class="entry-footer">
+      — Glen Marso
+    </div>
+  </article>
+  -->
+
+  <!-- Если записей ещё нет, раскомментируйте этот блок и закомментируйте записи выше -->
+  <!--
+  <div class="diary-placeholder">
+    <div class="candle">🕯️</div>
+    <h3>Дневник ведётся</h3>
+    <p>Первая запись появится здесь, когда мысль созреет для слов.<br>Свеча горит. Перо ждёт.</p>
+  </div>
+  -->
+
+  <div class="back-to-club">
+    <a href="/club.html">← Назад в клуб</a>
+  </div>
+
+</div>
+
+<script>
+  // Звёзды
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 100; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  // Защита
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+</script>
+</body>
+</html>
