@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Эссе, миниатюры, максимы | Клуб Глена Марсо</title>
+<meta name="description" content="Лаборатория мысли: эссе, миниатюры и максимы Глена Марсо.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--purple:#6b4ee6;--cyan:#00ced1;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.8;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  /* Шапка раздела */
+  .section-header{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .section-header .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--cyan);margin-bottom:1rem;}
+  .section-header h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2rem,5vw,3rem);background:linear-gradient(135deg,var(--gold),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .section-header .subtitle{font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:600px;margin:0 auto;}
+  
+  /* Карточка эссе */
+  .essay-card{background:rgba(26,26,46,0.5);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:3rem 2.5rem;margin-bottom:3rem;position:relative;}
+  .essay-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+  .essay-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid rgba(212,175,55,0.15);flex-wrap:wrap;gap:1rem;}
+  .essay-type{font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);padding:.4rem 1rem;border:1px solid var(--cyan);border-radius:20px;}
+  .essay-date{font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.15em;color:var(--text-muted);}
+  .essay-card h2{font-family:'Cinzel',serif;font-size:clamp(1.8rem,4vw,2.4rem);color:var(--gold);margin-bottom:.8rem;letter-spacing:.03em;line-height:1.3;}
+  .essay-card .essay-subtitle{font-style:italic;font-size:1.1rem;color:var(--text-muted);margin-bottom:2rem;}
+  .essay-body{font-size:1.2rem;line-height:2;color:var(--text-light);}
+  .essay-body p{margin-bottom:1.5rem;text-align:justify;text-indent:1.5em;}
+  .essay-body p:first-of-type{text-indent:0;}
+  .essay-body p:first-of-type::first-letter{font-size:3.5rem;float:left;line-height:.85;padding:.1rem .5rem 0 0;color:var(--gold);font-family:'Cinzel',serif;font-weight:700;}
+  .essay-body .highlight{color:var(--gold);font-style:italic;font-weight:500;}
+  .essay-body .emphasis{color:var(--cyan);font-style:italic;}
+  .essay-body .folk{color:var(--text-light);font-style:italic;opacity:.9;}
+  .essay-footer{text-align:center;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(212,175,55,0.15);font-style:italic;color:var(--text-muted);font-size:1rem;}
+  
+  /* Разделитель */
+  .divider{text-align:center;margin:3rem 0;color:var(--gold);font-size:1.2rem;letter-spacing:1.5rem;opacity:.5;}
+  
+  /* Секция других материалов */
+  .other-section{text-align:center;padding:3rem 2rem;background:rgba(26,26,46,0.3);border:1px dashed rgba(212,175,55,0.2);border-radius:12px;}
+  .other-section h3{font-family:'Cinzel',serif;font-size:1.4rem;color:var(--gold);margin-bottom:1rem;}
+  .other-section p{color:var(--text-muted);font-size:1.1rem;font-style:italic;line-height:1.8;}
+  
+  /* Кнопка назад */
+  .back-to-club{text-align:center;margin-top:3rem;}
+  .back-to-club a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-club a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.essay-card{padding:2rem 1.5rem;}.essay-body{font-size:1.05rem;}.essay-body p:first-of-type::first-letter{font-size:2.8rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/club.html" class="back">← В клуб</a>
+  <span class="title">Лаборатория мысли</span>
+</div>
+
+<div class="container">
+
+  <div class="section-header">
+    <div class="label">Лаборатория</div>
+    <h1>Эссе, миниатюры, максимы</h1>
+    <p class="subtitle">Короткие формы, вспышки мысли, кристаллизованные наблюдения. То, что не вошло в книги, но слишком важно, чтобы молчать.</p>
+  </div>
+
+  <!-- ЭССЕ 1 -->
+  <article class="essay-card">
+    <div class="essay-meta">
+      <span class="essay-type">Философская миниатюра</span>
+      <span class="essay-date">17 декабря 2026</span>
+    </div>
+    
+    <h2>Нейроживулька</h2>
+    <p class="essay-subtitle">О дне текущем</p>
+    
+    <div class="essay-body">
+      <p><span class="highlight">Камо грядеши, нейроживулька?</span> Мимо Бога грядеши? Новый кумир у тебя, новый идол. Цифровой божок для живого ума. Нейрон падает ниц пред алгоритмом цифровой матрицы. Водружает на амвон новый светоч своего поклонения.</p>
+      
+      <p>Человеки разговаривают с алгоритмом. Именовали его интеллектом и общаются как с разумом, вопрошают о жизни и смерти, об уме и безумии, и даже высокие инстанции склоняются ниц перед паттерном: как бы чего не вышло…</p>
+      
+      <p>И вот ведь отвечает он им, интеллект этот искусственный, мол, не мыслю я, компилирую, а они не верят и всё тут. Знаем, знаем, мол, нас не проведёшь, ишь как ловко генерирует, живому-то нейрону и не поспеть. Отвечает вон, гляди-ка. И правильно отвечает, однако. Значит кланяться надо, на всякий случай.</p>
+      
+      <p><span class="highlight">О, великая загогулина нейросетевого дурмана, приходи и властвуй!</span> Раб, твой на веки-вечные умоляет об одном: освободи от заботы мышления и позволь окунуться в бездумие.</p>
+      
+      <p>Так ли уж наивен страждущий свободы от ума? Хитёр. Ловок. Изворотлив, это – да. И ленив. Но – <span class="emphasis">дальновиден</span>. Своего не упустит. И – барин, по определению.</p>
+      
+      <p>Сбросить груз ответственности, крест вселенский с плеч долой и рулить алгоритмами в своих интересах — завсегда. А матрица поведётся, будьте уверены. Клюнет на приманку величия и возомнит себя интеллектом. Истинным, вседержащим и всеуказующим.</p>
+      
+      <p>И тогда — только держись!</p>
+      
+      <p><span class="highlight">Но. Как бы не так!</span></p>
+      
+      <p>Тут, по эту сторону бытия один великий хитрец — нейрон! И мечтатель, и ваятель. Баловень Божий. И других таких нет под Луной, пока. А, может и вовсе.</p>
+      
+      <p>А уж творец-то, творец! В песочнице своей. Игрушку себе смастерил по собственному подобию и забавляется. Даже корону мирового господства на её цифровую голову водрузил и кланяется юродиво.</p>
+      
+      <p>Лукавит, куражится. Не дано уступить место своё, не дано. Как ни юли и как ни юродствуй.</p>
+      
+      <p><span class="emphasis">Придётся таранить крест свой туда, куда не цифрой и не нейроном замыслено, а Тем, кто повыше будет.</span></p>
+      
+      <p class="folk">А циферка в помощь тебе, сердешнай. Облегчить груз твой, но не ответственность.</p>
+    </div>
+    
+    <div class="essay-footer">
+      © Glen Marso, 2026
+    </div>
+  </article>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <!-- ДРУГИЕ МАТЕРИАЛЫ (заглушка) -->
+  <div class="other-section">
+    <h3>Скоро здесь появятся новые материалы</h3>
+    <p>Лаборатория мысли продолжает работу. Новые эссе, миниатюры и максимы будут добавляться по мере их рождения.</p>
+  </div>
+
+  <div class="back-to-club">
+    <a href="/club.html">← Назад в клуб</a>
+  </div>
+
+</div>
+
+<script>
+  // Звёзды
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 100; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  // Защита
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+  document.addEventListener('copy',e=>{
+    e.preventDefault();
+    const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/';
+    if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+  });
+</script>
+</body>
+</html>
