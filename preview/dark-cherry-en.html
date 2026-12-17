@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Cherry — Short Story | Glen Marso</title>
+<meta name="description" content="Short story 'Dark Cherry' from the collection 'The Last Ray' by Glen Marso. A cyberpunk parable with psychedelic elements.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#e8f0e8;--text:#1a3a1a;--text-muted:#3a5a3a;--cherry:#8b0000;--leaf:#2d5016;--leaf-light:#4a7c2e;
+    --line:rgba(139,0,0,0.3);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 20%,rgba(45,80,22,0.4) 0%,transparent 60%);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#1a3a1a;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(232,240,232,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--cherry);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--text);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,8vw,4rem);letter-spacing:.05em;color:var(--cherry);margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--text-muted);margin-bottom:1.5rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--cherry);font-weight:600;font-family:'Cinzel',serif;}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--cherry);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--leaf-light);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--cherry);}
+  .thought{font-style:italic;color:var(--leaf-light);border-left:2px solid var(--cherry);padding-left:1.5rem;margin:1.8rem 0;font-size:1.15rem;line-height:1.8;}
+  .ending-note{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .ending-note p{font-style:italic;font-size:1.1rem;color:var(--text-muted);margin-bottom:1rem;}
+  .back-to-collection{text-align:center;margin-top:2rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--cherry);text-decoration:none;border:1px solid var(--cherry);border-radius:50px;font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--cherry);color:var(--bg);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}}
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-en.html" class="back">← To the collection</a>
+  <span class="title">Short Story</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <h1>Dark Cherry</h1>
+    <div class="subtitle">A cyberpunk parable with psychedelic elements</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">From the collection "The Last Ray"</div>
+  </div>
+
+  <div class="epigraph">
+    One morning, Alex woke up with the taste of sweet cherry on his lips.
+  </div>
+
+  <div class="text-body">
+    <p>The taste sensation was so real that he instinctively licked his lips.</p>
+    <p>His consciousness still lingered in half-sleep, but his tongue unmistakably read: the living, tart juice of a freshly crushed berry.</p>
+    <p>He knew this taste. But couldn't remember — from where.</p>
+    <p>Consciousness shot out of drowsiness like a cork from a bottle of sparkling wine.</p>
+    <p>Alex jumped from his bunk and dashed to the mirror.</p>
+    <p>After examining his protruding tongue under the cold light of the LED strip, he still couldn't come to a definitive conclusion: were there traces of juice on it, or just a sensor glitch?</p>
+    <p>"What a dream," he said aloud, winking at his own reflection with tousled hair and cloudy pupils.</p>
+    <p>Youth, a cheerful disposition, and a light attitude to life are poorly compatible with nighttime troubles. Just half an hour later, brewing synthetic espresso in the kitchen and humming an annoying verse from the latest Strokes hit under his breath, Alex remembered nothing of the morning incident.</p>
+    <p>Ahead lay the day. Friends. Events. Work.</p>
+    <p>Alex was twenty-four.</p>
+    <p>He studied at the university and earned a living as a programmer, taking orders to set up and update corporate shells for small offices.</p>
+    <p>He liked everything. Life, studies, companies, girls. And the work he did with quiet pleasure.</p>
+    <p>He liked fixing what was broken.</p>
+    <p>He had learned to resolve the vast majority of software collisions. He didn't leave people with unresolved tickets. That's why they valued him.</p>
+    <p>In the evenings, he danced at the local club in the company of people just like him.</p>
+    <p>No alcohol, no neuro-stimulants. Only music, rhythm, the breath of the crowd. Heartbeats syncing on the same wave.</p>
+    <p>They were passionate about life, studies, blueprints of the future. They were drawn to each other like magnetized dust particles.</p>
+    <p>Alex rented a tiny room in an old panel building near the campus.</p>
+    <p>Life flowed evenly. As evenly as life can flow for someone who hasn't yet grown tired of the light of screens and the aggressive flashes of commercials.</p>
+    <p>The only burden he carried was his mother's death two years ago.</p>
+    <p>A serious illness. A small house with a garden near Tolyatti.</p>
+    <p>He hired a caregiver but stayed himself until her last breath.</p>
+    <p>She loved him. He loved her.</p>
+    <p>Such is the paradoxical architecture of life: links break, but the chain continues.</p>
+    <p>Alex coped. Sometimes silence would roll in, in which he could hear her laughter. He remembered how his mother rejoiced at his every step. And he wanted to give her that joy again. But time doesn't roll back. Only memory keeps the coordinates. He simply drove away the sad thoughts about it and cultivated in himself that same feeling — his mother is happy with his successes and hopes. It was easier not to lose his bearings in a world saturated with cyberpunk, capable of destroying the mind at the slightest weakness.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Chapter 2</div>
+  <h2 class="chapter-title">The Night Visitor</h2>
+
+  <div class="text-body">
+    <p>From that week on, the taste returned every morning.</p>
+    <p>First — a phantom. Then — a sticky film on his lips, a dark stain on the pillow.</p>
+    <p>Alex stopped washing his pillowcases. He waited.</p>
+    <p>At night, a girl came to him.</p>
+    <p>She didn't enter. She manifested.</p>
+    <p>She sat on the edge of the bunk, kissed him on the lips, and cherry blossomed in his mouth again.</p>
+    <p>Her hair smelled of young foliage, April buds, May blossoms. And something else. Something that didn't fit into the city's aroma database. Garden roses. Earth after rain. Tree bark.</p>
+    <p>"Who are you?"</p>
+    <p>She laughed. Ringingly, without echo. She laughed as if the question was part of the game, and the answer — a spoiler.</p>
+    <p>She slipped away. Left him under a blossoming tree, its branches bending under the weight of berries, and the sky above them flickering like a broken display.</p>
+    <p>The visions were so dense that reality began to seem like a draft.</p>
+    <p>Alex started distancing himself from the partying. He skipped meetings. He replied to messages with a delay. The city noise turned into background, and the night garden — into the only channel through which the signal came.</p>
+    <p>He decided to verify the data.</p>
+    <p>He went to the landlady. An elderly woman whose eyes hadn't yet adapted to the constant glow. She liked to lay out Tarot cards, drink herbal tea, and talk to neighbors about things that didn't fit into the rigid frame of logic.</p>
+    <p>"You're burning from the inside," she said, shuffling cards with faded backs. "Not from work. From memory."</p>
+    <p>She flipped the first card. A road. Old, worn, with microchips showing through the cardboard.</p>
+    <p>"I used to design urban eco-networks," she said, not looking at him. "Until I realized that algorithms don't replace roots. These cards aren't fortune-telling. This is an archive. Keys to nodes that are deep, deep down and still breathing."</p>
+    <p>The second card fell. The Tower. Reversed.</p>
+    <p>"They're draining memory, Alex. Not data. Memory. Project 'Dark Cherry.' Digitization of genetic response. Neuro-aromas for implants. A sedative for those who've forgotten how to sleep without chemicals."</p>
+    <p>The third card. The Star.</p>
+    <p>"Return to the source. Someone is calling. Otherwise, the system will reboot without you."</p>
+    <p>In the morning, Alex knew. He knew clearly.</p>
+    <p>He took academic leave. He handed over his unresolved tickets to a friend. By evening train, he left Samara, where neon melted the rain, and advertising holograms advertised happiness on subscription.</p>
+    <p>The village met him with silence and the smell of decaying leaves.</p>
+    <p>He walked along the familiar street. His heart beat in rhythm with his steps.</p>
+    <p>He entered the yard.</p>
+    <p>And saw not a saw or an axe in the woodcutter's hands.</p>
+    <p>He saw harvester drones. Thin needles piercing the bark. Glass ampoules filling with dark juice. On the trunk — a tag: "PROJECT DARK CHERRY / NEURAL SYNC / PHASE 3."</p>
+    <p>They weren't cutting the tree. They were squeezing it. Turning it into a product.</p>
+    <p>"No!"</p>
+    <p>The cry came not from his throat. From his chest.</p>
+    <p>He rushed forward. His hand slid along the bark. His fingers found a crack.</p>
+    <p>Thick, warm liquid splashed in his face. Not juice. The tree's blood. Or his own.</p>
+    <p>A siren. The drones turned around. Laser sights scanned his pupils.</p>
+    <p>The world swayed. Neural connections overloaded.</p>
+    <p>He fell.</p>
+    <p>The girl was kissing him again.</p>
+    <p>Not in a dream now. Or the dream had become denser than reality.</p>
+    <p>She whispered. Ran her fingers through his hair.</p>
+    <p>Finally, words emerged from the noise:</p>
+    <p>"Everything will be alright."</p>
+    <p>He opened his eyes. White walls. The smell of antiseptic and... cherry buds.</p>
+    <p>She was sitting in a chair nearby.</p>
+    <p>In a white coat, with a badge: "A. V., junior researcher, bioneuroadaptation department."</p>
+    <p>He recognized her. The girl from the next street. Three years younger. He had barely paid attention to her before leaving for the city. And now she looked at him as if she had been waiting for this moment ever since he left.</p>
+    <p>"You've woken up," she said quietly. "I'm Angelina. The needles sealed the lymph node. The tree won't die. But if they complete the synchronization, the taste will remain only in the chip. In the head. Without earth. Without sky. Without you."</p>
+    <p>She put her hand on his forehead. Her palm was warm. Real. Human.</p>
+    <p>"We're not saving the tree. We're saving the channel. The garden is a bio-interface. It heals those whose nerves are soldered to the network. I work with them secretly. Restoring the connection. But they need carriers. People who remember the taste."</p>
+    <p>She leaned closer.</p>
+    <p>"We'll go to Samara. We'll take the sprout. We'll plant it in the old yard. They won't find it. The roots go deeper than their scanners."</p>
+    <p>Alex nodded. Not with words. With his gaze. He felt helpless, deprived of the ability to protect what was infinitely dear. He agreed to everything.</p>
+    <p>At night, under cover of rain, they carried out a black plastic container. Inside — earth. In it — a sleeping root.</p>
+    <p>Drones patrolled the perimeter. But the rain erased thermal traces. And memory — leaves no fingerprints.</p>
+    <p>The train raced west. Outside the window — neon, replaced by fields. Fields — by forests. Forests — by hills.</p>
+    <p>Alex closed his eyes. Cherry on his lips again. But now he knew: it wasn't a dream. It was a call, a plea for help, for protection, for life.</p>
+    <p>A year later in Samara, in the yard of an old house where the walls still remembered pre-revolutionary laughter, a young tree grew.</p>
+    <p>The leaves were dark green. The bark — rough. The branches — flexible.</p>
+    <p>Alex stood nearby. Angelina laughed, watering the roots from a watering can.</p>
+    <p>The wind brought the smell of April buds.</p>
+    <p>He licked his lips. The taste was real. Not a phantom. Not code. Soil.</p>
+    <p>Mother used to say when she was alive:</p>
+    <p>"What's planted with love doesn't die. It changes form. Waits. And then — returns."</p>
+    <p>Outside the window, it smelled of spring. And cherry.</p>
+    <p>And the city, somewhere far away, continued to hum.</p>
+    <p>But here, under this tree, the network was silent.</p>
+    <p>Only the roots were working.</p>
+    <p>Alex and Angelina sat down on the bench and hugged, listening to each other's heartbeats.</p>
+    <p>And above, where a sunbeam peeked out from behind a cloud, someone was smiling a kind and happy smile.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="text-body">
+    <p>Alex woke up.</p>
+    <p>On his lips — the sweet taste of cherry juice.</p>
+    <p>He glanced at the alarm clock — 7:45.</p>
+    <p>A thought flashed in his head — the electric train to Tolyatti at 8:10, — I'll make it!</p>
+    <p>And he dashed off!</p>
+    <p>And in his head, that familiar voice sounded:</p>
+    <p>"Everything will be alright..."</p>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-en.html">← Back to the collection</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. All rights reserved.<br>
+    From the collection "The Last Ray."
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/en/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+</script>
+</body>
+</html>
