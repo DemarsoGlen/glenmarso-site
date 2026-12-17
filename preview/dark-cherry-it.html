@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ciliegia Oscura — Racconto | Glen Marso</title>
+<meta name="description" content="Racconto 'Ciliegia Oscura' dalla collezione 'L'Ultimo Raggio' di Glen Marso. Una parabola cyberpunk con elementi psichedelici.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#e8f0e8;--text:#1a3a1a;--text-muted:#3a5a3a;--cherry:#8b0000;--leaf:#2d5016;--leaf-light:#4a7c2e;
+    --line:rgba(139,0,0,0.3);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 20%,rgba(45,80,22,0.4) 0%,transparent 60%);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#1a3a1a;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(232,240,232,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--cherry);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--text);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,8vw,4rem);letter-spacing:.05em;color:var(--cherry);margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--text-muted);margin-bottom:1.5rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--cherry);font-weight:600;font-family:'Cinzel',serif;}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--cherry);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--leaf-light);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--cherry);}
+  .thought{font-style:italic;color:var(--leaf-light);border-left:2px solid var(--cherry);padding-left:1.5rem;margin:1.8rem 0;font-size:1.15rem;line-height:1.8;}
+  .ending-note{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .ending-note p{font-style:italic;font-size:1.1rem;color:var(--text-muted);margin-bottom:1rem;}
+  .back-to-collection{text-align:center;margin-top:2rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--cherry);text-decoration:none;border:1px solid var(--cherry);border-radius:50px;font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--cherry);color:var(--bg);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}}
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-it.html" class="back">← Alla collezione</a>
+  <span class="title">Racconto</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <h1>Ciliegia Oscura</h1>
+    <div class="subtitle">Una parabola cyberpunk con elementi psichedelici</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Dalla collezione "L'Ultimo Raggio"</div>
+  </div>
+
+  <div class="epigraph">
+    Una mattina, Alex si svegliò con il gusto della ciliegia dolce sulle labbra.
+  </div>
+
+  <div class="text-body">
+    <p>La sensazione gustativa era così reale che leccò istintivamente le labbra.</p>
+    <p>La sua coscienza ancora indugiava nel dormiveglia, ma la sua lingua leggeva inconfondibilmente: il succo vivo e aspro di una bacca appena schiacciata.</p>
+    <p>Conosceva quel gusto. Ma non riusciva a ricordare — da dove.</p>
+    <p>La coscienza scattò fuori dal torpore come un tappo da una bottiglia di spumante.</p>
+    <p>Alex saltò giù dalla cuccetta e corse allo specchio.</p>
+    <p>Dopo aver esaminato la sua lingua sporgente sotto la luce fredda della striscia LED, non riuscì ancora a giungere a una conclusione definitiva: c'erano tracce di succo o solo un errore del sensore?</p>
+    <p>"Che sogno", disse ad alta voce, facendo l'occhiolino al proprio riflesso con i capelli arruffati e le pupille annebbiate.</p>
+    <p>La giovinezza, un carattere allegro e un atteggiamento leggero verso la vita sono poco compatibili con i tormenti notturni. Solo mezz'ora dopo, preparando un espresso sintetico in cucina e canticchiando sottovoce un verso fastidioso dell'ultimo successo degli Strokes, Alex non ricordava nulla dell'incidente mattutino.</p>
+    <p>Davanti a lui c'era la giornata. Gli amici. Gli eventi. Il lavoro.</p>
+    <p>Alex aveva ventiquattro anni.</p>
+    <p>Studiava all'università e si guadagnava da vivere come programmatore, accettando ordini per configurare e aggiornare interfacce corporate per piccoli uffici.</p>
+    <p>Gli piaceva tutto. La vita, gli studi, le aziende, le ragazze. E il lavoro che faceva con un piacere tranquillo.</p>
+    <p>Gli piaceva riparare ciò che era rotto.</p>
+    <p>Aveva imparato a risolvere la stragrande maggioranza delle collisioni software. Non lasciava le persone con ticket irrisolti. Per questo lo apprezzavano.</p>
+    <p>Di sera, ballava nel club locale in compagnia di persone esattamente come lui.</p>
+    <p>Niente alcol, niente neurostimolanti. Solo musica, ritmo, il respiro della folla. Battiti di cuore sincronizzati sulla stessa onda.</p>
+    <p>Erano appassionati della vita, degli studi, dei progetti del futuro. Erano attratti l'uno dall'altro come particelle di polvere magnetizzate.</p>
+    <p>Alex affittava una stanzetta in un vecchio palazzo in pannelli vicino al campus.</p>
+    <p>La vita scorreva regolarmente. Tanto regolarmente quanto può scorrere la vita per qualcuno che non si è ancora stancato della luce degli schermi e dei lampi aggressivi della pubblicità.</p>
+    <p>L'unico fardello che portava era la morte di sua madre due anni prima.</p>
+    <p>Una malattia grave. Una piccola casa con un giardino vicino a Togliatti.</p>
+    <p>Aveva assunto un'infermiera ma era rimasto lui stesso fino al suo ultimo respiro.</p>
+    <p>Lei lo amava. Lui amava lei.</p>
+    <p>Tale è l'architettura paradossale della vita: gli anelli si spezzano, ma la catena continua.</p>
+    <p>Alex ce la faceva. A volte il silenzio si installava, nel quale poteva sentire la sua risata. Ricordava come sua madre si rallegrava di ogni suo passo. E voleva restituirle quella gioia. Ma il tempo non torna indietro. Solo la memoria conserva le coordinate. Semplicemente scacciava i pensieri tristi al riguardo e coltivava in sé quello stesso sentimento — sua madre è felice dei suoi successi e spera. Era così più facile non perdere i propri punti di riferimento in un mondo saturo di cyberpunk, capace di distruggere la mente alla minima debolezza.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Capitolo 2</div>
+  <h2 class="chapter-title">La Visitatrice Notturna</h2>
+
+  <div class="text-body">
+    <p>Da quella settimana in poi, il gusto tornava ogni mattina.</p>
+    <p>Prima — un fantasma. Poi — una pellicola appiccicosa sulle labbra, una macchia scura sul cuscino.</p>
+    <p>Alex smise di lavare le federe. Aspettava.</p>
+    <p>Di notte, una ragazza veniva da lui.</p>
+    <p>Non entrava. Si manifestava.</p>
+    <p>Si sedeva sul bordo della cuccetta, lo baciava sulle labbra, e la ciliegia rifioriva nella sua bocca.</p>
+    <p>I suoi capelli profumavano di giovane fogliame, gemme di aprile, fiori di maggio. E di qualcos'altro. Qualcosa che non rientrava nel database degli aromi della città. Rose di giardino. Terra dopo la pioggia. Corteccia d'albero.</p>
+    <p>"Chi sei?"</p>
+    <p>Lei rideva. Squillante, senza eco. Rideva come se la domanda facesse parte del gioco, e la risposta — uno spoiler.</p>
+    <p>Scivolava via. Lo lasciava sotto un albero in fiore, i cui rami si piegavano sotto il peso delle bacche, e il cielo sopra di loro scintillava come un display rotto.</p>
+    <p>Le visioni erano così dense che la realtà cominciava a sembrare una bozza.</p>
+    <p>Alex iniziò a distanziarsi dalle feste. Saltava gli incontri. Rispondeva ai messaggi con ritardo. Il rumore della città divenne uno sfondo, e il giardino notturno — l'unico canale attraverso il quale passava il segnale.</p>
+    <p>Decise di verificare i dati.</p>
+    <p>Andò dalla padrona di casa. Una donna anziana i cui occhi non si erano ancora adattati al bagliore costante. Le piaceva stendere le carte dei Tarocchi, bere tisane e parlare con le vicine di cose che non rientravano nel rigido corsetto della logica.</p>
+    <p>"Bruci dall'interno", disse, mescolando carte con dorsi sbiaditi. "Non per il lavoro. Per la memoria."</p>
+    <p>Girò la prima carta. Una strada. Vecchia, consumata, con microchip che trasparivano attraverso il cartone.</p>
+    <p>"Prima progettavo reti eco-urbane", disse senza guardarlo. "Finché non capii che gli algoritmi non sostituiscono le radici. Queste carte non sono divinazione. Questo è un archivio. Chiavi verso nodi che sono profondi, profondi in basso e respirano ancora."</p>
+    <p>Cadde la seconda carta. La Torre. Rovesciata.</p>
+    <p>"Stanno prosciugando la memoria, Alex. Non i dati. La memoria. Progetto 'Ciliegia Oscura.' Digitalizzazione della risposta genetica. Neuro-aromi per impianti. Un sedativo per coloro che hanno dimenticato come dormire senza sostanze chimiche."</p>
+    <p>La terza carta. La Stella.</p>
+    <p>"Torna alla fonte. Qualcuno ti chiama. Altrimenti, il sistema si riavvierà senza di te."</p>
+    <p>Al mattino, Alex sapeva. Sapeva chiaramente.</p>
+    <p>Prese un congedo accademico. Consegnò i suoi ticket irrisolti a un amico. Con il treno della sera, lasciò Samara, dove il neon scioglieva la pioggia, e gli ologrammi pubblicitari pubblicizzavano la felicità in abbonamento.</p>
+    <p>Il villaggio lo accolse con il silenzio e l'odore di foglie marce.</p>
+    <p>Camminò lungo la strada familiare. Il suo cuore batteva al ritmo dei passi.</p>
+    <p>Entrò nel cortile.</p>
+    <p>E non vide né sega né ascia nelle mani del boscaiolo.</p>
+    <p>Vide droni-raccoglitori. Aghi sottili che penetravano la corteccia. Ampolle di vetro che si riempivano di succo scuro. Sul tronco — un'etichetta: "PROJECT DARK CHERRY / NEURAL SYNC / PHASE 3".</p>
+    <p>Non tagliavano l'albero. Lo spremevano. Lo trasformavano in un prodotto.</p>
+    <p>"No!"</p>
+    <p>Il grido non venne dalla sua gola. Dal suo petto.</p>
+    <p>Si precipitò in avanti. La sua mano scivolò sulla corteccia. Le sue dita trovarono una crepa.</p>
+    <p>Un liquido denso e caldo gli schizzò in faccia. Non succo. Il sangue dell'albero. O il suo.</p>
+    <p>Una sirena. I droni si voltarono. I mirini laser scansionarono le sue pupille.</p>
+    <p>Il mondo vacillò. Connessioni neurali sovraccariche.</p>
+    <p>Cadde.</p>
+    <p>La ragazza lo baciava di nuovo.</p>
+    <p>Non in un sogno ora. O il sogno era diventato più denso della realtà.</p>
+    <p>Lei sussurrava. Passava le dita tra i suoi capelli.</p>
+    <p>Finalmente, parole emersero dal rumore:</p>
+    <p>"Tutto andrà bene."</p>
+    <p>Aprì gli occhi. Mura bianche. L'odore di antisettico e... gemme di ciliegio.</p>
+    <p>Lei era seduta su una sedia accanto.</p>
+    <p>In camice bianco, con un badge: "A. V., ricercatrice junior, dipartimento di bioneuroadattamento".</p>
+    <p>La riconobbe. La ragazza della strada accanto. Tre anni più giovane. L'aveva a malapena notata prima di partire per la città. E ora lei lo guardava come se avesse aspettato quel momento da quando lui era andato via.</p>
+    <p>"Ti sei svegliato", disse piano. "Sono Angelina. Gli aghi hanno sigillato il linfonodo. L'albero non morirà. Ma se completano la sincronizzazione, il gusto rimarrà solo nel chip. Nella testa. Senza terra. Senza cielo. Senza di te."</p>
+    <p>Posò la mano sulla sua fronte. Il suo palmo era caldo. Reale. Umano.</p>
+    <p>"Non stiamo salvando l'albero. Stiamo salvando il canale. Il giardino è una bio-interfaccia. Guarisce coloro i cui nervi sono saldati alla rete. Lavoro con loro in segreto. Ripristino la connessione. Ma hanno bisogno di portatori. Persone che ricordano il gusto."</p>
+    <p>Si chinò più vicino.</p>
+    <p>"Andremo a Samara. Prenderemo il germoglio. Lo pianteremo nel vecchio cortile. Non lo troveranno. Le radici vanno più in profondità dei loro scanner."</p>
+    <p>Alex annuì. Non con le parole. Con lo sguardo. Si sentiva impotente, privato della capacità di proteggere ciò che era infinitamente prezioso. Era d'accordo con tutto.</p>
+    <p>Di notte, sotto la copertura della pioggia, portarono fuori un contenitore di plastica nera. Dentro — terra. Dentro — una radice addormentata.</p>
+    <p>I droni pattugliavano il perimetro. Ma la pioggia cancellava le tracce termiche. E la memoria — non lascia impronte.</p>
+    <p>Il treno correva verso ovest. Fuori dal finestrino — neon, sostituito da campi. Campi — da foreste. Foreste — da colline.</p>
+    <p>Alex chiuse gli occhi. Di nuovo ciliegia sulle labbra. Ma ora sapeva: non era un sogno. Era una chiamata, una supplica di aiuto, di protezione, di vita.</p>
+    <p>Un anno dopo a Samara, nel cortile di una vecchia casa le cui mura ricordavano ancora le risate pre-rivoluzionarie, crebbe un giovane albero.</p>
+    <p>Le foglie erano verde scuro. La corteccia — ruvida. I rami — flessibili.</p>
+    <p>Alex stava accanto. Angelina rideva, annaffiando le radici con un annaffiatoio.</p>
+    <p>Il vento portò l'odore delle gemme di aprile.</p>
+    <p>Leccò le labbra. Il gusto era reale. Non un fantasma. Non codice. Terra.</p>
+    <p>Mamma diceva, quando era viva:</p>
+    <p>"Ciò che è piantato con amore non muore. Cambia forma. Aspetta. E poi — torna."</p>
+    <p>Fuori dalla finestra, profumava di primavera. E di ciliegia.</p>
+    <p>E la città, da qualche parte lontano, continuava a ronzare.</p>
+    <p>Ma qui, sotto quest'albero, la rete taceva.</p>
+    <p>Solo le radici lavoravano.</p>
+    <p>Alex e Angelina si sedettero sulla panchina e si abbracciarono, ascoltando i battiti del cuore l'uno dell'altra.</p>
+    <p>E lassù, dove un raggio di sole spuntava da dietro una nuvola, qualcuno sorrideva di un sorriso buono e felice.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="text-body">
+    <p>Alex si svegliò.</p>
+    <p>Sulle labbra — il gusto dolce del succo di ciliegia.</p>
+    <p>Guardò la sveglia — 7:45.</p>
+    <p>Un pensiero gli attraversò la mente — il treno elettrico per Togliatti alle 8:10, — ce la faccio!</p>
+    <p>E si precipitò!</p>
+    <p>E nella sua testa, quella voce familiare risuonò:</p>
+    <p>"Tutto andrà bene..."</p>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-it.html">← Torna alla collezione</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Tutti i diritti riservati.<br>
+    Dalla collezione "L'Ultimo Raggio".
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Fonte: glenmarso.com/it/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+</script>
+</body>
+</html>
