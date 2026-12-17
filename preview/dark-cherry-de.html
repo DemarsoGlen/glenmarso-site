@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dunkle Kirsche — Kurzgeschichte | Glen Marso</title>
+<meta name="description" content="Kurzgeschichte 'Dunkle Kirsche' aus der Sammlung 'Der Letzte Strahl' von Glen Marso. Eine Cyberpunk-Parabel mit psychedelischen Elementen.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --bg:#e8f0e8;--text:#1a3a1a;--text-muted:#3a5a3a;--cherry:#8b0000;--leaf:#2d5016;--leaf-light:#4a7c2e;
+    --line:rgba(139,0,0,0.3);
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 20%,rgba(45,80,22,0.4) 0%,transparent 60%);color:var(--text);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.04;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#1a3a1a;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(232,240,232,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--cherry);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:var(--text);}
+  .top-bar .title{font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .reader{position:relative;z-index:10;max-width:720px;margin:0 auto;padding:4rem 2rem 6rem;}
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid var(--line);margin-bottom:2.5rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,8vw,4rem);letter-spacing:.05em;color:var(--cherry);margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--text-muted);margin-bottom:1.5rem;}
+  .title-page .author{font-family:'Oswald',sans-serif;font-size:1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--text);margin-bottom:.4rem;}
+  .title-page .meta{font-size:.95rem;color:var(--text-muted);font-style:italic;}
+  .epigraph{text-align:center;font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:560px;margin:0 auto 2.5rem;line-height:1.7;}
+  .text-body p{font-size:1.22rem;margin-bottom:1.3rem;text-align:left;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;}
+  .text-body p:first-of-type::first-letter{font-size:4.2rem;float:left;line-height:.8;padding:.1rem .55rem 0 0;color:var(--cherry);font-weight:600;font-family:'Cinzel',serif;}
+  .divider{text-align:center;margin:2.8rem 0;color:var(--cherry);font-size:1.4rem;letter-spacing:1rem;opacity:.6;}
+  .chapter-label{font-family:'Oswald',sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--leaf-light);text-align:center;margin-bottom:.5rem;}
+  .chapter-title{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.7rem);text-align:center;margin-bottom:2.5rem;color:var(--cherry);}
+  .thought{font-style:italic;color:var(--leaf-light);border-left:2px solid var(--cherry);padding-left:1.5rem;margin:1.8rem 0;font-size:1.15rem;line-height:1.8;}
+  .ending-note{text-align:center;padding:2.5rem 1.5rem;margin-top:2.5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .ending-note p{font-style:italic;font-size:1.1rem;color:var(--text-muted);margin-bottom:1rem;}
+  .back-to-collection{text-align:center;margin-top:2rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--cherry);text-decoration:none;border:1px solid var(--cherry);border-radius:50px;font-family:'Oswald',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--cherry);color:var(--bg);}
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  @media(max-width:600px){.reader{padding:2rem 1.2rem 4rem;}.text-body p{font-size:1.05rem;}.text-body p:first-of-type::first-letter{font-size:3.2rem;}}
+</style>
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-de.html" class="back">← Zur Sammlung</a>
+  <span class="title">Kurzgeschichte</span>
+</div>
+
+<div class="reader">
+
+  <div class="title-page">
+    <h1>Dunkle Kirsche</h1>
+    <div class="subtitle">Eine Cyberpunk-Parabel mit psychedelischen Elementen</div>
+    <div class="author">Glen Marso</div>
+    <div class="meta">Aus der Sammlung "Der Letzte Strahl"</div>
+  </div>
+
+  <div class="epigraph">
+    Eines Morgens erwachte Alex mit dem Geschmack süßer Kirschen auf den Lippen.
+  </div>
+
+  <div class="text-body">
+    <p>Das Geschmackserlebnis war so real, dass er instinktiv seine Lippen leckte.</p>
+    <p>Sein Bewusstsein hing noch im Halbschlaf, aber seine Zunge las unfehlbar: der lebendige, herbe Saft einer frisch zerdrückten Beere.</p>
+    <p>Er kannte diesen Geschmack. Aber konnte sich nicht erinnern — woher.</p>
+    <p>Das Bewusstsein schoss aus der Schläfrigkeit wie ein Korken aus einer Flasche Sekt.</p>
+    <p>Alex sprang aus seiner Koje und stürzte zum Spiegel.</p>
+    <p>Nachdem er seine herausgestreckte Zunge unter dem kalten Licht des LED-Streifens untersucht hatte, konnte er immer noch zu keinem eindeutigen Schluss kommen: waren Saftspuren darauf oder nur ein Sensorfehler?</p>
+    <p>"Was für ein Traum", sagte er laut und zwinkerte seinem eigenen Spiegelbild mit zerzausten Haaren und trüben Pupillen zu.</p>
+    <p>Jugend, fröhliche Gemütsart und eine leichte Lebenseinstellung sind schlecht vereinbar mit nächtlichen Problemen. Nur eine halbe Stunde später, während er synthetischen Espresso in der Küche aufbrühte und leise eine nervige Strophe des neuesten Strokes-Hits vor sich hin summte, erinnerte sich Alex an nichts von dem morgendlichen Vorfall.</p>
+    <p>Vor ihm lag der Tag. Freunde. Ereignisse. Arbeit.</p>
+    <p>Alex war vierundzwanzig.</p>
+    <p>Er studierte an der Universität und verdiente seinen Lebensunterhalt als Programmierer, der Aufträge zur Einrichtung und Aktualisierung von Corporate Shells für kleine Büros annahm.</p>
+    <p>Er mochte alles. Leben, Studium, Firmen, Mädchen. Und die Arbeit, die er mit stiller Freude machte.</p>
+    <p>Er mochte es, das zu reparieren, was kaputt war.</p>
+    <p>Er hatte gelernt, die überwiegende Mehrheit der Software-Kollisionen zu lösen. Er ließ Menschen nicht mit ungelösten Tickets zurück. Deshalb schätzten sie ihn.</p>
+    <p>Abends tanzte er im lokalen Club in Gesellschaft von Leuten, die genau wie er waren.</p>
+    <p>Kein Alkohol, keine Neuro-Stimulanzien. Nur Musik, Rhythmus, der Atem der Menge. Herzschläge, die auf derselben Welle synchronisierten.</p>
+    <p>Sie waren begeistert vom Leben, vom Studium, von den Blaupausen der Zukunft. Sie zogen sich zueinander hin wie magnetisierte Staubpartikel.</p>
+    <p>Alex mietete ein winziges Zimmer in einem alten Plattenbau in der Nähe des Campus.</p>
+    <p>Das Leben floss gleichmäßig. So gleichmäßig, wie das Leben für jemanden fließen kann, der noch nicht müde geworden ist vom Licht der Bildschirme und den aggressiven Blitzen der Werbung.</p>
+    <p>Die einzige Last, die er trug, war der Tod seiner Mutter vor zwei Jahren.</p>
+    <p>Eine schwere Krankheit. Ein kleines Haus mit Garten in der Nähe von Tolyatti.</p>
+    <p>Er stellte eine Pflegekraft ein, blieb aber selbst bis zu ihrem letzten Atemzug.</p>
+    <p>Sie liebte ihn. Er liebte sie.</p>
+    <p>So ist die paradoxe Architektur des Lebens: Glieder brechen ab, aber die Kette setzt sich fort.</p>
+    <p>Alex kam damit zurecht. Manchmal rollte Stille herein, in der er ihr Lachen hören konnte. Er erinnerte sich, wie seine Mutter sich über jeden seiner Schritte freute. Und er wollte ihr diese Freude wiedergeben. Aber die Zeit rollt nicht zurück. Nur die Erinnerung bewahrt die Koordinaten. Er verdrängte einfach die traurigen Gedanken darüber und kultivierte in sich dasselbe Gefühl — seine Mutter ist glücklich über seine Erfolge und hofft. So war es leichter, die Orientierung in einer vom Cyberpunk durchtränkten Welt nicht zu verlieren, die fähig ist, den Verstand bei der kleinsten Schwäche zu zerstören.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="chapter-label">Kapitel 2</div>
+  <h2 class="chapter-title">Der Nachtbesucher</h2>
+
+  <div class="text-body">
+    <p>Ab dieser Woche kehrte der Geschmack jeden Morgen zurück.</p>
+    <p>Zuerst — ein Phantom. Dann — ein klebriger Film auf seinen Lippen, ein dunkler Fleck auf dem Kissen.</p>
+    <p>Alex hörte auf, seine Kissenbezüge zu waschen. Er wartete.</p>
+    <p>Nachts kam ein Mädchen zu ihm.</p>
+    <p>Sie trat nicht ein. Sie manifestierte sich.</p>
+    <p>Sie setzte sich an den Rand der Koje, küsste ihn auf die Lippen, und Kirsche blühte wieder in seinem Mund auf.</p>
+    <p>Ihr Haar roch nach jungem Laub, Aprilknospen, Maiblüten. Und nach etwas anderem. Etwas, das nicht in die aromatische Datenbank der Stadt passte. Gartenrosen. Erde nach Regen. Baumrinde.</p>
+    <p>"Wer bist du?"</p>
+    <p>Sie lachte. Klingend, ohne Echo. Sie lachte, als ob die Frage Teil des Spiels wäre und die Antwort — ein Spoiler.</p>
+    <p>Sie entschlüpfte. Ließ ihn unter einem blühenden Baum zurück, dessen Ächzen sich unter der Last der Beeren bogen, und der Himmel über ihnen flackerte wie ein kaputtes Display.</p>
+    <p>Die Visionen waren so dicht, dass die Realität wie ein Entwurf begann zu wirken.</p>
+    <p>Alex fing an, sich vom Feiern zu distanzieren. Er verpasste Treffen. Er antwortete mit Verzögerung auf Nachrichten. Der Stadtlärm wurde zum Hintergrund, und der Nachtgarten — zum einzigen Kanal, durch den das Signal kam.</p>
+    <p>Er beschloss, die Daten zu überprüfen.</p>
+    <p>Er ging zur Vermieterin. Eine ältere Frau, deren Augen sich noch nicht an das ständige Leuchten gewöhnt hatten. Sie legte gern Tarotkarten, trank Kräutertee und sprach mit Nachbarn über Dinge, die nicht in das starre Korsett der Logik passten.</p>
+    <p>"Du brennst von innen", sagte sie und mischte Karten mit verblassten Rückseiten. "Nicht von der Arbeit. Von der Erinnerung."</p>
+    <p>Sie drehte die erste Karte um. Eine Straße. Alt, abgenutzt, mit Mikrochips, die durch den Karton schimmerten.</p>
+    <p>"Früher habe ich städtische Öko-Netzwerke entworfen", sagte sie, ohne ihn anzusehen. "Bis ich verstand, dass Algorithmen keine Wurzeln ersetzen. Diese Karten sind kein Wahrsagen. Das ist ein Archiv. Schlüssel zu Knoten, die tief, tief unten sind und immer noch atmen."</p>
+    <p>Die zweite Karte fiel. Der Turm. Umgekehrt.</p>
+    <p>"Sie zapfen Erinnerungen ab, Alex. Nicht Daten. Erinnerungen. Projekt 'Dunkle Kirsche.' Digitalisierung der genetischen Reaktion. Neuro-Aromen für Implantate. Ein Beruhigungsmittel für diejenigen, die vergessen haben, ohne Chemikalien zu schlafen."</p>
+    <p>Die dritte Karte. Der Stern.</p>
+    <p>"Kehr zur Quelle zurück. Jemand ruft. Sonst wird das System ohne dich neu starten."</p>
+    <p>Am Morgen wusste Alex es. Er wusste es klar.</p>
+    <p>Er nahm akademische Freistellung. Er übergab seine ungelösten Tickets einem Freund. Mit dem Abendzug verließ er Samara, wo Neon den Regen schmolz und Werbehologramme Glück im Abonnement bewarben.</p>
+    <p>Das Dorf empfing ihn mit Stille und dem Geruch von verrottendem Laub.</p>
+    <p>Er ging die vertraute Straße entlang. Sein Herz schlug im Rhythmus seiner Schritte.</p>
+    <p>Er betrat den Hof.</p>
+    <p>Und sah keine Säge und keine Axt in den Händen des Holzfällers.</p>
+    <p>Er sah Erntedrohnen. Dünne Nadeln, die in die Rinde stachen. Glasampullen, die sich mit dunklem Saft füllten. Am Stamm — ein Etikett: "PROJECT DARK CHERRY / NEURAL SYNC / PHASE 3."</p>
+    <p>Sie fällten den Baum nicht. Sie pressten ihn aus. Verwandten ihn in ein Produkt.</p>
+    <p>"Nein!"</p>
+    <p>Der Schrei kam nicht aus seiner Kehle. Aus seiner Brust.</p>
+    <p>Er stürzte vorwärts. Seine Hand glitt über die Rinde. Seine Finger fanden einen Riss.</p>
+    <p>Dicke, warme Flüssigkeit spritzte in sein Gesicht. Nicht Saft. Das Blut des Baumes. Oder seines eigenes.</p>
+    <p>Eine Sirene. Die Drohnen drehten sich um. Laserzielgeräte scannten seine Pupillen.</p>
+    <p>Die Welt schwankte. Neuronale Verbindungen überlastet.</p>
+    <p>Er fiel.</p>
+    <p>Das Mädchen küsste ihn wieder.</p>
+    <p>Nicht mehr im Traum. Oder der Traum war dichter geworden als die Realität.</p>
+    <p>Sie flüsterte. Strich mit den Fingern durch sein Haar.</p>
+    <p>Schließlich traten Worte aus dem Rauschen hervor:</p>
+    <p>"Alles wird gut."</p>
+    <p>Er öffnete die Augen. Weiße Wände. Der Geruch von Antiseptikum und... Kirschknospen.</p>
+    <p>Sie saß auf einem Stuhl neben ihm.</p>
+    <p>Im weißen Kittel, mit einem Ausweis: "A. W., Junior-Forscherin, Abteilung für Bioneuroadaption."</p>
+    <p>Er erkannte sie. Das Mädchen von der nächsten Straße. Drei Jahre jünger. Er hatte sie vor der Abreise in die Stadt kaum beachtet. Und jetzt sah sie ihn so an, als hätte sie auf diesen Moment gewartet, seit er gegangen war.</p>
+    <p>"Du bist aufgewacht", sagte sie leise. "Ich bin Angelina. Die Nadeln haben den Lymphknoten versiegelt. Der Baum wird nicht sterben. Aber wenn sie die Synchronisation abschließen, wird der Geschmack nur noch im Chip bleiben. Im Kopf. Ohne Erde. Ohne Himmel. Ohne dich."</p>
+    <p>Sie legte ihre Hand auf seine Stirn. Ihre Handfläche war warm. Echt. Menschlich.</p>
+    <p>"Wir retten nicht den Baum. Wir retten den Kanal. Der Garten ist ein Bio-Interface. Er heilt diejenigen, deren Nerven mit dem Netzwerk verlötet sind. Ich arbeite heimlich mit ihnen. Stelle die Verbindung wieder her. Aber sie brauchen Träger. Menschen, die sich an den Geschmack erinnern."</p>
+    <p>Sie beugte sich näher.</p>
+    <p>"Wir fahren nach Samara. Wir nehmen den Setzling. Wir pflanzen ihn im alten Hof. Sie werden ihn nicht finden. Die Wurzeln gehen tiefer als ihre Scanner."</p>
+    <p>Alex nickte. Nicht mit Worten. Mit seinem Blick. Er fühlte sich hilflos, beraubt der Fähigkeit, das zu schützen, was unendlich wertvoll war. Er war mit allem einverstanden.</p>
+    <p>In der Nacht, unter dem Schutz des Regens, trugen sie einen schwarzen Plastikbehälter hinaus. Darin — Erde. In ihr — eine schlafende Wurzel.</p>
+    <p>Drohnen patrouillierten den Umfang. Aber der Regen löschte Wärmespuren. Und Erinnerung — hinterlässt keine Fingerabdrücke.</p>
+    <p>Der Zug raste nach Westen. Draußen vor dem Fenster — Neon, ersetzt durch Felder. Felder — durch Wälder. Wälder — durch Hügel.</p>
+    <p>Alex schloss die Augen. Wieder Kirsche auf den Lippen. Aber jetzt wusste er: Es war kein Traum. Es war ein Ruf, ein Flehen um Hilfe, um Schutz, um Leben.</p>
+    <p>Ein Jahr später in Samara, im Hof eines alten Hauses, dessen Wände sich noch an vorrevolutionäres Lachen erinnerten, wuchs ein junger Baum.</p>
+    <p>Die Blätter waren dunkelgrün. Die Rinde — rau. Die Äste — flexibel.</p>
+    <p>Alex stand daneben. Angelina lachte und goss die Wurzeln aus einer Gießkanne.</p>
+    <p>Der Wind brachte den Geruch von Aprilknospen.</p>
+    <p>Er leckte seine Lippen. Der Geschmack war echt. Kein Phantom. Kein Code. Boden.</p>
+    <p>Mutter pflegte zu sagen, als sie lebte:</p>
+    <p>"Was mit Liebe gepflanzt wird, stirbt nicht. Es verändert seine Form. Wartet. Und dann — kehrt es zurück."</p>
+    <p>Draußen vor dem Fenster roch es nach Frühling. Und nach Kirsche.</p>
+    <p>Und die Stadt, irgendwo weit weg, summte weiter.</p>
+    <p>Aber hier, unter diesem Baum, schwieg das Netzwerk.</p>
+    <p>Nur die Wurzeln arbeiteten.</p>
+    <p>Alex und Angelina setzten sich auf die Bank und umarmten sich, lauschten den Herzschlägen des anderen.</p>
+    <p>Und oben, wo ein Sonnenstrahl hinter einer Wolke hervorschaute, lächelte jemand ein freundliches und glückliches Lächeln.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="text-body">
+    <p>Alex erwachte.</p>
+    <p>Auf seinen Lippen — der süße Geschmack von Kirschsaft.</p>
+    <p>Er blickte auf den Wecker — 7:45.</p>
+    <p>Ein Gedanke schoss ihm durch den Kopf — der Zug nach Tolyatti um 8:10, — ich schaffe es!</p>
+    <p>Und er stürzte los!</p>
+    <p>Und in seinem Kopf erklang diese vertraute Stimme:</p>
+    <p>"Alles wird gut..."</p>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-de.html">← Zurück zur Sammlung</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Alle Rechte vorbehalten.<br>
+    Aus der Sammlung "Der Letzte Strahl."
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+  if(e.key==='F12'){e.preventDefault();return false;}
+  if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+});
+document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+document.addEventListener('touchstart',e=>{if(e.touches.length>1){e.preventDefault();}},{passive:false});
+function injectZeroWidthSpaces(){
+  document.querySelectorAll('.text-body p').forEach(node=>{
+    node.innerHTML=node.innerHTML.replace(/(\s)/g,'$1\u200B');
+  });
+}
+injectZeroWidthSpaces();
+document.addEventListener('copy',e=>{
+  e.preventDefault();
+  const cr='\n\n© Glen Marso, 2026. Quelle: glenmarso.com/de/';
+  if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+});
+</script>
+</body>
+</html>
