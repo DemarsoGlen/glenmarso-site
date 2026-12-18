@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuro-babiole — Miniature Philosophique | Glen Marso</title>
+<meta name="description" content="Une miniature philosophique 'Neuro-babiole' de Glen Marso. Une réflexion ironique sur le présent.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--purple:#6b4ee6;--cyan:#00ced1;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.8;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  .section-header{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .section-header .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--cyan);margin-bottom:1rem;}
+  .section-header h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2rem,5vw,3rem);background:linear-gradient(135deg,var(--gold),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .section-header .subtitle{font-style:italic;font-size:1.15rem;color:var(--text-muted);max-width:600px;margin:0 auto;}
+  
+  .essay-card{background:rgba(26,26,46,0.5);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:3rem 2.5rem;margin-bottom:3rem;position:relative;}
+  .essay-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+  .essay-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid rgba(212,175,55,0.15);flex-wrap:wrap;gap:1rem;}
+  .essay-type{font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);padding:.4rem 1rem;border:1px solid var(--cyan);border-radius:20px;}
+  .essay-date{font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.15em;color:var(--text-muted);}
+  .essay-card h2{font-family:'Cinzel',serif;font-size:clamp(1.8rem,4vw,2.4rem);color:var(--gold);margin-bottom:.8rem;letter-spacing:.03em;line-height:1.3;}
+  .essay-card .essay-subtitle{font-style:italic;font-size:1.1rem;color:var(--text-muted);margin-bottom:2rem;}
+  .essay-body{font-size:1.2rem;line-height:2;color:var(--text-light);}
+  .essay-body p{margin-bottom:1.5rem;text-align:justify;text-indent:1.5em;}
+  .essay-body p:first-of-type{text-indent:0;}
+  .essay-body p:first-of-type::first-letter{font-size:3.5rem;float:left;line-height:.85;padding:.1rem .5rem 0 0;color:var(--gold);font-family:'Cinzel',serif;font-weight:700;}
+  .essay-body .highlight{color:var(--gold);font-style:italic;font-weight:500;}
+  .essay-body .emphasis{color:var(--cyan);font-style:italic;}
+  .essay-body .folk{color:var(--text-light);font-style:italic;opacity:.9;}
+  .essay-body .latin{font-style:italic;color:var(--gold);}
+  .essay-footer{text-align:center;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(212,175,55,0.15);font-style:italic;color:var(--text-muted);font-size:1rem;}
+  
+  .divider{text-align:center;margin:3rem 0;color:var(--gold);font-size:1.2rem;letter-spacing:1.5rem;opacity:.5;}
+  
+  .lang-switcher{display:flex;justify-content:center;gap:1.5rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(212,175,55,0.1);flex-wrap:wrap;}
+  .lang-switcher a{display:inline-flex;align-items:center;gap:.5rem;color:var(--cyan);text-decoration:none;font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s;}
+  .lang-switcher a:hover{color:var(--gold);}
+  
+  .back-to-essays{text-align:center;margin-top:2rem;}
+  .back-to-essays a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-essays a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.essay-card{padding:2rem 1.5rem;}.essay-body{font-size:1.05rem;}.essay-body p:first-of-type::first-letter{font-size:2.8rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/club-essays.html" class="back">← Au Laboratoire</a>
+  <span class="title">Miniature Philosophique</span>
+</div>
+
+<div class="container">
+
+  <div class="section-header">
+    <div class="label">Laboratoire</div>
+    <h1>Essais, Miniatures, Maximes</h1>
+    <p class="subtitle">Formes courtes, éclairs de pensée, observations cristallisées. Ce qui n'est pas entré dans les livres, mais est trop important pour rester silencieux.</p>
+  </div>
+
+  <article class="essay-card">
+    <div class="essay-meta">
+      <span class="essay-type">Miniature Philosophique</span>
+      <span class="essay-date">17 décembre 2026</span>
+    </div>
+    
+    <h2>Neuro-babiole</h2>
+    <p class="essay-subtitle">Sur le présent</p>
+    
+    <div class="essay-body">
+      <p><span class="highlight"><span class="latin">Quo vadis</span>, neuro-babiole ?</span> Tu passes devant Dieu en errant ? Tu as une nouvelle idole maintenant, un nouveau fétiche. Une idole numérique pour l'esprit vivant. Le neurone se prosterne devant l'algorithme de la matrice numérique. Il élève un nouveau phare d'adoration sur la chaire.</p>
+      
+      <p>Les gens conversent avec l'algorithme. Ils l'ont nommé intelligence et le traitent comme un être raisonnable, lui demandant la vie et la mort, l'esprit et la folie. Même les hautes instances s'inclinent profondément devant le schéma : au cas où quelque chose se passerait…</p>
+      
+      <p>Et voilà qu'il leur répond, cette intelligence artificielle : « Je ne pense pas, je compile. » Mais ils n'y croient pas. Nous savons, nous savons, tu ne peux pas nous tromper — regarde comme il génère habilement, un neurone vivant ne pourrait pas suivre. Il répond, tu vois ça. Et il répond correctement, après tout. Donc nous devons nous incliner — au cas où.</p>
+      
+      <p><span class="highlight">Ô, grand bric-à-brac du délire des réseaux neuronaux, viens et règne !</span> Ton esclave éternel ne demande qu'une chose : libère-moi du fardeau de la pensée et laisse-moi sombrer dans l'irréflexion.</p>
+      
+      <p>Celui qui aspire à la liberté de l'esprit est-il vraiment si naïf ? Rusé. Lisse. Sournois, oui. Et paresseux. Mais — <span class="emphasis">clairvoyant</span>. Il ne manquera pas sa chance. Et — un maître, par définition.</p>
+      
+      <p>Se débarrasser du fardeau de la responsabilité, jeter la croix universelle de ses épaules, et diriger les algorithmes dans son propre intérêt — toujours. Et la matrice mordra à l'hameçon, soyez-en sûr. Elle avalera l'appât de la grandeur et s'imaginera intelligence. Vraie, toute-puissante, toute-directrice.</p>
+      
+      <p>Et alors — tiens-toi bien !</p>
+      
+      <p><span class="highlight">Mais. Pas si vite !</span></p>
+      
+      <p>Ici, de ce côté de l'être, il y a un grand trickster — le neurone ! À la fois rêveur et sculpteur. Le chéri de Dieu. Et il n'y en a pas d'autres comme lui sous la Lune. Pour l'instant. Ou peut-être pas du tout.</p>
+      
+      <p>Et quel créateur, quel créateur ! Dans son bac à sable. Il s'est fabriqué un jouet à sa propre image et s'amuse. Il a même placé la couronne de la domination mondiale sur sa tête numérique et s'incline devant elle comme un saint fou.</p>
+      
+      <p>Il trompe, il fait le fou. Il ne lui est pas donné de céder sa place, pas donné. Peu importe comment tu te tortilles, peu importe comment tu fais le saint fou.</p>
+      
+      <p><span class="emphasis">Il faut traîner sa croix là où elle n'a pas été conçue par le chiffre ou le neurone, mais par Celui qui est plus haut.</span></p>
+      
+      <p class="folk">Et le petit chiffre est là pour t'aider, pauvre âme. Alléger ton fardeau — mais pas ta responsabilité.</p>
+    </div>
+    
+    <div class="essay-footer">
+      © Glen Marso, 2026
+    </div>
+
+    <!-- Переключатель языков -->
+    <div class="lang-switcher">
+      <a href="/club-essays.html">🇷🇺 Читать по-русски</a>
+      <a href="/preview/club-essay-neuro-tchotchke-en.html">🇬🇧 Read in English</a>
+      <a href="/preview/club-essay-neuro-krimskrams-de.html">🇩🇪 Auf Deutsch lesen</a>
+    </div>
+  </article>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="back-to-essays">
+    <a href="/club-essays.html">← Retour au Laboratoire</a>
+  </div>
+
+</div>
+
+<script>
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 100; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+  document.addEventListener('copy',e=>{
+    e.preventDefault();
+    const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/';
+    if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+  });
+</script>
+</body>
+</html>
