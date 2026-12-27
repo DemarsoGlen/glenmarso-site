@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Last Ray — Novella | Glen Marso</title>
+<meta name="description" content="A literary and philosophical novella 'The Last Ray' by Glen Marso. A meditation on life, solitude, and the cyclical nature of the soul.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--sunset:#ff6b35;--purple:#6b4ee6;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .title-page .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sunset);margin-bottom:1rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,7vw,4rem);background:linear-gradient(135deg,var(--gold),var(--sunset));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:1.2rem;color:var(--text-muted);max-width:600px;margin:0 auto;line-height:1.7;}
+  
+  .novella-body{font-size:1.2rem;line-height:2;color:var(--text-light);}
+  .novella-body p{margin-bottom:1.5rem;text-align:justify;text-indent:1.5em;}
+  .novella-body p:first-of-type{text-indent:0;}
+  .novella-body p:first-of-type::first-letter{font-size:4rem;float:left;line-height:.8;padding:.1rem .6rem 0 0;color:var(--gold);font-family:'Cinzel',serif;font-weight:700;}
+  .novella-body .highlight{color:var(--gold);font-style:italic;font-weight:500;}
+  .novella-body .emphasis{color:var(--sunset);font-style:italic;}
+  .novella-body .dialogue{color:var(--text-light);font-style:italic;opacity:.95;}
+  
+  .divider{text-align:center;margin:3rem 0;color:var(--gold);font-size:1.4rem;letter-spacing:1.5rem;opacity:.5;}
+  
+  .lang-switcher{display:flex;justify-content:center;gap:1.5rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(212,175,55,0.1);flex-wrap:wrap;}
+  .lang-switcher a{display:inline-flex;align-items:center;gap:.5rem;color:var(--sunset);text-decoration:none;font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s;}
+  .lang-switcher a:hover{color:var(--gold);}
+  
+  .back-to-collection{text-align:center;margin-top:3rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid rgba(212,175,55,0.2);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.novella-body{font-size:1.05rem;}.novella-body p:first-of-type::first-letter{font-size:3rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-en.html" class="back">← To the collection</a>
+  <span class="title">Novella</span>
+</div>
+
+<div class="container">
+
+  <div class="title-page">
+    <div class="label">The Last Ray Collection</div>
+    <h1>The Last Ray</h1>
+    <p class="subtitle">A literary and philosophical novella about the fragility of a moment that contains an entire life.</p>
+  </div>
+
+  <div class="novella-body">
+    <p><span class="highlight">The slow tempo of a fading life, locked in the wheel of samsara.</span></p>
+    
+    <p>The day cools down. The midday heat releases its suffocating embrace. The source of scorching radiance slowly slips below the horizon. The sacred play of celestial colors begins, soothing the consciousness inflamed by the day's frenzy. The tired day plays the adagio of the sunset...</p>
+    
+    <p>This time of day is so constant and familiar that we rarely pause to think about it, our minds absorbed in vain fluttering. Yet, this is a moment of universal harmony, in which the lives of billions of tiny creatures unfold in a little world nestled at the very edge of the cosmic oikumene. How much do these defenseless sparks of life need? By cosmic standards, almost nothing. Just that the sun doesn't burn them with unbearable heat, and no one torments them with bloodthirsty buzzing.</p>
+    
+    <p>Soon, the windows of houses will light up with their own glow, but for now, the departing luminary burns in them with red gold. The bustle of people and machines subsides. Life leisurely moves into the coziness of small city apartments, where dinner is being prepared, or perhaps wine is being uncorked. The streets are occupied by flocks of loitering teenagers. Most of our fellow humans, however, prefer soft armchairs, the blue glow of a screen, and a complete absence of thought in their drowsy heads after a hearty meal and abundant libations.</p>
+    
+    <p>Some prefer different kinds of evening entertainment. To contemplate the fading sun, sometimes all you need to do is close your eyes. It is strange, but magnificent. Those who have tried it, know.</p>
+    
+    <p>The old man, living out his days alone in a small apartment on a quiet street lined with poplar trees, didn't just know this; he had a personal, almost intimate relationship with the subtle play of the evening light. He called it the adagio of his fading life.</p>
+    
+    <p>In recent years, the old man had grown to love this practice. He would sit in a cozy armchair opposite the open loggia so that the entire riot of celestial colors was open to his view. A breathtaking spectacle, but the old man knew: one must adhere to a special technique he had developed over the years. Only then would a different kind of beauty reveal itself—true beauty, connected to eternal existence. To catch with one's consciousness that dimension where you are simultaneously here and not here—that is the essence. He had excelled in his meditations and experienced no difficulty immersing himself in this beloved world.</p>
+    
+    <p>It all began with a measured, aimless flow of thoughts. The old man knew: the fantastic ginger sunset comes every day, no matter what, and knocks at his window. It scatters paints across the sky, inviting him to visit its art exhibition.</p>
+    
+    <p class="dialogue">"Where is the artist who could reproduce even a fraction of these magical shades, these stunning earthly landscapes?" he would ask himself with deliberate pathos.</p>
+    <p class="dialogue">"There is no one but us," he would answer himself.</p>
+    
+    <p>In the art of conducting internal dialogues and delivering monologues "to nowhere," the old man had reached the pinnacle of mastery. For there was no one in reality to practice conversations with, except his grandson. The grandson loved his grandfather dearly and visited him at the slightest opportunity, but the circumstances of a turbulent young life consumed almost all his time. The grandfather did not take offense and made no demands. He understood that the "kid" had to adapt to the frantic pace of life, and he himself limited their rare meetings to short exchanges about health, successes, and worldly affairs. The old man's advice was of little use in modern realities, and the boy was no fool; he was building his life successfully and solidly. The old man was content, so he tried not to burden the young man's head with elderly worries, finding an interlocutor within his own consciousness.</p>
+    
+    <p>Today, they had talked a little longer than usual.</p>
+    <p class="dialogue">"Arseny!" the old man said, playfully feigning a strict tone, raising his right hand with an open palm to signal that it was time to part.</p>
+    <p class="dialogue">"Alexander!" the grandson parroted the same tone, lightly slapping his palm against his grandfather's.</p>
+    
+    <p>They had been performing this playful ritual ever since the grandson took his first steps in this world. The young man hugged the old man by the shoulders and ran off to his business, glancing back from the doorway at his grandfather sitting in the armchair. Exactly as his beloved grandmother used to do when leaving the house.</p>
+    
+    <p>In the old man's opinion, solitude was one of the most serious tests for a human being, but it no longer frightened him. He had long understood that to protect oneself, it is important to love something in this life. Otherwise, the world means nothing, and solitude becomes the self-sufficiency of existence.</p>
+    
+    <p>And the old man loved. He loved his grandson as the only close person among all those his life had ever been tied to. He loved the sunset as an old, dear friend, an interlocutor who knew their entire history. He loved the poplar trees rustling their leaves outside the window, and his armchair, which he jokingly called a spacecraft. But most importantly, he loved existence itself in this world, which he sometimes managed to observe from the outside. He strove to elevate this love for life to a level where it did not turn into an overwhelming attachment, remaining instead a means of soothing the soul.</p>
+    
+    <p>The old man was certain: the ability to find joy in this state testified to the highest level of detachment from tribal belonging. Hardly anyone could shake his conviction that solitude for the sake of solitude was the highest measure of spirituality. He knew that the spirit is never lonely. It is always in the company of its angels. And it is always with the one who seeks solitude to communicate with it. Only a soulless person, a slave to carnal attachments, can be truly lonely. Spiritual space is incompatible with loneliness.</p>
+    
+    <p class="dialogue">"True loneliness is the absence of spirituality. The spirit is a refuge from loneliness," he bravely stated to himself, blocking with these dogmas any attempt of thought to penetrate the frightening abyss of truth.</p>
+    
+    <p>At the same time, the old man did not find it strange that it was solitude that allowed him to remember himself and feel his true nature. In this state, it becomes clear that you came into this world alone and will leave it alone as well. And all your friends, relatives, neighbors, colleagues, and coworkers, in essence, have no direct relation to you. They are an illusion. Just as you are to them. Human essences are absolutely solitary, even though we are all a private manifestation of a single origin.</p>
+    
+    <p class="dialogue">"It will be so in all worlds, in all spaces and dimensions," the old man reasoned. "We cannot be together, for we immediately become one. Our individuality dissolves in the primal source, and we transition into another state. All the information we bring with us merges into the common volume and acquires a new status and purpose. In this colossal ocean, no one will ever be able to fish out a microscopic drop of memory about our stay on Earth. At such a level of dimension, it is hardly needed by anyone. That is all. There is only you and eternity."</p>
+    
+    <p>With such simple philosophical tricks, the old man protected his inner world from the expansion of meaningless melancholy, which he nevertheless feared somewhere deep down, beyond the dominion of reason. And he succeeded. Or rather, it was granted to him, as he had lately begun to suspect.</p>
+    
+    <p>He believed that on special days, he was guarded by fairies. Sometimes he saw them, felt their presence. Tiny angel-like beings in the form of women. They resembled Thumbelinas in snow-white dresses, with miniature gold and silver wreaths in their blonde curls. Their precious ornaments were woven from rays of sunlight and moonlight. They resided in cocoons of divine energy shimmering with all the colors of the rainbow. There were so many of them that they swarmed around the old man's head like fireflies in a forest clearing on a warm summer night, creating an earthly paradise for him. The old man heard their singing, saw their smiles, and felt like an unimaginable clumsy fellow who, by the will of the Almighty, had been given the most luxurious gift in this life—a true world, a realm of pure love and absolute beauty.</p>
+    
+    <p class="dialogue">"Little worker bees, who sends them?" he would ask himself.</p>
+    <p class="dialogue">"Day after day, they ensure that I do not lose the ability to contemplate, hear, feel, and imagine the great mystery of life, for as long as it pleases God. No earthly entities or sufferings can take away this divine gift. Do I deserve this honor? It is not for us to judge. This distribution does not follow worldly rules, and human justice has no meaning in this game," mused the lover of evening vigils in his rocking chair.</p>
+    
+    <p>And so today, after his grandson's departure, the old man, feeling no discomfort from the absence of people in his little world, remained alone with his eternal, fiery-faced interlocutor. The latter waited patiently for his hour outside the window, and the old man could already hear the tinkling of miniature bells from his caring guardians.</p>
+    
+    <p class="dialogue">"A vernissage of celestial colors!" he exclaimed, watching the play of sunbeams on the darkening sky. "Everything will be so, even when we leave these houses and this world, and the window will no longer be ours. And one had to be born just to see all this and die. Is this not God's joke, is this not the greatest of paradoxes! Although, who else will see it besides us, and who will appreciate it? A thought creeps in that the master of beauty's criteria is the one who looks at this world through our eyes. The one who needs all this. But why do we need it? We were born, we looked, and we died, and yet we managed to evaluate what is beautiful and what is not. It is frivolous and incomprehensible. Look at the Earth from the Moon or Mars—there are no people, no cities, no civilizations. What if humanity is just a mold on the Earth's body and will eventually disappear? There will be no humanity, period. What will change in the Universe? Nothing. There will be the Earth, the Moon, the Sun, the Milky Way, and the sunset will continue to sort through its colors. So, no one will see anything, and no one will appreciate anything?"</p>
+    
+    <p>At this stage of reasoning, the old man always approached the same line: there is no logic and no meaning to existence in the world if, besides humans, there is no one to enjoy beauty.</p>
+    
+    <p class="dialogue">"What if there is no meaning to life?" the old man thought.</p>
+    
+    <p>No purpose at all. It is impossible to believe. It is impossible to imagine. Because then it turns out that there is neither reason nor spirit, and everything we do is just a meaningless fuss organized by the logic of Brownian motion. We think we are working spiritually, fulfilling the Creator's task, but in reality, there is no task, and there is no Creator. And our labor is no more valuable or spiritual than the labor of ants building an anthill or bees gathering honey. To this day, there is no answer to the question of why the Universe exists and why humans exist. They exist due to a chaotic mixing of substances. Even thinking about it is heavy and frightening. Death, it turns out, is a fun and pleasant thing against the backdrop of the meaninglessness of existence.</p>
+    
+    <p>If logic and meaning do exist, they are unreachable for humans, and behind them must inevitably stand a great Spirit. What scale of magnitudes is that?! Incomprehensible. Someone is still looking at this world through our eyes from the inside, not from the outside, as it always seems at first glance. Although, no. Most likely, neither "outside" nor "inside," but there is only a dive into infinity and its mockery of our magnitudes, the old man mused, settling more comfortably into his favorite armchair.</p>
+    
+    <p>The old man was born in this apartment. His childhood, youth, and adolescence unfolded here. All absences from this dwelling were temporary, connected to studies, work, or career, but he always returned to the house of his ancestors. Years had passed, the city had changed, people had changed, but his living space remained the same. Only the cunning, slanting sunset now knocked at the bedroom window. It could no longer break through the concrete jungles that had soared to the heavens where their meetings used to take place. But, taking a detour, it still managed to splash a handful of golden light into this little world and grant a few moments of irrational being.</p>
+    
+    <p>Today, it was colored with the hues of Christian mysticism and sounded to Rachmaninoff's "Liturgy." The old man resorted to the mystery of this musical accompaniment on special days when his soul was inclined to it. He was drawn to the space of pure faith, the realm of refined spirit. He perceived it as something close to the abode of seraphim, cherubim, and thrones. Here, the presence of the supreme hierarch of the universe could be felt. Freeze and bow in trembling reverence. And if your spirit is troubled by worldly worries, do not move anywhere. A substance burdened by the human is not observable in such magnitudes. You will disappear without producing even the slightest little flash, without leaving even a scent behind. But if the spirit is serene and pure, you will be accepted into the kingdom of the seventh heaven.</p>
+    
+    <p>Gradually, all thoughts lost their relevance in the old man's head. He slipped into another world, one where the mind does not command but plays the role of an enthusiastic observer.</p>
+    
+    <p>His eyelids were slightly lowered, and through the orange flashes, the most unexpected pictures emerged. Perhaps they were mirages, but their coincidence with reality was staggering. The kaleidoscope of evening visions resembled a rapid stream and was not subject to the efforts of will. It was a magnificent way to dive into the reckless aroma of another life and feel oneself devoid of the experience of lived years, belonging to a technocratic civilization, or attachments to representatives of society. An exclusive opportunity to wander the streets of cities half-destroyed by time, to jostle in local markets with a thousand-year history, to look into the eyes of a dark-skinned beauty and see in them the magical world of a wise people. And in the evening, to wander into the hut of a local shaman and, rhythmically stirring the embers in the hearth, talk to him, without uttering a word, about the great mysteries of the Universe, about beautiful civilizations, about god-like people, about truth and lies.</p>
+    
+    <p>The old man knew: as soon as you merge your entire being into an unique corner of existence, the evening sun already transports consciousness to other places. Lately, he had often found himself on the streets of some Latin American town. It seemed the town was located on the islands of Trinidad and Tobago. Then again, how would he know? The old man had never previously been interested in this island nation, but names of islands, towns, streets, markets, people's names, and completely real pictures of island life persistently surfaced in his head from who knows where.</p>
+    
+    <p>In most cases, it was limited to the position of an outside observer. But sometimes, like today, he suddenly found himself in the very center of the town, over which low clouds drifted. The picture was viewed from some point between heaven and earth. And, as always in such cases, he was not alone. Unfailingly, the same companion was with him in these places: a young, cheerful, pretty Creole girl. The old man felt some inexplicable connection with this cheerful creature. He was unable to sort out his feelings, although he knew them, understanding these feelings as something acquired in his own experience. But where, when, and with whom this experience was gained remained hidden behind a dense veil of amnesia.</p>
+    
+    <p>Today was exactly such a case. Today, the evening sun gifted him the full luxury of its boundless possibilities, throwing spaces, times, events, and pictures before his inner eye, like dice that knock out of the head any familiar notions of patterns with their transcendental combinations.</p>
+    
+    <p>An ordinary day opened to his inner vision. In the streets and squares, brisk trade in local and exotic trinkets; musicians and jesters earning money; flocks of tourists, excitedly chattering, flit lively from stall to stall, from window to window; strolling townspeople look upon it all with generous smiles on their faces. The old man remembers himself, knows his age, his life in the very center of Russia, and his name. But at the same time, he feels young and handsome. The Creole girl loves him, and he cherishes her as the only thing he has. He bought her some trinket from an old vendor, and Dominica's joy knows no bounds.</p>
+    
+    <p>Where he knew her name from, the old man did not know and could not in any way define or outline her appearance for himself. He only knew she was a beauty in light, bright outfits, that she was cheerful, full of life, and comically, touchingly called him "Alessandro." He always knew her scent—whether as an old man in an armchair or as her young companion—but he could not describe it. He only understood it was the scent of a flower he had once seen and now forgotten. The feeling for this Latin American beauty threw him into complete confusion. Indeed, is it not strange to feel tenderness for a young girl as for one's own daughter, and simultaneously be passionately in love with her as with a woman, as an object of desire? Sometimes she delighted him with her naivety, like a child of her parent; sometimes she amazed him with the transcendental wisdom of her words and actions. The old man never managed to understand who she was to him: a child or a beloved. But it was good with her.</p>
+    
+    <p>Just a moment, and they are near a small, picturesque waterfall located in the shallow jungles. Pearly drops of water sprinkle their faces; through the crowns of mighty palms, the sun shines at its zenith. A magical fountain of sunbeams and crystal drops in a snow-white marble bowl. Its shape is a petal with a transparent dewdrop inside. You cannot see the water, no matter how long you look, so transparent and pure it is. One can only enjoy the play of sunbeams on the marble bottom and the amazing curves of space. The heart is filled with a sense of belonging to eternity. As if he had returned to the place he left and wandered for a long time, losing the way back. Dominica rested her head on his shoulder and fell into thought for a moment. About what? She won't tell. She will only laugh cheerfully in response to the question and pull him by the hands, inviting him to whirl her in a dance.</p>
+    
+    <p>The door lock clicked. Consciousness fearfully left the virtual world where it had intended to settle for a while. The one with whom his life was connected had returned home.</p>
+    
+    <p>They met at someone else's wedding. The young creature had fallen into the orbit of a seasoned womanizer who, as it turned out later, she had idolized since school. The idol of local girls and sultry beauties did not even know about the secret sighs of his new passion and languidly toyed with the golden earring in her small ear with his lips, sensing like a beast the tremor of the young, firm body delivered to him for evening amusement.</p>
+    
+    <p>From that evening or that night, this extraordinary creature did not lag a step behind her conqueror. The reveler would crash into a local tavern with his company—the girl would invariably be nearby. The young man would measure his strength on the city streets with other rascals—the passion would help him gain the upper hand over the opponent with her squeals and screams. The young loafer would sunbathe on the city beach—the young, pretty body of his new companion would settle nearby. The local Don Juan would meet with his languid admirers—the passion would delicately retreat into the shadows.</p>
+    
+    <p>From time to time, the reveler would come to his senses and look with wide-eyed surprise at the young, pretty creature that had unexpectedly and strangely clung to the hem of his fate.</p>
+    <p class="dialogue">"Let it be," he thought, driving away a slightly clinging, not quite understandable feeling of inner unrest. "There are no obligations, and they are unlikely to appear."</p>
+    
+    <p>The old man recalled this period of his life, experiencing an irresistible delight of the soul. It seemed to him that all this was the beautiful afterglow of some unknown life, not his life. Blue dreams in wavy silence. He remembered everything down to the smallest detail: the hot breath of mutual feelings; the ardor of young hearts and the velvet depth of dark eyes; the soft moisture and caramel scent of unkissed girlish lips; the exciting tremor of tender young bodies and the timid shiver of touches.</p>
+    
+    <p>A happy, carefree time. But one fine day, the free beast sensed that everything had changed. Catastrophically changed! A new life had approached, the life in which attachment appeared. Everything connected with the young creature who relentlessly followed him now worried the reveler. He began to feel anxiety for the fate of the fragile creature and realized that ensuring the cloudless future of this little mite had fallen upon his shoulders.</p>
+    
+    <p>The turning point came when they were celebrating a friend's birthday in a noisy company at an expensive restaurant in a neighboring town. The evening turned out to be romantic. A pleasant atmosphere, light music, and tart wine did their job. The friends had long left the establishment, agreeing to meet on the embankment, but they kept circling and circling in the dance, interrupting each other with invitations. The couple shone with happiness too brightly and, as often happens in such cases, aroused black envy in the restaurant's surroundings. The tipsy southerners at the neighboring table stared too blatantly at the young, pretty girl, and during one of the short breaks between dances, they sent the most brazen and unruly of them with an invitation to dance with them.</p>
+    
+    <p>The refusal enraged the company. Cynical chuckles and smacks were replaced by excited clucking in a crude jargon, stuffed with mangled Russian profanity. Such behavior did not go unanswered; the atmosphere heated up, and the air smelled of blood. They went out into the street. He was alone with his girl against three adult men of unclear nationality. And even in this proportion, the brazen provocateur hid behind a knife, waving it, squealing, and spitting saliva.</p>
+    
+    <p>If only they knew who they were messing with. The one who survived on the streets of small provincial Russian towns was more terrifying than any trained special forces thugs, capable, if necessary, of devouring not only a rat or a lizard but also the liver of their neighbor to achieve their goal. In such moments, excitement disappeared without a trace, and a state of cold-blooded savagery overtook the good-natured clumsy fellow who had never offended a fly in his life. A heightened sense of justice and relentless opposition to evil formed the foundation of his young character.</p>
+    
+    <p>Covering his heart with his left hand, the guy, with eyes glowing with a dull horror and a chilling smile on his face, stepped straight onto the knife under the heart-wrenching scream of his companion. Whether out of horror or overflowing meanness, the provocateur struck. The defense was set up correctly: the angry southerner struck under the exhale, right at the heart. The knife hit the arm between the elbow and the wrist, piercing it through, and remained there, because at that moment, a terrible, hammer-heavy right hook landed on the head of the Turkic descendant. A devastating spinning backfist. The guy had never hit like that, and no one, not in city brawls, let alone in championship bouts in the ring. Clenched in his fist was a hefty bunch of house keys—the only weapon he intended to defend himself with against the brazen newcomers.</p>
+    
+    <p>The provocateur's legs flew above his head; he folded in half and crashed skull-first onto the asphalt with the sound of a walnut cracking under a hammer blow. The poor devil stretched out and fell silent. His condition was bad, if not entirely hopeless. This was obvious. The guy ripped the knife out of his arm. Blood gushed like a fountain, soaking his white shirt and the pavement. His eyes saw no one but the stunned, tanned hooligans, who instantly realized the utter uselessness of the little knives in their hands, which they now didn't know what to do with. The guy, covered in blood, with a ridiculous smile of a sinister ghost frozen on his face, lunged at them, clutching their own knife in his fist. He lunged like a bull terrier, incapable of backing down from a combat mission. The southerners jumped into the bushes with such leaps that hardly anything alive could catch up with them.</p>
+    
+    <p>People poured out of the restaurant. The provocateur, showing signs of life, was loaded into an ambulance. The girl, whimpering quietly, bandaged the guy's pierced arm with a scarf, while he looked at her with crazy eyes and smiled a blissful smile, either from blood loss or coming out of the experienced stress.</p>
+    
+    <p>At that moment, the happy couple realized that from now on, they were two in this world.</p>
+    
+    <p>The wedding was grand and cheerful. Friends saw off their battle comrade into adult life, resignedly realizing the collapse of their little bachelor world.</p>
+    <p class="dialogue">"Where are you now, honest and devoted friends and girlfriends? Do you remember the desperate brotherhood?" the old man addressed the silence.</p>
+    <p class="dialogue">"Where are the ripped jeans and the T-shirt with the handmade inscription 'Stay with me only one night'?" he asked eternity, surprised to discover that the morning of youth had long gone. Deep old age was preening its feathers outside, but all sensations remained in their pristine strength. In such a way that flesh is not needed to experience the sharpness of past pleasures anew.</p>
+    <p class="dialogue">"Incomprehensible, Lord, is Thy creation," the old man's lips whispered.</p>
+    
+    <p>It was amazing: one only had to plunge deeply into a small period of past life, to focus on this infinitesimally small grain of sand in the space of the afterlife, as a distant but familiar world opened up in all its infinity of events and sensations.</p>
+    <p class="dialogue">"Another of the magical gifts that we are not given to understand, only to accept and enjoy," he stated.</p>
+    
+    <p>After all, the recalled events were over half a century old! The length of a human life. He was about twenty then...</p>
+    
+    <p>A year after the wedding, the young family began to feel the need to break free from the patriarchal lifestyle of provincial life and moved to a large industrial center to forge their way into a bright future. The settled reveler went to conquer the world for the sake of his little family happiness.</p>
+    
+    <p>Maria left the bags in the hallway and, as always lately, sat down in the armchair opposite him.</p>
+    <p class="dialogue">"I bought a lamb shoulder, shall I cook it?"</p>
+    <p class="dialogue">"Stew it, the way you know how."</p>
+    <p class="dialogue">"Alright. I also grabbed a bottle of Saperavi."</p>
+    <p class="dialogue">"Clever girl!"</p>
+    
+    <p>Maria went to the kitchen, from where the familiar smells and sounds soon began to emanate. A scene from half a century ago flashed in his memory, when they were a young, intelligent couple acquiring a taste for a happy family life. University behind them, their son had started school, and a calm, measured life was beginning. He was writing a scientific paper, she was cooking dinner in the kitchen, producing a mass of appetizing bubbling, sizzling, and exotic smells with her culinary activities. It was impossible to stay seated at the desk under the assault of such tempting sounds and smells. Science lost in the competitive struggle to culinary temptation.</p>
+    
+    <p class="dialogue">"Fried cutlet with onions!" he would roar playfully, bursting into the kitchen and greedily inhaling through flared nostrils the aroma of the cooking dish. "My nose is coming to a state of erection!"</p>
+    <p class="dialogue">"Only the nose?" she would say with playful disappointment, comically curving the corners of her lips, turning her back to the stove.</p>
+    
+    <p>This was the most reckless moment in their relationship. He would approach her closely, she would tilt her flushed face back slightly and look at him with a crazy gaze. He could never catch the focus of this gaze, although he realized she was looking straight into his eyes. He could not understand how one could look with one eye down, the other up, and both simultaneously in different directions. And she probably thought the same about his gaze, but they both looked at each other nonetheless. It was an exchange of glances of sexual madness; young, wild, unrestrained, and mutual passion.</p>
+    <p class="dialogue">"Not only," he would roar playfully in response, feeling terrifying notes of light, primal savagery appear in his voice.</p>
+    
+    <p>These notes threw her into a tremor, washed over her with a hot wave, destroying all resistance. She literally melted into his arms, losing her definition. She was consumed by only one desire—to become a form that contained him as all her content.</p>
+    
+    <p>All culinary plans crashed and burned. And yet, before he, in a mad impulse, scooped her up and dragged her into the bedroom, growling like a fierce predator satisfied with his prey, she managed to cover the oven door with her foot and turn off the gas stove valve, feeling for it with her hand without breaking the prolonged kiss.</p>
+    <p class="dialogue">"Where does yesterday's girl get such pragmatic grip and virtuosic execution of domestic trifles?!" he wondered.</p>
+    
+    <p>However, he would soon fall into even greater amazement when the bed was turned upside down under the onslaught of the sexual fantasy frenzy of two young animals, driven mad by passion.</p>
+    
+    <p>The old man came to, looked out the window. The sun had finally rolled below the horizon, leaving a barely noticeable glimmer of former greatness in the sky. Night was approaching.</p>
+    
+    <p class="dialogue">"After serious immersions, the brain becomes empty and cold like an abandoned house," the old man grumbled to himself. "There is nothing in it but dust and cobwebs in the corners, and little fears peek out from the cracks like cockroaches. Not like the consciousness basking in the relaxation and comfort of the evening sun. Everything in it shimmers with living warmth and sparkles with a rainbow. This is where universes are born and fade, suns flare up, multicolored dwarfs wander among black holes, and unknown galaxies twinkle. This is where all dimensions mix, the most unimaginable journeys are made, and transcendental knowledge is attained," he thought.</p>
+    
+    <p>His temples and the back of his head ached. Consciousness filled with a stream of words: harsh, sarcastic, bilious words, thrown into the void as a challenge, as an accusation of someone unknown and for something unknown. There was no resentment, only annoyance that there was no one nearby who, together with him, had known and loved the departed world.</p>
+    
+    <p class="dialogue">"The magic of memories covers like a heavenly cloud, arriving uninvited and from who knows where. And it leaves, without asking or explaining. The amazed soul is left with a barely perceptible aroma of the true meaning of existence. It is useless to resent or pray, to laugh or cry. There is only a chance to look into the eyes of one's own essence and discover loneliness there. Infinite, terrifying, death-tempting loneliness. God saw it on the Cross, and now we experience it, leaving the world. This aura awakens in a person the memory of a cosmic wanderer, thrown into the world by the random will of eternity. The domineering lady does not renounce her children and calls, calls, calls... Everyone's time will come. We will know about it when we understand that the magic of this life has left us forever. We inevitably get lost in infinity. God from the Cross says: 'Hurry to enjoy the love for each other.' This is the only true treasure of this earthly vale. Do not be late," unknown words pulsed in the old man's head.</p>
+    
+    <p>Suddenly, an incomprehensible feeling squeezed his heart. Memories faded and disappeared completely. Pain arrived. Piercing pain of loss and loneliness in its utmost degree, the degree in which philosophical defense is powerless. At this phase, the little bells do not ring near the ears, their lovely owners do not flutter around the head. The nostrils do not catch the subtlest aroma of the presence of little enchantresses. It was clear: the hearth of the fairy-tale world had gone out. It became cold in this once cozy and warm corner of the universe, and empty.</p>
+    
+    <p>The old man understood: there was no one in the room but him. And there was no one in this world but him. There was only the fading sun and infinite loneliness, terrifying, frightening with death. The door did not open, and Maria did not come. It was only a vision that he had been observing for twenty years, since the very time he lost his companion and remained alone in a world that had been for two. Now all the breath belonged only to him, and this breath pressed, filled his chest and head, causing spasms of suffocation and unbearable headache.</p>
+    
+    <p>Suddenly, something exploded with a dull sound in his head, showering the space of consciousness with splashes of bright light, and the pain passed...</p>
+    
+    <p>The old man was still alive when the grandson, along with the local police officer and an ambulance crew, burst into the apartment, breaking down the door. He looked at the world with glassy eyes, his lips frozen in an attempt to utter some word. The grandson remembered: grandfather used to twist his lips like that when he pronounced his grandmother's name in a special way, like no one else. He understood everything... and, swallowing sobs, finished the word for the old man, looking into his cooling eyes:</p>
+    <p class="dialogue">"Maria... Maria... Maria..."</p>
+    
+    <p>The admirer of the evening sun died, as if he had gone to search for his girl in distant, infinite worlds.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="novella-body">
+    <p>Dominica was born twenty years ago in the town of San Fernando into the family of a retired military man. She grew up cheerful and smart, adored her parents, and dreamed of becoming a teacher. Her romance with a young Venezuelan footballer, Juanito, who often visited relatives in their town, lasted a little over a year. Things were heading toward a wedding. They were considered a happy couple, but happiness was not meant to be realized. Juanito tragically died during a major clash of football fans at an away match.</p>
+    
+    <p>The girl suffered immensely. She cried her eyes out, she cursed the heavens for taking away what was most dear to her. She fell into a deep depression, lying in bed for days, not leaving the house and not receiving sympathetic friends and acquaintances. It was the first blow of fate for a being who had done nothing to deserve such a strike. Only her parents found comforting words for her, restrained her outbursts of despair, and gradually, with their infinite patience and attentiveness, brought the sufferer back to life. They could not even allow the thought that their mission would not succeed, for Dominica was carrying a child under her heart...</p>
+    
+    <p>Soon, she herself realized the full scale of the impending event, and the pain of losing her beloved dulled, giving way to an unusual sense of anxiety for the life of the little invisible being, which was increasingly and more realistically making itself known by all known symptoms.</p>
+    
+    <p>The pregnancy progressed without anomalies. Dominica dreamed of a boy named Juanito, who would soon come into the world. The only thing that slightly worried her and plunged her into a thoughtful state was a strange, regular dream about an old man sitting at sunset with his eyes closed in a rocking chair in front of a balcony. She had seen this old man for as long as she could remember. She had grown used to him, to her feelings for this person, especially since they had not been as intrusive as they were lately. She marveled at the beautiful dreams that melted without a trace immediately upon waking.</p>
+    
+    <p>But lately, the dreams had become persistent and so real that Dominica, upon waking, sometimes confused dream with reality. This old man in the armchair was someone very close to her. She felt a strange love for him, not even love itself, but something akin to a memory of a long-lost love. When they were together, the old man was young and handsome, but she knew it was that same old man in the armchair whom she had seen all her life. And she knew this unknown city, this street with poplar trees, this house, and the cozy apartment where everything was familiar down to the smallest detail. Where she knew it from remained unclear, but she felt this little world to be familiar and her own.</p>
+    
+    <p>The labor was difficult, requiring surgical intervention. Under anesthesia, Dominica suddenly saw the old man on a medical stretcher surrounded by doctors and a young man who looked somewhat like him. This young man uttered a word that threw her into a tremor. He was calling her! Her specifically, although he was pronouncing a different name. The name that, for some reason, she had always liked so much—Maria!</p>
+    
+    <p>The doctors surrounding the old man suddenly blocked him from view and presented her with a child, a boy. Dominica woke up. Smiling doctors in blue gowns stood before her. One of them held an infant in his arms, her boy, she knew. The baby cried. She reached out her hands to him and suddenly remembered...</p>
+    
+    <p class="dialogue">"Alessandro!"</p>
+    
+    <p>Her boy's name is Alessandro!</p>
+    
+    <p style="text-align: right; margin-top: 2rem; font-style: italic; color: var(--text-muted);">1999</p>
+  </div>
+
+  <div class="lang-switcher">
+    <a href="/preview/last-ray-novella.html">🇷🇺 Читать по-Русски</a>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-en.html">← Back to the collection</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. All rights reserved.<br>
+    From the collection "The Last Ray."
+  </div>
+
+</div>
+
+<script>
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 120; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+  document.addEventListener('copy',e=>{
+    e.preventDefault();
+    const cr='\n\n© Glen Marso, 2026. Source: glenmarso.com/';
+    if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+  });
+</script>
+</body>
+</html>
