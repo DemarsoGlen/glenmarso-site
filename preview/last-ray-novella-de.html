@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Der Letzte Strahl — Novelle | Glen Marso</title>
+<meta name="description" content="Eine literarisch-philosophische Novelle 'Der Letzte Strahl' von Glen Marso. Eine Meditation über Leben, Einsamkeit und die zyklische Natur der Seele.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--sunset:#ff6b35;--purple:#6b4ee6;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .title-page .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sunset);margin-bottom:1rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,7vw,4rem);background:linear-gradient(135deg,var(--gold),var(--sunset));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:1.2rem;color:var(--text-muted);max-width:600px;margin:0 auto;line-height:1.7;}
+  
+  .novella-body{font-size:1.2rem;line-height:2;color:var(--text-light);}
+  .novella-body p{margin-bottom:1.5rem;text-align:justify;text-indent:1.5em;}
+  .novella-body p:first-of-type{text-indent:0;}
+  .novella-body p:first-of-type::first-letter{font-size:4rem;float:left;line-height:.8;padding:.1rem .6rem 0 0;color:var(--gold);font-family:'Cinzel',serif;font-weight:700;}
+  .novella-body .highlight{color:var(--gold);font-style:italic;font-weight:500;}
+  .novella-body .emphasis{color:var(--sunset);font-style:italic;}
+  .novella-body .dialogue{color:var(--text-light);font-style:italic;opacity:.95;}
+  
+  .divider{text-align:center;margin:3rem 0;color:var(--gold);font-size:1.4rem;letter-spacing:1.5rem;opacity:.5;}
+  
+  .lang-switcher{display:flex;justify-content:center;gap:1.5rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(212,175,55,0.1);flex-wrap:wrap;}
+  .lang-switcher a{display:inline-flex;align-items:center;gap:.5rem;color:var(--sunset);text-decoration:none;font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s;}
+  .lang-switcher a:hover{color:var(--gold);}
+  
+  .back-to-collection{text-align:center;margin-top:3rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid rgba(212,175,55,0.2);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.novella-body{font-size:1.05rem;}.novella-body p:first-of-type::first-letter{font-size:3rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-de.html" class="back">← Zur Sammlung</a>
+  <span class="title">Novelle</span>
+</div>
+
+<div class="container">
+
+  <div class="title-page">
+    <div class="label">Die Sammlung „Der Letzte Strahl"</div>
+    <h1>Der Letzte Strahl</h1>
+    <p class="subtitle">Eine literarisch-philosophische Novelle über die Zerbrechlichkeit eines Moments, der ein ganzes Leben in sich birgt.</p>
+  </div>
+
+  <div class="novella-body">
+    <p><span class="highlight">Das langsame Tempo eines verblassenden Lebens, eingeschlossen in das Rad des Samsara.</span></p>
+    
+    <p>Der Tag kühlt ab. Die Mittagshitze löst ihre erstickende Umarmung. Die Quelle der sengenden Strahlung gleitet langsam unter den Horizont. Das heilige Spiel der Himmelsfarben beginnt und besänftigt das vom Tageswahnsinn entzündete Bewusstsein. Der müde Tag spielt das Adagio des Sonnenuntergangs...</p>
+    
+    <p>Diese Tageszeit ist so beständig und vertraut, dass wir selten einen Gedanken daran verschwenden, da unser Geist vom eitlen Umherflattern absorbiert ist. Und doch ist dies ein Augenblick universeller Harmonie, in dem das Leben von Milliarden winziger Kreaturen in einer kleinen Welt am äußersten Rand des kosmischen Oikumene verläuft. Was brauchen diese wehrlosen Funken des Lebens? Nach kosmischen Maßstäben fast nichts. Nur dass die Sonne sie nicht mit unerträglicher Hitze verbrennt und niemand sie mit blutrünstigem Summen quält.</p>
+    
+    <p>Bald werden die Fenster der Häuser in ihrem eigenen Licht erstrahlen, aber für jetzt brennt das scheidende Gestirn in ihnen mit rotem Gold. Die Hektik von Menschen und Maschinen legt sich. Das Leben zieht sich gemächlich in die Gemütlichkeit kleiner Stadtwohnungen zurück, wo das Abendessen zubereitet oder vielleicht eine Flasche Wein entkorkt wird. Die Straßen werden von Scharen herumlungender Teenager besetzt. Die meisten unserer Mitmenschen bevorzugen jedoch nach einer herzhaften Mahlzeit und reichlichen Libationen weiche Sessel, das blaue Leuchten eines Bildschirms und ein völliges Fehlen von Gedanken in ihren schläfrigen Köpfen.</p>
+    
+    <p>Einige bevorzugen andere Arten der Abendunterhaltung. Um die verblassende Sonne zu betrachten, muss man manchmal nur die Augen schließen. Es ist seltsam, aber großartig. Wer es versucht hat, weiß es.</p>
+    
+    <p>Der alte Mann, der seine Tage allein in einer kleinen Wohnung in einer ruhigen, von Pappeln gesäumten Straße verbrachte, wusste das nicht nur; er hatte eine persönliche, fast intime Beziehung zum subtilen Spiel des Abendlichts. Er nannte es das Adagio seines verblassenden Lebens.</p>
+    
+    <p>In den letzten Jahren hatte der alte Mann diese Praxis zu schätzen gelernt. Er setzte sich in einen gemütlichen Sessel gegenüber der offenen Loggia, sodass sich ihm das gesamte Spektakel der Himmelsfarben bot. Ein atemberaubender Anblick, aber der alte Mann wusste: Man muss sich an eine besondere Technik halten, die er über die Jahre entwickelt hatte. Nur dann offenbart sich eine andere Schönheit, die wahre Schönheit, die mit der ewigen Existenz verbunden ist. Mit dem Bewusstsein jene Dimension zu erfassen, in der man gleichzeitig hier und nicht hier ist – das ist die Essenz. Er hatte in seinen Meditationen Exzellenz erreicht und empfand keine Schwierigkeiten, in diese geliebte Welt einzutauchen.</p>
+    
+    <p>Alles begann mit einem gemächlichen, ziellosen Fluss von Gedanken. Der alte Mann wusste: Der fantastische ingwerfarbene Sonnenuntergang kommt jeden Tag, egal was passiert, und klopft an sein Fenster. Er verteilt Farben am Himmel und lädt ihn ein, seine Kunstausstellung zu besuchen.</p>
+    
+    <p class="dialogue">„Wo ist der Künstler, der auch nur einen Bruchteil dieser magischen Nuancen, dieser atemberaubenden irdischen Landschaften wiedergeben könnte?", fragte er sich mit absichtlichem Pathos.</p>
+    <p class="dialogue">„Es gibt niemanden außer uns", antwortete er sich selbst.</p>
+    
+    <p>In der Kunst, innere Dialoge zu führen und Monologe „ins Nichts" zu halten, hatte der alte Mann den Gipfel der Meisterschaft erreicht. Denn es gab in der Realität niemanden, mit dem er Gespräche üben konnte, außer seinem Enkel. Der Enkel liebte seinen Großvater sehr und besuchte ihn bei der kleinsten Gelegenheit, aber die Umstände eines turbulenten jungen Lebens verschlangen fast seine gesamte Zeit. Der Großvater nahm es nicht übel und stellte keine Forderungen. Er verstand, dass der „Kleine" sich an das rasante Tempo des Lebens anpassen musste, und er selbst begrenzte ihre seltenen Treffen auf kurze Austausche über Gesundheit, Erfolge und weltliche Angelegenheiten. Die Ratschläge des alten Mannes waren in der modernen Realität von geringem Nutzen, und der Junge war kein Dummkopf; er baute sein Leben erfolgreich und solide auf. Der alte Mann war zufrieden, also versuchte er, den jungen Mann nicht mit altersbedingten Sorgen zu belasten, und fand einen Gesprächspartner in seinem eigenen Bewusstsein.</p>
+    
+    <p>Heute hatten sie etwas länger als sonst gesprochen.</p>
+    <p class="dialogue">„Arseni!", sagte der alte Mann und täuschte spielerisch einen strengen Ton vor, wobei er seine rechte Hand mit offener Handfläche hob, um zu signalisieren, dass es Zeit war, sich zu verabschieden.</p>
+    <p class="dialogue">„Alexander!", äffte der Enkel denselben Ton nach und schlug leicht mit seiner Handfläche gegen die seines Großvaters.</p>
+    
+    <p>Dieses spielerische Ritual führten sie durch, seit der Enkel seine ersten Schritte in dieser Welt gemacht hatte. Der junge Mann umarmte den alten Mann an den Schultern und rannte zu seinen Angelegenheiten, wobei er sich im Türrahmen nach seinem im Sessel sitzenden Großvater umsah. Genau so, wie es seine geliebte Großmutter getan hatte, als sie das Haus verließ.</p>
+    
+    <p>Nach Meinung des alten Mannes war Einsamkeit eine der ernsthaftesten Prüfungen für einen Menschen, aber sie erschreckte ihn nicht mehr. Er hatte längst verstanden, dass es zum Schutz wichtig ist, etwas in diesem Leben zu lieben. Andernfalls bedeutet die Welt nichts, und Einsamkeit wird zur Selbstgenügsamkeit der Existenz.</p>
+    
+    <p>Und der alte Mann liebte. Er liebte seinen Enkel als die einzige nahestehende Person unter all denen, mit denen sein Leben jemals verbunden war. Er liebte den Sonnenuntergang wie einen alten, lieben Freund, einen Gesprächspartner, der ihre gesamte Geschichte kannte. Er liebte die Pappeln, die draußen am Fenster mit ihren Blättern raschelten, und seinen Sessel, den er scherzhaft sein Raumschiff nannte. Aber am wichtigsten war, dass er die Existenz selbst in dieser Welt liebte, die er manchmal von außen zu beobachten vermochte. Er strebte danach, diese Liebe zum Leben auf ein Niveau zu heben, auf dem sie nicht in eine überwältigende Anhaftung umschlug, sondern stattdessen ein Mittel zur Beruhigung der Seele blieb.</p>
+    
+    <p>Der alte Mann war sich sicher: Die Fähigkeit, in diesem Zustand Freude zu finden, zeugte von der höchsten Stufe der Loslösung von der Zugehörigkeit zum Stamm. Kaum jemand konnte seine Überzeugung erschüttern, dass Einsamkeit um der Einsamkeit willen das höchste Maß an Spiritualität sei. Er wusste, dass der Geist niemals einsam ist. Er ist immer in der Gesellschaft seiner Engel. Und er ist immer bei dem, der die Einsamkeit sucht, um mit ihm zu kommunizieren. Nur eine seelenlose Person, ein Sklave fleischlicher Anhaftungen, kann wirklich einsam sein. Der spirituelle Raum ist mit Einsamkeit unvereinbar.</p>
+    
+    <p class="dialogue">„Wahre Einsamkeit ist das Fehlen von Spiritualität. Der Geist ist eine Zuflucht vor der Einsamkeit", stellte er tapfer für sich selbst fest und blockierte mit diesen Dogmen jeden Versuch des Gedankens, in den erschreckenden Abgrund der Wahrheit einzudringen.</p>
+    
+    <p>Gleichzeitig fand der alte Mann es nicht seltsam, dass es gerade die Einsamkeit war, die es ihm ermöglichte, sich an sich selbst zu erinnern und seine wahre Natur zu spüren. In diesem Zustand wird klar, dass man allein in diese Welt gekommen ist und sie auch allein wieder verlassen wird. Und alle deine Freunde, Verwandten, Nachbarn, Kollegen und Mitarbeiter haben im Wesentlichen keine direkte Beziehung zu dir. Sie sind eine Illusion. Genauso wie du für sie. Die menschlichen Essenzen sind absolut einsam, obwohl wir alle eine private Manifestation eines einzigen Ursprungs sind.</p>
+    
+    <p class="dialogue">„So wird es in allen Welten, in allen Räumen und Dimensionen sein", überlegte der alte Mann. „Wir können nicht zusammen sein, denn wir werden sofort eins. Unsere Individualität löst sich im Urquell auf, und wir gehen in einen anderen Zustand über. Alle Informationen, die wir mitbringen, verschmelzen mit dem gemeinsamen Volumen und erhalten einen neuen Status und Zweck. In diesem kolossalen Ozean wird niemand jemals einen mikroskopisch kleinen Tropfen Erinnerung an unseren Aufenthalt auf der Erde herausfischen können. Auf einer solchen Dimensionsebene wird er kaum von jemandem benötigt. Das ist alles. Es gibt nur dich und die Ewigkeit."</p>
+    
+    <p>Mit solchen einfachen philosophischen Tricks schützte der alte Mann seine innere Welt vor der Ausbreitung einer sinnlosen Melancholie, die er dennoch irgendwo tief im Inneren, jenseits der Herrschaft der Vernunft, fürchtete. Und es gelang ihm. Oder vielmehr wurde es ihm gewährt, wie er in letzter Zeit zu vermuten begann.</p>
+    
+    <p>Er glaubte, dass er an besonderen Tagen von Feen beschützt wurde. Manchmal sah er sie, spürte ihre Anwesenheit. Winzige, engelsgleiche Wesen in Gestalt von Frauen. Sie ähnelten Däumelinchen in schneeweißen Kleidern, mit miniaturenen Gold- und Silberkränzen in ihren blonden Locken. Ihre kostbaren Ornamente waren aus Sonnen- und Mondstrahlen gewebt. Sie wohnten in Kokons göttlicher Energie, die in allen Farben des Regenbogens schimmerte. Es waren so viele von ihnen, dass sie wie Glühwürmchen auf einer Waldlichtung in einer warmen Sommernacht um den Kopf des alten Mannes schwirrten und ihm ein irdisches Paradies schufen. Der alte Mann hörte ihren Gesang, sah ihr Lächeln und fühlte sich wie ein unvorstellbar tollpatschiger Geselle, dem durch den Willen des Allmächtigen das luxuriöseste Geschenk in diesem Leben zuteilgeworden war – eine wahre Welt, ein Reich reiner Liebe und absoluter Schönheit.</p>
+    
+    <p class="dialogue">„Kleine Arbeiterinnen, wer schickt sie?", fragte er sich.</p>
+    <p class="dialogue">„Tag für Tag sorgen sie dafür, dass ich die Fähigkeit nicht verliere, das große Geheimnis des Lebens zu betrachten, zu hören, zu fühlen und mir vorzustellen, solange es Gott gefällt. Keine irdischen Wesen oder Leiden können dieses göttliche Geschenk nehmen. Verdienen wir diese Ehre? Es steht uns nicht zu, das zu beurteilen. Diese Verteilung folgt nicht den weltlichen Regeln, und menschliche Gerechtigkeit hat in diesem Spiel keine Bedeutung", sinnierte der Liebhaber der Abendwachen in seinem Schaukelstuhl.</p>
+    
+    <p>Und so blieb der alte Mann auch heute, nach dem Weggang seines Enkels, ohne sich durch die Abwesenheit von Menschen in seiner kleinen Welt unwohl zu fühlen, allein mit seinem ewigen, feurigen Gesprächspartner. Dieser wartete geduldig auf seine Stunde draußen am Fenster, und der alte Mann konnte bereits das Klingeln winziger Glöckchen seiner fürsorglichen Beschützerinnen hören.</p>
+    
+    <p class="dialogue">„Eine Vernissage der Himmelsfarben!", rief er aus und beobachtete das Spiel der Sonnenstrahlen am dunkler werdenden Himmel. „Alles wird so sein, auch wenn wir diese Häuser und diese Welt verlassen und das Fenster nicht mehr uns gehört. Und man musste geboren werden, nur um all das zu sehen und zu sterben. Ist das nicht Gottes Scherz, ist das nicht das größte aller Paradoxe! Obwohl, wer sonst wird es sehen außer uns, und wer wird es würdigen? Der Gedanke schleicht sich ein, dass der Meister der Schönheitskriterien derjenige ist, der durch unsere Augen auf diese Welt blickt. Derjenige, der das alles braucht. Aber warum brauchen wir es? Wir wurden geboren, wir haben geschaut, und wir sind gestorben, und dennoch haben wir es geschafft zu bewerten, was schön ist und was nicht. Es ist frivol und unverständlich. Blickt auf die Erde vom Mond oder vom Mars aus – es gibt keine Menschen, keine Städte, keine Zivilisationen. Was, wenn die Menschheit nur ein Schimmel auf dem Körper der Erde ist und irgendwann verschwinden wird? Es wird keine Menschheit geben, Punkt. Was wird sich im Universum ändern? Nichts. Es wird die Erde, den Mond, die Sonne, die Milchstraße geben, und der Sonnenuntergang wird weiterhin seine Farben sortieren. Also, niemand wird etwas sehen, und niemand wird etwas würdigen?"</p>
+    
+    <p>In dieser Phase des Räsonierens näherte sich der alte Mann immer derselben Linie: Es gibt keine Logik und keinen Sinn der Existenz in der Welt, wenn es außer den Menschen niemanden gibt, der die Schönheit genießen kann.</p>
+    
+    <p class="dialogue">„Was, wenn das Leben keinen Sinn hat?", dachte der alte Mann.</p>
+    
+    <p>Überhaupt kein Zweck. Es ist unmöglich, das zu glauben. Es ist unmöglich, sich das vorzustellen. Denn dann stellt sich heraus, dass es weder Vernunft noch Geist gibt, und alles, was wir tun, ist nur ein sinnloser Trubel, der von der Logik der Brownschen Bewegung organisiert wird. Wir denken, wir arbeiten spirituell und erfüllen die Aufgabe des Schöpfers, aber in Wirklichkeit gibt es keine Aufgabe und keinen Schöpfer. Und unsere Arbeit ist nicht wertvoller oder spiritueller als die Arbeit von Ameisen, die einen Ameisenhügel bauen, oder Bienen, die Honig sammeln. Bis heute gibt es keine Antwort auf die Frage, warum das Universum existiert und warum der Mensch existiert. Sie existieren aufgrund einer chaotischen Vermischung von Substanzen. Schon nur darüber nachzudenken, ist schwer und beängstigend. Der Tod erweist sich als eine lustige und angenehme Sache vor dem Hintergrund der Sinnlosigkeit der Existenz.</p>
+    
+    <p>Wenn Logik und Sinn existieren, sind sie für den Menschen unerreichbar, und dahinter muss unweigerlich ein großer Geist stehen. Welche Größenordnung ist das?! Unfassbar. Jemand blickt immer noch durch unsere Augen von innen auf diese Welt, nicht von außen, wie es auf den ersten Blick immer scheint. Obwohl, nein. Höchstwahrscheinlich weder „außen" noch „innen", sondern es gibt nur einen Tauchgang in die Unendlichkeit und ihren Spott über unsere Größenordnungen, sinnierte der alte Mann und machte es sich in seinem Lieblingssessel bequemer.</p>
+    
+    <p>Der alte Mann war in dieser Wohnung geboren worden. Seine Kindheit, Jugend und das Heranwachsen hatten sich hier abgespielt. Alle Abwesenheiten aus dieser Wohnung waren vorübergehend, mit Studium, Arbeit oder Karriere verbunden, aber er kehrte immer in das Haus seiner Vorfahren zurück. Jahre waren vergangen, die Stadt hatte sich verändert, die Menschen hatten sich verändert, aber sein Lebensraum war derselbe geblieben. Nur der listige, schielende Sonnenuntergang klopfte jetzt ans Schlafzimmerfenster. Er konnte nicht mehr durch die Beton-Dschungel brechen, die zum Himmel empor gewachsen waren, wo ihre Treffen früher stattfanden. Aber auf einem Umweg schaffte er es dennoch, eine Handvoll goldenen Lichts in diese kleine Welt zu spritzen und ein paar Momente irrationalen Seins zu schenken.</p>
+    
+    <p>Heute war es in den Farben der christlichen Mystik getaucht und erklang zu Rachmaninows „Liturgie". Auf das Mysterium dieser musikalischen Begleitung griff der alte Mann an besonderen Tagen zurück, wenn seine Seele dazu geneigt war. Er fühlte sich zum Raum des reinen Glaubens hingezogen, zum Reich des raffinierten Geistes. Er empfand es als etwas, das der Wohnstätte der Seraphim, Cherubim und Throne nahe kam. Hier war die Anwesenheit des obersten Hierarchen des Universums zu spüren. Erstarre und verneige dich in zitternder Ehrfurcht. Und wenn dein Geist von weltlichen Sorgen beunruhigt ist, bewege dich nirgendwohin. Eine Substanz, die vom Menschlichen belastet ist, ist in solchen Größenordnungen nicht beobachtbar. Du wirst verschwinden, ohne auch nur den kleinsten Funken zu erzeugen, ohne auch nur einen Duft zu hinterlassen. Aber wenn der Geist heiter und rein ist, wirst du im Königreich des siebten Himmels aufgenommen.</p>
+    
+    <p>Allmählich verloren alle Gedanken ihre Relevanz im Kopf des alten Mannes. Er glitt in eine andere Welt, eine, in der der Verstand nicht befiehlt, sondern die Rolle eines begeisterten Beobachters spielt.</p>
+    
+    <p>Seine Augenlider waren leicht gesenkt, und durch die orangefarbenen Blitze hindurch tauchten die unerwartetsten Bilder auf. Vielleicht waren es Fata Morganen, aber ihre Übereinstimmung mit der Realität war atemberaubend. Das Kaleidoskop der Abendvisionen glich einem reißenden Strom und unterlag nicht den Anstrengungen des Willens. Es war eine großartige Möglichkeit, in das rücksichtslose Aroma eines anderen Lebens einzutauchen und sich frei von der Erfahrung gelebter Jahre, der Zugehörigkeit zu einer technokratischen Zivilisation oder Bindungen an Vertreter der Gesellschaft zu fühlen. Eine exklusive Gelegenheit, durch die Straßen von Städten zu wandern, die von der Zeit halb zerstört wurden, sich auf lokalen Märkten mit tausendjähriger Geschichte zu drängeln, in die Augen einer dunkelhäutigen Schönheit zu blicken und in ihnen die magische Welt eines weisen Volkes zu sehen. Und am Abend in die Hütte eines lokalen Schamanen zu wandern und, rhythmisch die Glut im Herd rührend, mit ihm zu sprechen, ohne ein Wort zu sagen, über die großen Geheimnisse des Universums, über schöne Zivilisationen, über gottgleiche Menschen, über Wahrheit und Lüge.</p>
+    
+    <p>Der alte Mann wusste: Sobald man sein ganzes Wesen in eine einzigartige Ecke der Existenz einfließen lässt, transportiert die Abendsonne das Bewusstsein bereits an andere Orte. In letzter Zeit fand er sich oft auf den Straßen einer lateinamerikanischen Stadt wieder. Es schien, die Stadt läge auf den Inseln Trinidad und Tobago. Woher sollte er das auch wissen? Der alte Mann hatte sich zuvor nie für diese Inselnation interessiert, aber Namen von Inseln, Städten, Straßen, Märkten, Namen von Menschen und völlig reale Bilder des Insellebens tauchten beharrlich und aus dem Nichts in seinem Kopf auf.</p>
+    
+    <p>In den meisten Fällen beschränkte es sich auf die Position eines Außenstehenden. Aber manchmal, wie heute, fand er sich plötzlich im Zentrum der Stadt wieder, über der tiefe Wolken zogen. Das Bild wurde von einem Punkt zwischen Himmel und Erde aus betrachtet. Und wie immer in solchen Fällen war er nicht allein. Unweigerlich war dieselbe Begleiterin an diesen Orten bei ihm: ein junges, fröhliches, hübsches Kreolenmädchen. Der alte Mann spürte eine unerklärliche Verbindung zu diesem fröhlichen Wesen. Er war nicht in der Lage, seine Gefühle zu sortieren, obwohl er sie kannte und diese Gefühle als etwas verstand, das in seiner eigenen Erfahrung erworben wurde. Aber wo, wann und mit wem diese Erfahrung gemacht wurde, blieb hinter einem dichten Schleier der Amnesie verborgen.</p>
+    
+    <p>Heute war genau ein solcher Fall. Heute schenkte ihm die Abendsonne den vollen Luxus ihrer grenzenlosen Möglichkeiten und warf Räume, Zeiten, Ereignisse und Bilder vor sein inneres Auge, wie Würfel, die mit ihren transzendentalen Kombinationen alle vertrauten Vorstellungen von Gesetzmäßigkeiten aus dem Kopf schlagen.</p>
+    
+    <p>Ein gewöhnlicher Tag öffnete sich seiner inneren Vision. Auf den Straßen und Plätzen reger Handel mit lokalen und exotischen Schmuckstücken; Musiker und Gaukler verdienen Geld; Scharen von Touristen flattern aufgeregt plappernd lebhaft von Stand zu Stand, von Schaufenster zu Schaufenster; spazierengehende Stadtbewohner blicken mit großzügigen Lächeln im Gesicht auf das alles. Der alte Mann erinnert sich an sich selbst, kennt sein Alter, sein Leben im Zentrum Russlands und seinen Namen. Aber gleichzeitig fühlt er sich jung und gutaussehend. Das Kreolenmädchen liebt ihn, und er schätzt sie als das Einzige, was er hat. Er kaufte ihr bei einer alten Händlerin ein kleines Schmuckstück, und Dominicas Freude kennt keine Grenzen.</p>
+    
+    <p>Woher er ihren Namen kannte, wusste der alte Mann nicht und konnte ihr Aussehen in keiner Weise definieren oder umreißen. Er wusste nur, dass sie eine Schönheit in leichten, hellen Outfits war, dass sie fröhlich und lebensfroh war und ihn auf komische, rührende Weise „Alessandro" nannte. Er kannte ihren Duft immer – ob als alter Mann im Sessel oder als ihr junger Begleiter –, aber er konnte ihn nicht beschreiben. Er verstand nur, dass es der Duft einer Blume war, die er einmal gesehen und nun vergessen hatte. Das Gefühl für diese lateinamerikanische Schönheit versetzte ihn in völlige Verwirrung. Ist es nicht seltsam, Zärtlichkeit für ein junges Mädchen wie für die eigene Tochter zu empfinden und gleichzeitig leidenschaftlich in sie verliebt zu sein wie in eine Frau, als Objekt der Begierde? Manchmal entzückte sie ihn mit ihrer Naivität wie das Kind eines Elternteils; manchmal erstaunte sie ihn mit der transzendentalen Weisheit ihrer Worte und Taten. Der alte Mann konnte nie verstehen, wer sie für ihn war: ein Kind oder eine Geliebte. Aber mit ihr war es gut.</p>
+    
+    <p>Nur ein Moment, und sie sind in der Nähe eines kleinen, malerischen Wasserfalls, der im flachen Dschungel liegt. Perlenartige Wassertropfen berieseln ihre Gesichter; durch die Kronen mächtiger Palmen scheint die Sonne im Zenit. Ein magischer Brunnen aus Sonnenstrahlen und Kristalltropfen in einer schneeweißen Marmorschale. Ihre Form ist ein Blütenblatt mit einem transparenten Tautropfen darin. Man kann das Wasser nicht sehen, egal wie lange man schaut, so transparent und rein ist es. Man kann nur das Spiel der Sonnenstrahlen auf dem Marmorboden und die erstaunlichen Kurven des Raumes genießen. Das Herz ist von einem Gefühl der Zugehörigkeit zur Ewigkeit erfüllt. Als ob er an den Ort zurückgekehrt wäre, den er verlassen hatte und lange gewandert war, wobei er den Weg zurück verloren hatte. Dominica legte ihren Kopf an seine Schulter und verfiel für einen Moment in Gedanken. Worüber? Sie wird es nicht sagen. Sie wird nur fröhlich als Antwort auf die Frage lachen und ihn an den Händen ziehen, um ihn zu einem Tanz zu wirbeln.</p>
+    
+    <p>Das Türschloss klickte. Das Bewusstsein verließ ängstlich die virtuelle Welt, in der es sich für eine Weile niederlassen wollte. Diejenige, mit der sein Leben verbunden war, war nach Hause zurückgekehrt.</p>
+    
+    <p>Sie hatten sich auf der Hochzeit eines anderen kennengelernt. Die junge Kreatur war in die Umlaufbahn eines abgebrühten Frauenhelden geraten, den sie, wie sich später herausstellte, seit der Schulzeit vergöttert hatte. Das Idol der lokalen Mädchen und sinnlichen Schönheiten wusste nicht einmal von den geheimen Seufzern seiner neuen Leidenschaft und spielte träge mit den Lippen an dem goldenen Ohrring in ihrem kleinen Ohr, wobei er wie ein Raubtier das Zittern des jungen, festen Körpers spürte, der ihm zur Abendunterhaltung überlassen worden war.</p>
+    
+    <p>Ab diesem Abend oder dieser Nacht wich diese außergewöhnliche Kreatur ihrem Eroberer keinen Schritt. Der Zecher stürzte mit seiner Company in eine lokale Kneipe – das Mädchen war unweigerlich in der Nähe. Der junge Mann maß seine Kraft auf den Stadtstraßen mit anderen Taugenichtsen – die Leidenschaft half ihm mit ihrem Kreischen und Quietschen, die Oberhand über den Gegner zu gewinnen. Der junge Faulenzer sonnte sich am Stadtstrand – der junge, hübsche Körper seiner neuen Begleiterin ließ sich in der Nähe nieder. Der lokale Don Juan traf sich mit seinen schmachtenden Verehrerinnen – die Leidenschaft zog sich diskret in den Schatten zurück.</p>
+    
+    <p>Von Zeit zu Zeit kam der Zecher zu sich und blickte mit weit aufgerissenen, vor Überraschung starrenden Augen auf die junge, hübsche Kreatur, die sich unerwartet und seltsam an den Saum seines Schicksals geheftet hatte.</p>
+    <p class="dialogue">„Lass es sein", dachte er und vertrieb ein leicht anhaftendes, nicht ganz verständliches Gefühl innerer Unruhe. „Es gibt keine Verpflichtungen, und sie werden wahrscheinlich auch nicht entstehen."</p>
+    
+    <p>Der alte Mann erinnerte sich an diese Zeit seines Lebens und empfand eine unwiderstehliche Freude der Seele. Es schien ihm, dass all dies der schöne Nachglanz eines unbekannten Lebens war, nicht seines Lebens. Blaue Träume in welliger Stille. Er erinnerte sich an alles bis ins kleinste Detail: den heißen Atem gegenseitiger Gefühle; die Inbrunst junger Herzen und die samtige Tiefe dunkler Augen; die weiche Feuchtigkeit und den Karamellgeruch ungeküsster Mädchenlippen; das aufregende Zittern zarter junger Körper und das schüchterne Beben von Berührungen.</p>
+    
+    <p>Eine glückliche, sorglose Zeit. Aber eines schönen Tages spürte das freie Tier, dass sich alles geändert hatte. Katastrophal geändert! Ein neues Leben war herangezogen, das Leben, in dem die Anhaftung erschien. Alles, was mit der jungen Kreatur verbunden war, die ihm unermüdlich folgte, beunruhigte den Zecher nun. Er begann, sich um das Schicksal der zerbrechlichen Kreatur zu sorgen, und erkannte, dass es seine Aufgabe war, für die wolkenlose Zukunft dieses kleinen Wesens zu sorgen.</p>
+    
+    <p>Der Wendepunkt kam, als sie in lauter Gesellschaft den Geburtstag eines Freundes in einem teuren Restaurant in einer Nachbarstadt feierten. Der Abend erwies sich als romantisch. Eine angenehme Atmosphäre, leichte Musik und herber Wein taten ihr Werk. Die Freunde hatten die Einrichtung längst verlassen und sich verabredet, sich am Ufer zu treffen, aber sie kreisten immer wieder im Tanz und unterbrachen sich gegenseitig mit Einladungen. Das Paar strahlte zu sehr vor Glück und erregte, wie es in solchen Fällen oft vorkommt, schwarzen Neid in der Umgebung des Restaurants. Die angetrunkenen Südländer am Nachbartisch starrten zu unverhohlen auf das junge, hübsche Mädchen, und in einer der kurzen Pausen zwischen den Tänzen schickten sie den Unverschämtesten und Frechsten von ihnen mit der Einladung, mit ihnen zu tanzen.</p>
+    
+    <p>Die Ablehnung machte die Company wütend. Zynisches Kichern und Schmatzen wurde durch aufgeregtes Glucksen in einem groben Jargon ersetzt, der mit verstümmelten russischen Flüchen gespickt war. Ein solches Verhalten blieb nicht unbeantwortet; die Atmosphäre heizte sich auf, und die Luft roch nach Blut. Sie gingen auf die Straße. Er war allein mit seinem Mädchen gegen drei erwachsene Männer unklarer Nationalität. Und selbst in diesem Verhältnis versteckte sich der freche Provokateur hinter einem Messer, fuchtelte damit herum, kreischte und spuckte Speichel.</p>
+    
+    <p>Wenn sie nur wüssten, mit wem sie es zu tun hatten. Derjenige, der auf den Straßen kleiner provinzieller russischer Städte überlebte, war erschreckender als alle ausgebildeten Schläger der Spezialeinheiten, die im Notfall bereit waren, nicht nur eine Ratte oder eine Eidechse, sondern auch die Leber ihres Nächsten zu verschlingen, um ihr Ziel zu erreichen. In solchen Momenten verschwand die Aufregung spurlos, und ein Zustand kaltblütiger Wildheit überkam den gutmütigen Tollpatsch, der im Leben keiner Fliege etwas zuleide getan hatte. Ein gesteigertes Gerechtigkeitsempfinden und der unermüdliche Widerstand gegen das Böse bildeten die Grundlage seines jungen Charakters.</p>
+    
+    <p>Mit der linken Hand schützte er sein Herz, der Typ, dessen Augen von einem dumpfen Grauen leuchteten und dessen Gesicht von einem eisigen Lächeln geprägt war, trat unter dem herzzerreißenden Schrei seiner Begleiterin direkt auf das Messer zu. Ob aus Entsetzen oder aus überschäumender Gemeinheit, der Provokateur schlug zu. Die Abwehr war richtig aufgebaut: Der wütende Südländer schlug unter dem Ausatmen zu, direkt ins Herz. Das Messer traf den Arm zwischen Ellbogen und Handgelenk, durchbohrte ihn und blieb dort stecken, denn in diesem Moment landete ein schrecklicher, hammer-schwerer rechter Haken auf dem Kopf des türkischstämmigen Nachkommen. Ein verheerender Dreh-Schlag. Der Typ hatte noch nie so geschlagen, und niemand, weder in Stadtprügeleien, geschweige denn in Meisterschaftskämpfen im Ring. In seiner Faust war ein schwerer Bund Hausschlüssel zusammengedrückt – die einzige Waffe, mit der er sich gegen die frechen Neuankömmlinge verteidigen wollte.</p>
+    
+    <p>Die Beine des Provokateurs flogen über seinen Kopf; er knickte zusammen und knallte mit dem Schädel auf den Asphalt, mit dem Geräusch einer unter einem Hammerschlag knackenden Walnuss. Der arme Teufel streckte sich und verstummte. Sein Zustand war schlecht, wenn nicht völlig hoffnungslos. Das war offensichtlich. Der Typ riss das Messer aus seinem Arm. Blut schoss wie ein Springbrunnen hervor und durchnässte sein weißes Hemd und den Bürgersteig. Seine Augen sahen niemanden außer den verdutzten, gebräunten Rowdys, die sofort die völlige Nutzlosigkeit der kleinen Messer in ihren Händen erkannten, mit denen sie nun nichts mehr anzufangen wussten. Der Typ, blutüberströmt, mit einem lächerlichen Lächeln eines unheimlichen Gespenstes im Gesicht, stürzte sich auf sie, wobei er ihr eigenes Messer in der Faust umklammerte. Er stürmte vor wie ein Bullterrier, der nicht in der Lage war, von einer Kampfaufgabe abzulassen. Die Südländer sprangen mit solchen Sätzen in die Büsche, dass kaum etwas Lebendiges sie einholen konnte.</p>
+    
+    <p>Die Menschen strömten aus dem Restaurant. Der Provokateur, der Lebenszeichen von sich gab, wurde in einen Krankenwagen verladen. Das Mädchen, leise wimmernd, verband den durchbohrten Arm des Typen mit einem Tuch, während er sie mit verrückten Augen ansah und selig lächelte, entweder wegen des Blutverlusts oder weil er sich von dem erlebten Stress erholte.</p>
+    
+    <p>In diesem Moment wurde dem glücklichen Paar klar, dass sie von nun an zu zweit in dieser Welt waren.</p>
+    
+    <p>Die Hochzeit war groß und fröhlich. Freunde verabschiedeten ihren Kampfgefährten ins Erwachsenenleben und erkannten resigniert den Zusammenbruch ihrer kleinen Junggesellenwelt.</p>
+    <p class="dialogue">„Wo seid ihr jetzt, ehrliche und ergebene Freunde und Freundinnen? Erinnert ihr euch an die verzweifelte Bruderschaft?", wandte sich der alte Mann an die Stille.</p>
+    <p class="dialogue">„Wo sind die zerrissenen Jeans und das T-Shirt mit der handschriftlichen Aufschrift ‚Stay with me only one night'?", fragte er die Ewigkeit und stellte überrascht fest, dass der Morgen der Jugend längst vergangen war. Draußen putzte sich das tiefe Alter das Gefieder, aber alle Empfindungen blieben in ihrer ursprünglichen Stärke. In einer solchen, dass kein Fleisch benötigt wird, um die Schärfe vergangener Freuden neu zu erleben.</p>
+    <p class="dialogue">„Unfassbar, Herr, ist Deine Schöpfung", flüsterten die Lippen des alten Mannes.</p>
+    
+    <p>Es war erstaunlich: Man musste nur tief in eine kleine Periode des vergangenen Lebens eintauchen, sich auf dieses unendlich kleine Sandkorn im Raum des Jenseits konzentrieren, und eine ferne, aber vertraute Welt öffnete sich in ihrer gesamten Unendlichkeit von Ereignissen und Empfindungen.</p>
+    <p class="dialogue">„Ein weiteres der magischen Geschenke, das uns nicht gegeben ist zu verstehen, sondern nur zu akzeptieren und zu genießen", stellte er fest.</p>
+    
+    <p>Schließlich waren die erinnerten Ereignisse über ein halbes Jahrhundert alt! Die Länge eines menschlichen Lebens. Er war damals etwa zwanzig...</p>
+    
+    <p>Ein Jahr nach der Hochzeit verspürte die junge Familie das Bedürfnis, aus dem patriarchalischen Lebensstil der Provinz auszubrechen, und zog in ein großes Industriezentrum, um sich einen Weg in eine glänzende Zukunft zu bahnen. Der sesshaft gewordene Zecher ging los, um die Welt für das kleine Familienglück zu erobern.</p>
+    
+    <p>Maria ließ die Taschen im Flur und setzte sich, wie in letzter Zeit immer, in den Sessel ihm gegenüber.</p>
+    <p class="dialogue">„Ich habe eine Lammkeule gekauft, soll ich sie kochen?"</p>
+    <p class="dialogue">„Schmore sie, so wie du es kannst."</p>
+    <p class="dialogue">„In Ordnung. Ich habe auch eine Flasche Saperavi mitgebracht."</p>
+    <p class="dialogue">„Kluges Mädchen!"</p>
+    
+    <p>Maria ging in die Küche, von wo bald die vertrauten Gerüche und Geräusche zu hören waren. Eine Szene aus einem halben Jahrhundert zuvor blitzte in seiner Erinnerung auf, als sie ein junges, intelligentes Paar waren, das Geschmack an einem glücklichen Familienleben fand. Das Universitätsstudium lag hinter ihnen, ihr Sohn war in die Schule gegangen, und ein ruhiges, gemächliches Leben begann. Er schrieb eine wissenschaftliche Arbeit, sie kochte in der Küche das Abendessen und erzeugte mit ihren kulinarischen Aktivitäten eine Menge appetitlicher Blubber-, Zisch- und Bratgeräusche sowie exotische Düfte. Es war unmöglich, unter dem Ansturm solcher verlockender Geräusche und Gerüche am Schreibtisch sitzen zu bleiben. Die Wissenschaft verlor im Wettstreit mit der kulinarischen Versuchung.</p>
+    
+    <p class="dialogue">„Gebratenes Schnitzel mit Zwiebeln!", brüllte er spielerisch, stürmte in die Küche und sog gierig durch die geblähten Nüstern den Duft des kochenden Gerichts ein. „Meine Nase gerät in einen Zustand der Erektion!"</p>
+    <p class="dialogue">„Nur die Nase?", sagte sie mit gespielter Enttäuschung, wobei sie die Mundwinkel komisch verzog und dem Herd den Rücken zukehrte.</p>
+    
+    <p>Dies war der rücksichtsloseste Moment in ihrer Beziehung. Er trat dicht an sie heran, sie neigte ihr gerötetes Gesicht leicht zurück und sah ihn mit einem verrückten Blick an. Er konnte den Fokus dieses Blicks nie erfassen, obwohl er wusste, dass sie ihm direkt in die Augen sah. Er konnte nicht verstehen, wie man mit einem Auge nach unten, mit dem anderen nach oben und mit beiden gleichzeitig in verschiedene Richtungen schauen konnte. Und sie dachte wahrscheinlich dasselbe über seinen Blick, aber sie schauten sich trotzdem gegenseitig an. Es war ein Austausch von Blicken sexuellen Wahnsinns; junger, wilder, ungezügelter und gegenseitiger Leidenschaft.</p>
+    <p class="dialogue">„Nicht nur", brüllte er spielerisch als Antwort und spürte, wie in seiner Stimme erschreckende Töne einer leichten, urtümlichen Wildheit auftauchten.</p>
+    
+    <p>Diese Töne versetzten sie in Zittern, überfluteten sie mit einer heißen Welle und zerstörten jeden Widerstand. Sie schmolz buchstäblich in seinen Armen und verlor ihre Definition. Sie war nur von einem Wunsch verzehrt: eine Form zu werden, die ihn als ihren gesamten Inhalt umfasste.</p>
+    
+    <p>Alle kulinarischen Pläne scheiterten krachend. Und doch, bevor er sie in einem wahnsinnigen Impuls hochriss und ins Schlafzimmer zerrte, wobei er wie ein wildes Raubtier knurrte, das mit seiner Beute zufrieden war, schaffte sie es, die Ofentür mit dem Fuß zuzudecken und das Gasventil des Herdes abzudrehen, indem sie es mit der Hand ertastete, ohne dabei die Lippen von dem langen Kuss zu lösen.</p>
+    <p class="dialogue">„Woher hat das Mädchen von gestern einen solchen pragmatischen Griff und eine so virtuose Ausführung von häuslichen Kleinigkeiten?!", wunderte er sich.</p>
+    
+    <p>Doch bald würde er in noch größeres Erstaunen verfallen, wenn das Bett unter dem Ansturm des sexuellen Fantasie-Wahnsinns zweier junger Tiere, die vor Leidenschaft verrückt waren, auf den Kopf gestellt wurde.</p>
+    
+    <p>Der alte Mann kam zu sich, blickte aus dem Fenster. Die Sonne war endgültig unter den Horizont gerollt und hinterließ nur einen kaum wahrnehmbaren Schimmer früherer Größe am Himmel. Die Nacht näherte sich.</p>
+    
+    <p class="dialogue">„Nach ernsthaften Eintauchen wird das Gehirn leer und kalt wie ein verlassenes Haus", murmelte der alte Mann vor sich hin. „Es gibt nichts darin außer Staub und Spinnweben in den Ecken, und kleine Ängste lugen wie Kakerlaken aus den Ritzen. Ganz anders das Bewusstsein, das sich in der Entspannung und dem Komfort der Abendsonne aalt. Alles in ihm schimmert mit lebendiger Wärme und funkelt in Regenbogenfarben. Hier entstehen und erlöschen Universen, hier flammen Sonnen auf, hier wandern mehrfarbige Zwerge zwischen Schwarzen Löchern, hier funkeln unbekannte Galaxien. Hier vermischen sich alle Dimensionen, hier werden die unvorstellbarsten Reisen unternommen, hier wird transzendentales Wissen erlangt", dachte er.</p>
+    
+    <p>Seine Schläfen und der Hinterkopf schmerzten. Das Bewusstsein füllte sich mit einem Strom von Worten: harte, sarkastische, gallige Worte, die wie eine Herausforderung, wie eine Anklage gegen jemand Unbekannten und für etwas Unbekanntes in die Leere geworfen wurden. Es gab keinen Groll, nur den Ärger, dass niemand in der Nähe war, der zusammen mit ihm die vergangene Welt gekannt und geliebt hatte.</p>
+    
+    <p class="dialogue">„Die Magie der Erinnerungen legt sich wie eine himmlische Wolke, die ungebeten und von wo auch immer kommt. Und sie geht, ohne zu fragen oder zu erklären. Der erstaunten Seele bleibt nur ein kaum wahrnehmbares Aroma des wahren Sinns der Existenz. Es ist nutzlos, zu grollen oder zu beten, zu lachen oder zu weinen. Es gibt nur die Chance, in die Augen der eigenen Essenz zu blicken und dort die Einsamkeit zu entdecken. Unendliche, erschreckende, den Tod verlockende Einsamkeit. Gott hat sie am Kreuz gesehen, und jetzt erleben wir sie, wenn wir die Welt verlassen. Diese Aura weckt im Menschen die Erinnerung an einen kosmischen Wanderer, der durch den zufälligen Willen der Ewigkeit in die Welt geworfen wurde. Die herrische Dame verleugnet ihre Kinder nicht und ruft, ruft, ruft... Jedem wird seine Zeit kommen. Wir werden davon erfahren, wenn wir verstehen, dass die Magie dieses Lebens uns für immer verlassen hat. Wir gehen unweigerlich in der Unendlichkeit verloren. Gott vom Kreuz sagt: ‚Beeilt euch, die Liebe zueinander zu genießen.' Das ist der einzige wahre Schatz dieses irdischen Jammertals. Verspätet euch nicht", pulsierten unbekannte Worte im Kopf des alten Mannes.</p>
+    
+    <p>Plötzlich presste ein unverständliches Gefühl sein Herz zusammen. Die Erinnerungen verblassten und verschwanden vollständig. Der Schmerz kam. Durchdringender Schmerz des Verlustes und der Einsamkeit in seinem äußersten Grad, in dem die philosophische Abwehr machtlos ist. In dieser Phase klingeln die kleinen Glöckchen nicht mehr in der Nähe der Ohren, ihre reizenden Besitzerinnen flattern nicht mehr um den Kopf. Die Nasenlöcher nehmen nicht mehr das subtilste Aroma der Anwesenheit kleiner Zauberinnen wahr. Es war klar: Der Herd der Märchenwelt war erloschen. Es wurde kalt in dieser einst gemütlichen und warmen Ecke des Universums, und leer.</p>
+    
+    <p>Der alte Mann verstand: Es war niemand im Raum außer ihm. Und es war niemand in dieser Welt außer ihm. Es gab nur die verblassende Sonne und die unendliche Einsamkeit, erschreckend, den Tod fürchtend. Die Tür öffnete sich nicht, und Maria kam nicht. Es war nur eine Vision, die er seit zwanzig Jahren beobachtete, seit der Zeit, als er seine Begleiterin verloren hatte und allein in einer Welt zurückgeblieben war, die für zwei gewesen war. Jetzt gehörte der ganze Atem nur ihm, und dieser Atem drückte, füllte seine Brust und seinen Kopf und verursachte Krämpfe der Erstickung und unerträgliche Kopfschmerzen.</p>
+    
+    <p>Plötzlich explodierte etwas mit einem dumpfen Geräusch in seinem Kopf, überschüttete den Raum des Bewusstseins mit Spritzern von hellem Licht, und der Schmerz verging...</p>
+    
+    <p>Der alte Mann lebte noch, als der Enkel zusammen mit dem Bezirkspolizisten und einem Krankenwagenteam in die Wohnung stürmte und die Tür aufbrach. Er blickte mit glasigen Augen auf die Welt, seine Lippen erstarrten in dem Versuch, ein Wort auszusprechen. Der Enkel erinnerte sich: Der Großvater verzog die Lippen so, wenn er den Namen der Großmutter auf eine besondere Weise aussprach, wie kein anderer. Er verstand alles... und schluckte seine Schluchzer, vollendete das Wort für den alten Mann, während er in seine erkaltenen Augen blickte:</p>
+    <p class="dialogue">„Maria... Maria... Maria..."</p>
+    
+    <p>Der Bewunderer der Abendsonne starb, als ob er gegangen wäre, um sein Mädchen in fernen, unendlichen Welten zu suchen.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="novella-body">
+    <p>Dominica wurde vor zwanzig Jahren in der Stadt San Fernando in die Familie eines pensionierten Militärs geboren. Sie wuchs fröhlich und klug auf, vergötterte ihre Eltern und träumte davon, Lehrerin zu werden. Ihre Romanze mit einem jungen venezolanischen Fußballer, Juanito, der oft Verwandte in ihrer Stadt besuchte, dauerte etwas mehr als ein Jahr. Die Dinge steuerten auf eine Hochzeit zu. Sie galten als glückliches Paar, aber dem Glück war es nicht bestimmt, sich zu verwirklichen. Juanito starb tragisch während einer großen Auseinandersetzung von Fußballfans bei einem Auswärtsspiel.</p>
+    
+    <p>Das Mädchen litt unermesslich. Sie weinte sich die Augen aus, sie verfluchte den Himmel, der ihr das Liebste genommen hatte. Sie verfiel in eine tiefe Depression, lag tagelang im Bett, verließ das Haus nicht und empfing keine mitfühlenden Freunde und Bekannten. Es war der erste Schicksalsschlag für ein Wesen, das einen solchen Schlag in keiner Weise verdient hatte. Nur ihre Eltern fanden tröstende Worte für sie, zügelten ihre Verzweiflungsausbrüche und brachten die Leidende nach und nach mit ihrer unendlichen Geduld und Aufmerksamkeit zurück ins Leben. Sie konnten nicht einmal den Gedanken zulassen, dass ihre Mission nicht von Erfolg gekrönt sein würde, denn Dominica trug ein Kind unter ihrem Herzen...</p>
+    
+    <p>Bald erkannte sie selbst das volle Ausmaß des bevorstehenden Ereignis, und der Schmerz über den Verlust ihres Geliebten stumpfte ab und wich einem ungewöhnlichen Gefühl der Angst um das Leben des kleinen, unsichtbaren Wesens, das sich zunehmend und realistischer durch alle bekannten Symptome bemerkbar machte.</p>
+    
+    <p>Die Schwangerschaft verlief ohne Anomalien. Dominica träumte von einem Jungen namens Juanito, der bald zur Welt kommen würde. Das Einzige, was sie leicht beunruhigte und in einen nachdenklichen Zustand versetzte, war ein seltsamer, regelmäßiger Traum von einem alten Mann, der bei Sonnenuntergang mit geschlossenen Augen in einem Schaukelstuhl vor einem Balkon saß. Sie hatte diesen alten Mann gesehen, solange sie sich erinnern konnte. Sie hatte sich an ihn gewöhnt, an ihre Gefühle für diese Person, zumal sie in letzter Zeit nicht mehr so aufdringlich gewesen waren wie zuvor. Sie staunte über die schönen Träume, die sofort nach dem Aufwachen spurlos verschwanden.</p>
+    
+    <p>Aber in letzter Zeit waren die Träume hartnäckig und so real geworden, dass Dominica beim Aufwachen manchmal Traum und Wirklichkeit verwechselte. Dieser alte Mann im Sessel war jemand, der ihr sehr nahe stand. Sie spürte eine seltsame Liebe zu ihm, nicht einmal die Liebe selbst, sondern etwas, das einer Erinnerung an eine längst vergangene Liebe ähnelte. Wenn sie zusammen waren, war der alte Mann jung und gutaussehend, aber sie wusste, dass es derselbe alte Mann im Sessel war, den sie ihr ganzes Leben lang gesehen hatte. Und sie kannte diese unbekannte Stadt, diese Straße mit Pappeln, dieses Haus und die gemütliche Wohnung, in der ihr alles bis ins kleinste Detail vertraut war. Woher sie das wusste, blieb unklar, aber sie empfand diese kleine Welt als vertraut und als ihre eigene.</p>
+    
+    <p>Die Geburt war schwierig und erforderte einen chirurgischen Eingriff. Unter Narkose sah Dominica plötzlich den alten Mann auf einer medizinischen Trage, umgeben von Ärzten und einem jungen Mann, der ihm irgendwie ähnlich sah. Dieser junge Mann sprach ein Wort aus, das sie in Zittern versetzte. Er rief sie! Sie persönlich, obwohl er einen anderen Namen aussprach. Den Namen, der ihr aus irgendeinem Grund immer so gut gefallen hatte – Maria!</p>
+    
+    <p>Die Ärzte, die den alten Mann umgaben, versperrten plötzlich die Sicht auf ihn und präsentierten ihr ein Kind, einen Jungen. Dominica erwachte. Lächelnde Ärzte in blauen Kitteln standen vor ihr. Einer von ihnen hielt einen Säugling in den Armen, ihren Jungen, das wusste sie. Das Baby weinte. Sie streckte die Hände nach ihm aus und erinnerte sich plötzlich...</p>
+    
+    <p class="dialogue">„Alessandro!"</p>
+    
+    <p>Ihr Junge heißt Alessandro!</p>
+    
+    <p style="text-align: right; margin-top: 2rem; font-style: italic; color: var(--text-muted);">1999</p>
+  </div>
+
+  <div class="lang-switcher">
+    <a href="/preview/last-ray-novella.html">🇷🇺 Читать по-Русски</a>
+    <a href="/preview/last-ray-novella-en.html">🇬🇧 Read in English</a>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-de.html">← Zurück zur Sammlung</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Alle Rechte vorbehalten.<br>
+    Aus der Sammlung „Der Letzte Strahl".
+  </div>
+
+</div>
+
+<script>
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 120; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+  document.addEventListener('copy',e=>{
+    e.preventDefault();
+    const cr='\n\n© Glen Marso, 2026. Quelle: glenmarso.com/';
+    if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+  });
+</script>
+</body>
+</html>
