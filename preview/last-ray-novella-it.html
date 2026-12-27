@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'Ultimo Raggio — Novella | Glen Marso</title>
+<meta name="description" content="Una novella letteraria e filosofica 'L'Ultimo Raggio' di Glen Marso. Una meditazione sulla vita, la solitudine e la natura ciclica dell'anima.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--bg-deep:#0a0e27;--gold:#d4af37;--sunset:#ff6b35;--purple:#6b4ee6;--text-light:#fff;--text-muted:#a0a0b0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Cormorant Garamond',serif;background:var(--bg-deep);color:var(--text-light);line-height:1.85;min-height:100vh;overflow-x:hidden;
+    -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;}
+  .star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s infinite;}
+  @keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+  .watermark{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:0.03;}
+  .watermark::before{content:"Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso © Glen Marso ©";
+    position:absolute;inset:0;font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:8px;line-height:3;color:#fff;transform:rotate(-15deg) scale(1.5);white-space:pre-wrap;word-break:break-all;}
+  .top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,39,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,175,55,0.3);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+  .top-bar .back{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-decoration:none;text-transform:uppercase;transition:color .3s;}
+  .top-bar .back:hover{color:#fff;}
+  .top-bar .title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--text-muted);}
+  .container{position:relative;z-index:10;max-width:800px;margin:0 auto;padding:4rem 2rem 6rem;}
+  
+  .title-page{text-align:center;padding:2rem 0 3rem;border-bottom:1px solid rgba(212,175,55,0.2);margin-bottom:3rem;}
+  .title-page .label{font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sunset);margin-bottom:1rem;}
+  .title-page h1{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(2.5rem,7vw,4rem);background:linear-gradient(135deg,var(--gold),var(--sunset));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;}
+  .title-page .subtitle{font-style:italic;font-size:1.2rem;color:var(--text-muted);max-width:600px;margin:0 auto;line-height:1.7;}
+  
+  .novella-body{font-size:1.2rem;line-height:2;color:var(--text-light);}
+  .novella-body p{margin-bottom:1.5rem;text-align:justify;text-indent:1.5em;}
+  .novella-body p:first-of-type{text-indent:0;}
+  .novella-body p:first-of-type::first-letter{font-size:4rem;float:left;line-height:.8;padding:.1rem .6rem 0 0;color:var(--gold);font-family:'Cinzel',serif;font-weight:700;}
+  .novella-body .highlight{color:var(--gold);font-style:italic;font-weight:500;}
+  .novella-body .emphasis{color:var(--sunset);font-style:italic;}
+  .novella-body .dialogue{color:var(--text-light);font-style:italic;opacity:.95;}
+  
+  .divider{text-align:center;margin:3rem 0;color:var(--gold);font-size:1.4rem;letter-spacing:1.5rem;opacity:.5;}
+  
+  .lang-switcher{display:flex;justify-content:center;gap:1.5rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(212,175,55,0.1);flex-wrap:wrap;}
+  .lang-switcher a{display:inline-flex;align-items:center;gap:.5rem;color:var(--sunset);text-decoration:none;font-family:'Orbitron',sans-serif;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s;}
+  .lang-switcher a:hover{color:var(--gold);}
+  
+  .back-to-collection{text-align:center;margin-top:3rem;}
+  .back-to-collection a{display:inline-block;padding:.8rem 2rem;background:transparent;color:var(--gold);text-decoration:none;border:1px solid var(--gold);border-radius:50px;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;}
+  .back-to-collection a:hover{background:var(--gold);color:var(--bg-deep);}
+  
+  .preview-footer{text-align:center;padding:2.5rem 1.5rem;margin-top:3rem;border-top:1px solid rgba(212,175,55,0.2);font-size:.85rem;color:var(--text-muted);font-style:italic;}
+  
+  @media(max-width:600px){.container{padding:2rem 1.2rem 4rem;}.novella-body{font-size:1.05rem;}.novella-body p:first-of-type::first-letter{font-size:3rem;}}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="watermark" aria-hidden="true"></div>
+
+<div class="top-bar">
+  <a href="/preview/last-ray-it.html" class="back">← Alla collezione</a>
+  <span class="title">Novella</span>
+</div>
+
+<div class="container">
+
+  <div class="title-page">
+    <div class="label">La collezione "L'Ultimo Raggio"</div>
+    <h1>L'Ultimo Raggio</h1>
+    <p class="subtitle">Una novella letteraria e filosofica sulla fragilità di un istante che contiene un'intera vita.</p>
+  </div>
+
+  <div class="novella-body">
+    <p><span class="highlight">Il lento tempo di una vita che si spegne, chiusa nella ruota del samsara.</span></p>
+    
+    <p>La giornata si raffredda. Il calore di mezzogiorno allenta la sua morsa soffocante. La fonte dello splendore ardente scivola lentamente sotto l'orizzonte. Inizia il gioco sacro dei colori celesti, che placa la coscienza infiammata dal furore diurno. Il giorno stanco suona l'adagio del tramonto...</p>
+    
+    <p>Questo momento della giornata è così costante e familiare che raramente ci soffermiamo a pensarci, con la mente assorbita dal vano svolazzare. Eppure, questo è un attimo di armonia universale, in cui si svolgono le vite di miliardi di minuscole creature, nidificate in un piccolo mondo ai margini dell'ecumene cosmico. Di cosa hanno bisogno queste indifese scintille di vita? Secondo gli standard cosmici, quasi nulla. Solo che il sole non le bruci con un calore insopportabile e che nessuno le tormenti con un ronzio sanguinario.</p>
+    
+    <p>Presto, le finestre delle case si illumineranno della propria luce, ma per ora l'astro che se ne va brucia in esse di un oro rosso. Il trambusto di uomini e macchine si placa. La vita si ritira con calma nella comodità dei piccoli appartamenti cittadini, dove si prepara la cena o forse si stappa una bottiglia di vino. Le strade sono occupate da bande di adolescenti che oziavano senza meta. La maggior parte dei nostri simili preferisce tuttavia, dopo un pasto abbondante e libagioni generose, le poltrone morbide, il bagliore blu di uno schermo e una totale assenza di pensieri nelle loro teste assonnate.</p>
+    
+    <p>Alcuni preferiscono altre forme di intrattenimento serale. Per contemplare il sole che declina, a volte basta chiudere gli occhi. È strano, ma magnifico. Chi l'ha provato, lo sa.</p>
+    
+    <p>Il vecchio, che viveva i suoi ultimi giorni da solo in un piccolo appartamento in una strada tranquilla fiancheggiata da pioppi, non lo sapeva soltanto; aveva un rapporto personale, quasi intimo, con il gioco sottile della luce serale. Lo chiamava l'adagio della sua vita che si spegneva.</p>
+    
+    <p>Negli ultimi anni, il vecchio aveva imparato ad amare questa pratica. Si sedeva in una comoda poltrona di fronte alla loggia aperta, in modo che tutto lo spettacolo dei colori celesti si offrisse alla sua vista. Uno spettacolo mozzafiato, ma il vecchio lo sapeva: bisogna aderire a una tecnica particolare che aveva sviluppato nel corso degli anni. Solo allora si rivelerà una bellezza diversa, la bellezza vera, legata all'esistenza eterna. Afferrare con la coscienza quella dimensione in cui si è simultaneamente qui e non qui — questa è l'essenza. Aveva eccelluto nelle sue meditazioni e non provava alcuna difficoltà a immergersi in questo mondo amato.</p>
+    
+    <p>Tutto iniziava con un flusso di pensieri misurato e senza scopo. Il vecchio lo sapeva: il fantastico tramonto color zenzero viene ogni giorno, qualunque cosa accada, e bussa alla sua finestra. Spargere colori nel cielo, invitandolo a visitare la sua mostra d'arte.</p>
+    
+    <p class="dialogue">"Dov'è l'artista che potrebbe riprodurre anche solo una frazione di queste sfumature magiche, di questi paesaggi terrestri mozzafiato?" si chiedeva con un pathos deliberato.</p>
+    <p class="dialogue">"Non c'è nessuno oltre a noi", si rispondeva da solo.</p>
+    
+    <p>Nell'arte di condurre dialoghi interiori e di pronunciare monologhi "nel nulla", il vecchio aveva raggiunto il culmine della maestria. Perché non c'era nessuno nella realtà con cui praticare la conversazione, a parte suo nipote. Il nipote amava molto suo nonno e lo visitava alla minima opportunità, ma le circostanze di una vita giovane e turbolenta assorbivano quasi tutto il suo tempo. Il nonno non se la prendeva e non avanzava pretese. Capiva che il "piccolo" doveva adattarsi al ritmo frenetico della vita, e lui stesso limitava i loro rari incontri a brevi scambi sulla salute, i successi e gli affari mondani. I consigli del vecchio erano di scarsa utilità nelle realtà moderne, e il ragazzo non era uno sciocco; stava costruendo la sua vita con successo e solidità. Il vecchio era soddisfatto, quindi cercava di non appesantire la testa del giovane con le preoccupazioni della vecchiaia, trovando un interlocutore nella propria coscienza.</p>
+    
+    <p>Oggi, avevano parlato un po' più a lungo del solito.</p>
+    <p class="dialogue">"Arseni!" disse il vecchio, fingendo un tono severo, alzando la mano destra con il palmo aperto per segnalare che era ora di separarsi.</p>
+    <p class="dialogue">"Alexander!" imitò il nipote con lo stesso tono, battendo leggermente il suo palmo contro quello di suo nonno.</p>
+    
+    <p>Avevano eseguito questo rituale giocoso da quando il nipote aveva mosso i primi passi in questo mondo. Il giovane abbracciò il vecchio per le spalle e corse a sbrigare le sue faccende, voltandosi dallo stipite della porta per guardare suo nonno seduto sulla poltrona. Esattamente come faceva la sua amata nonna quando lasciava la casa.</p>
+    
+    <p>Secondo il vecchio, la solitudine era una delle prove più serie per un essere umano, ma non lo spaventava più. Aveva capito da tempo che per proteggersi è importante amare qualcosa in questa vita. Altrimenti, il mondo non significa nulla, e la solitudine diventa l'autosufficienza dell'esistenza.</p>
+    
+    <p>E il vecchio amava. Amava suo nipote come l'unica persona cara tra tutti coloro a cui la sua vita era stata legata. Amava il tramonto come un vecchio, caro amico, un interlocutore che conosceva tutta la loro storia. Amava i pioppi che frusciavano con le loro foglie fuori dalla finestra, e la sua poltrona, che chiamava scherzosamente la sua astronave. Ma soprattutto, amava l'esistenza stessa in questo mondo, che a volte riusciva a osservare dall'esterno. Si sforzava di elevare questo amore per la vita a un livello in cui non si trasformasse in un attaccamento opprimente, rimanendo invece un mezzo per placare l'anima.</p>
+    
+    <p>Il vecchio era certo: la capacità di trovare gioia in questo stato testimoniava il più alto livello di distacco dall'appartenenza tribale. Difficilmente qualcuno poteva scalfire la sua convinzione che la solitudine per la solitudine fosse la misura suprema della spiritualità. Sapeva che lo spirito non è mai solo. È sempre in compagnia dei suoi angeli. Ed è sempre con colui che cerca la solitudine per comunicare con esso. Solo una persona senz'anima, schiava degli attaccamenti carnali, può essere veramente sola. Lo spazio spirituale è incompatibile con la solitudine.</p>
+    
+    <p class="dialogue">"La vera solitudine è l'assenza di spiritualità. Lo spirito è un rifugio dalla solitudine", constatava coraggiosamente tra sé, bloccando con questi dogmi ogni tentativo del pensiero di penetrare nell'abisso spaventoso della verità.</p>
+    
+    <p>Allo stesso tempo, il vecchio non trovava strano che fosse proprio la solitudine a permettergli di ricordare se stesso e di sentire la sua vera natura. In questo stato, diventa chiaro che sei venuto in questo mondo da solo e che lo lascerai da solo. E tutti i tuoi amici, parenti, vicini, colleghi e collaboratori, in sostanza, non hanno alcuna relazione diretta con te. Sono un'illusione. Proprio come tu lo sei per loro. Le essenze umane sono assolutamente solitarie, anche se siamo tutti una manifestazione privata di un'unica origine.</p>
+    
+    <p class="dialogue">"Sarà così in tutti i mondi, in tutti gli spazi e le dimensioni", ragionava il vecchio. "Non possiamo essere insieme, perché diventiamo immediatamente uno. La nostra individualità si dissolve nella fonte primordiale, e passiamo a un altro stato. Tutte le informazioni che portiamo con noi si fondono nel volume comune e acquisiscono un nuovo status e scopo. In questo oceano colossale, nessuno potrà mai pescare una goccia microscopica di memoria del nostro soggiorno sulla Terra. A un tale livello di dimensione, difficilmente sarà necessaria a qualcuno. Questo è tutto. Ci sei solo tu e l'eternità."</p>
+    
+    <p>Con tali semplici trucchi filosofici, il vecchio proteggeva il suo mondo interiore dall'espansione di una malinconia insensata, che tuttavia temeva da qualche parte nel profondo, oltre il dominio della ragione. E ci riusciva. O meglio, gli era concesso, come aveva iniziato a sospettare ultimamente.</p>
+    
+    <p>Credeva che nei giorni speciali fosse protetto dalle fate. A volte le vedeva, sentiva la loro presenza. Piccoli esseri angelici in forma di donne. Assomigliavano a Pollicina in abiti bianchi come la neve, con minuscole corone d'oro e d'argento nei riccioli biondi. I loro preziosi ornamenti erano intrecciati con raggi di sole e di luna. Risiedevano in bozzoli di energia divina che scintillava di tutti i colori dell'arcobaleno. Erano così tante che ronzavano intorno alla testa del vecchio come lucciole in una radura forestale in una calda notte d'estate, creando per lui un paradiso in terra. Il vecchio sentiva il loro canto, vedeva i loro sorrisi e si sentiva come un compagno incredibilmente goffo a cui, per volontà dell'Onnipotente, era stato dato il dono più lussuoso di questa vita: un mondo vero, un regno di amore puro e bellezza assoluta.</p>
+    
+    <p class="dialogue">"Piccole operaie, chi le manda?" si chiedeva.</p>
+    <p class="dialogue">"Giorno dopo giorno, si assicurano che io non perda la capacità di contemplare, ascoltare, sentire e immaginare il grande mistero della vita, finché piace a Dio. Nessuna entità o sofferenza terrestre può portare via questo dono divino. Meritiamo questo onore? Non spetta a noi giudicare. Questa distribuzione non segue le regole mondane, e la giustizia umana non ha senso in questo gioco", meditava l'amante delle veglie serali nella sua sedia a dondolo.</p>
+    
+    <p>E così oggi, dopo la partenza di suo nipote, il vecchio, non sentendo alcun disagio per l'assenza di persone nel suo piccolo mondo, rimase solo con il suo eterno interlocutore dal viso di fuoco. Quest'ultimo aspettava pazientemente la sua ora fuori dalla finestra, e il vecchio poteva già sentire il tintinnio di minuscole campanelle delle sue premurose guardiane.</p>
+    
+    <p class="dialogue">"Un vernissage di colori celesti!" esclamò, osservando il gioco dei raggi del sole nel cielo che si oscurava. "Tutto sarà così, anche quando lasceremo queste case e questo mondo, e la finestra non sarà più nostra. E bisognava nascere solo per vedere tutto questo e morire. Non è uno scherzo di Dio, non è il più grande dei paradossi! Anche se, chi altro lo vedrà oltre a noi, e chi lo apprezzerà? Si insinua il pensiero che il padrone dei criteri di bellezza sia colui che guarda questo mondo attraverso i nostri occhi. Colui che ha bisogno di tutto questo. Ma perché ne abbiamo bisogno? Siamo nati, abbiamo guardato e siamo morti, eppure siamo riusciti a valutare cosa è bello e cosa no. È frivolo e incomprensibile. Guarda la Terra dalla Luna o da Marte: non ci sono persone, città, civiltà. E se l'umanità fosse solo una muffa sul corpo della Terra e un giorno scomparisse? Non ci sarà umanità, punto. Cosa cambierà nell'Universo? Niente. Ci saranno la Terra, la Luna, il Sole, la Via Lattea, e il tramonto continuerà a selezionare i suoi colori. Quindi, nessuno vedrà nulla e nessuno apprezzerà nulla?"</p>
+    
+    <p>In questa fase del ragionamento, il vecchio si avvicinava sempre alla stessa linea: non c'è logica e non c'è senso all'esistenza nel mondo se, oltre agli umani, non c'è nessuno a godere della bellezza.</p>
+    
+    <p class="dialogue">"E se la vita non avesse senso?" pensava il vecchio.</p>
+    
+    <p>Nessuno scopo. È impossibile da credere. È impossibile da immaginare. Perché allora risulta che non c'è né ragione né spirito, e tutto ciò che facciamo è solo un trambusto insensato organizzato dalla logica del moto browniano. Pensiamo di lavorare spiritualmente, adempiendo al compito del Creatore, ma in realtà non c'è compito e non c'è Creatore. E il nostro lavoro non è più prezioso o spirituale del lavoro delle formiche che costruiscono un formicaio o delle api che raccolgono il miele. Ad oggi, non c'è risposta alla domanda sul perché l'Universo esista e perché l'uomo esista. Esistono a causa di una miscela caotica di sostanze. Anche solo pensarci è pesante e spaventoso. La morte si rivela essere una cosa divertente e piacevole sullo sfondo dell'insensatezza dell'esistenza.</p>
+    
+    <p>Se la logica e il senso esistono, sono irraggiungibili per l'uomo, e dietro di essi deve inevitabilmente ergersi un grande Spirito. Che scala di grandezze è questa?! Incomprensibile. Qualcuno guarda ancora questo mondo attraverso i nostri occhi dall'interno, non dall'esterno, come sembra sempre a prima vista. Anche se, no. Molto probabilmente, né "fuori" né "dentro", ma c'è solo un tuffo nell'infinito e la sua presa in giro delle nostre grandezze, meditava il vecchio, accomodandosi più comodamente nella sua poltrona preferita.</p>
+    
+    <p>Il vecchio era nato in questo appartamento. La sua infanzia, la sua giovinezza e la sua adolescenza si erano svolte qui. Tutte le assenze da questa dimora erano temporanee, legate allo studio, al lavoro o alla carriera, ma tornava sempre nella casa dei suoi antenati. Gli anni erano passati, la città era cambiata, le persone erano cambiate, ma il suo spazio vitale era rimasto lo stesso. Solo il tramonto furbo e obliquo bussava ora alla finestra della camera da letto. Non poteva più farsi strada attraverso le giungle di cemento che si erano innalzate verso il cielo dove avvenivano i loro incontri in precedenza. Ma, facendo una deviazione, riusciva ancora a schizzare una manciata di luce dorata in questo piccolo mondo e a concedere alcuni momenti di essere irrazionale.</p>
+    
+    <p>Oggi, era tinto con i colori del misticismo cristiano e risuonava al suono della "Liturgia" di Rachmaninov. Il vecchio ricorreva al mistero di questo accompagnamento musicale nei giorni speciali in cui la sua anima era incline ad esso. Era attratto dallo spazio della fede pura, il regno dello spirito raffinato. Lo percepiva come qualcosa di vicino alla dimora dei serafini, dei cherubini e dei troni. Qui si poteva sentire la presenza del supremo ierarca dell'universo. Congelati e inchinatevi in tremante riverenza. E se il tuo spirito è turbato dalle preoccupazioni mondane, non muoverti da nessuna parte. Una sostanza appesantita dall'umano non è osservabile in tali grandezze. Scomparirai senza produrre nemmeno il più piccolo bagliore, senza lasciare nemmeno un odore dietro di te. Ma se lo spirito è sereno e puro, sarai accolto nel regno del settimo cielo.</p>
+    
+    <p>Gradualmente, tutti i pensieri persero la loro rilevanza nella testa del vecchio. Scivolò in un altro mondo, uno in cui la mente non comanda, ma gioca il ruolo di un osservatore entusiasta.</p>
+    
+    <p>Le sue palpebre erano leggermente abbassate, e attraverso i bagliori arancioni emergevano le immagini più inaspettate. Forse erano miraggi, ma la loro coincidenza con la realtà era sbalorditiva. Il caleidoscopio delle visioni serali assomigliava a un flusso rapido e non era soggetto agli sforzi della volontà. Era un modo magnifico per immergersi nell'aroma sconsiderato di un'altra vita e sentirsi privi dell'esperienza degli anni vissuti, dell'appartenenza a una civiltà tecnocratica o degli attaccamenti ai rappresentanti della società. Un'opportunità esclusiva di vagare per le strade di città mezzo distrutte dal tempo, di spintonarsi nei mercati locali millenari, di guardare negli occhi di una bellezza dalla pelle scura e di vedere in essi il mondo magico di un popolo saggio. E la sera, di avventurarsi nella capanna di uno sciamano locale e, mescolando ritmicamente i tizzoni nel focolare, parlare con lui, senza pronunciare una parola, dei grandi misteri dell'Universo, delle belle civiltà, degli uomini simili a dei, della verità e della menzogna.</p>
+    
+    <p>Il vecchio lo sapeva: non appena si fonde tutto il proprio essere in un angolo unico dell'esistenza, il sole serale trasporta già la coscienza in altri luoghi. Ultimamente, si ritrovava spesso nelle strade di una piccola città dell'America Latina. Sembrava che la città si trovasse sulle isole di Trinidad e Tobago. Da dove lo avrebbe saputo? Il vecchio non si era mai interessato prima a questa nazione insulare, ma nomi di isole, città, strade, mercati, nomi di persone e immagini del tutto reali della vita insulare emergevano ostinatamente nella sua testa chissà da dove.</p>
+    
+    <p>Nella maggior parte dei casi, si limitava alla posizione di un osservatore esterno. Ma a volte, come oggi, si ritrovava improvvisamente nel centro stesso della città, sopra la quale aleggiavano nuvole basse. L'immagine era vista da un punto tra il cielo e la terra. E, come sempre in tali casi, non era solo. Infallibilmente, la stessa compagna era con lui in questi luoghi: una giovane, allegra e graziosa ragazza creola. Il vecchio sentiva un legame inspiegabile con questa creatura piena di gioia. Non era in grado di districare i suoi sentimenti, anche se li conosceva, comprendendo questi sentimenti come qualcosa acquisito nella sua stessa esperienza. Ma dove, quando e con chi questa esperienza fosse stata acquisita rimaneva nascosto dietro un denso velo di amnesia.</p>
+    
+    <p>Oggi era esattamente un caso del genere. Oggi, il sole serale gli offriva tutto il lusso delle sue possibilità illimitate, gettando davanti al suo sguardo interiore spazi, tempi, eventi e immagini, come dadi che scacciano dalla testa, con le loro combinazioni trascendenti, tutte le nozioni familiari di regolarità.</p>
+    
+    <p>Una giornata ordinaria si apriva alla sua visione interiore. Nelle strade e nelle piazze, un commercio vivace di ninnoli locali ed esotici; musicisti e giullari guadagnano soldi; bande di turisti, chiacchierando eccitati, volteggiano vivacemente da bancarella a bancarella, da vetrina a vetrina; i cittadini che passeggiano contemplano tutto ciò con sorrisi generosi sul viso. Il vecchio ricorda se stesso, conosce la sua età, la sua vita nel centro stesso della Russia e il suo nome. Ma allo stesso tempo, si sente giovane e bello. La ragazza creola lo ama, e lui la apprezza come l'unica cosa che possiede. Le ha comprato un piccolo gioiello da una vecchia venditrice, e la gioia di Dominica non conosce limiti.</p>
+    
+    <p>Da dove conoscesse il suo nome, il vecchio non lo sapeva e non poteva in alcun modo definire o delineare il suo aspetto per se stesso. Sapeva solo che era una bellezza in abiti leggeri e vivaci, che era allegra, piena di vita, e che lo chiamava in modo comico e commovente "Alessandro". Conosceva sempre il suo profumo — che fosse un vecchio in poltrona o il suo giovane compagno — ma non poteva descriverlo. Capiva solo che era il profumo di un fiore che aveva visto una volta e ora dimenticato. Il sentimento per questa bellezza latino-americana lo gettava in una confusione totale. Infatti, non è strano provare tenerezza per una giovane ragazza come per la propria figlia, ed essere simultaneamente appassionatamente innamorato di lei come di una donna, come di un oggetto di desiderio? A volte lo deliziava con la sua ingenuità, come il figlio di un genitore; a volte lo stupiva con la saggezza trascendente delle sue parole e azioni. Il vecchio non è mai riuscito a capire chi fosse per lui: una bambina o un'amata. Ma con lei stava bene.</p>
+    
+    <p>Solo un istante, e sono vicino a una piccola e pittoresca cascata situata nella giungla poco profonda. Gocce d'acqua perlate spruzzano i loro volti; attraverso le chiome di potenti palme, il sole splende allo zenit. Una fontana magica di raggi di sole e gocce di cristallo in una ciotola di marmo bianco neve. La sua forma è un petalo con una goccia di rugiada trasparente all'interno. Non si può vedere l'acqua, non importa quanto a lungo si guardi, tanto è trasparente e pura. Si può solo godere del gioco dei raggi del sole sul fondo di marmo e delle curve sorprendenti dello spazio. Il cuore è pieno di un senso di appartenenza all'eternità. Come se fosse tornato nel luogo che aveva lasciato e dove aveva vagato a lungo, avendo perso la via del ritorno. Dominica ha appoggiato la testa sulla sua spalla ed è caduta in pensiero per un istante. Su cosa? Non lo dirà. Riderà solo allegramente in risposta alla domanda e lo tirerà per le mani, invitandolo a farla roteare in una danza.</p>
+    
+    <p>La serratura della porta ha scattato. La coscienza ha lasciato con paura il mondo virtuale in cui aveva intenzione di stabilirsi per un po'. Colei con cui la sua vita era legata era tornata a casa.</p>
+    
+    <p>Si erano incontrati al matrimonio di qualcun altro. La giovane creatura era finita nell'orbita di un seduttore incallito che, come si è scoperto in seguito, idolatrava fin dai tempi della scuola. L'idolo delle ragazze locali e delle bellezze sensuali non sapeva nemmeno dei sospiri segreti della sua nuova passione e giocava languidamente con l'orecchino d'oro nel suo piccolo orecchio con le labbra, sentendo come una bestia il tremito del giovane corpo sodo che gli era stato consegnato per il divertimento serale.</p>
+    
+    <p>Da quella sera o quella notte, questa creatura straordinaria non lasciava di un passo il suo conquistatore. Il bagordone si schiantava in un bar locale con la sua compagnia — la ragazza era invariabilmente nelle vicinanze. Il giovane misurava la sua forza nelle strade della città con altri teppisti — la passione lo aiutava a prendere il sopravvento sull'avversario con le sue urla e strilli. Il giovane perdigiorno prendeva il sole sulla spiaggia della città — il giovane e grazioso corpo della sua nuova compagna si stabiliva nelle vicinanze. Il Don Giovanni locale incontrava le sue languide ammiratrici — la passione si ritirava discretamente nell'ombra.</p>
+    
+    <p>Di tanto in tanto, il bagordone riprendeva i sensi e guardava con gli occhi sbarrati per la sorpresa la giovane e graziosa creatura che si era attaccata in modo inaspettato e strano all'orlo del suo destino.</p>
+    <p class="dialogue">"Che sia", pensava, scacciando una sensazione di inquietudine interiore leggermente appiccicosa e non del tutto comprensibile. "Non ci sono obblighi, ed è improbabile che appariranno."</p>
+    
+    <p>Il vecchio ricordava questo periodo della sua vita, provando una gioia irresistibile dell'anima. Gli sembrava che tutto questo fosse il bel riflesso di una vita sconosciuta, non della sua vita. Sogni blu in un silenzio ondulato. Ricordava tutto nei minimi dettagli: il respiro caldo dei sentimenti reciproci; l'ardore dei giovani cuori e la profondità vellutata degli occhi scuri; l'umidità morbida e il profumo di caramello delle labbra di ragazza non baciate; il brivido eccitante dei giovani corpi teneri e il tremore timido dei contatti.</p>
+    
+    <p>Un'epoca felice e spensierata. Ma un bel giorno, la bestia libera ha sentito che tutto era cambiato. Cambiato in modo catastrofico! Una nuova vita si era avvicinata, la vita in cui è apparso l'attaccamento. Tutto ciò che era legato alla giovane creatura che lo seguiva incessantemente ora preoccupava il bagordone. Ha iniziato a sentire ansia per il destino della fragile creatura e ha capito che assicurare il futuro senza nuvole di questa piccola zanzara spettava a lui.</p>
+    
+    <p>Il punto di svolta è arrivato quando stavano celebrando il compleanno di un amico in una compagnia rumorosa in un costoso ristorante in una città vicina. La serata si è rivelata romantica. Un'atmosfera piacevole, musica leggera e vino corposo hanno fatto il loro lavoro. Gli amici avevano da tempo lasciato il locale, accordandosi per incontrarsi sul lungomare, ma loro continuavano a girare e girare nella danza, interrompendosi a vicenda con gli inviti. La coppia brillava di troppa felicità e, come spesso accade in tali casi, ha suscitato una nera invidia nell'ambiente del ristorante. I meridionali alticci al tavolo accanto fissavano troppo apertamente la giovane e graziosa ragazza, e in una delle brevi pause tra le danze, hanno inviato il più sfacciato e insolente di loro con un invito a ballare con loro.</p>
+    
+    <p>Il rifiuto ha fatto infuriare la compagnia. I sorrisi cinici e gli schiocchi sono stati sostituiti da un gorgogliare eccitato in un gergo grossolano, farcito di imprecazioni russe storpiate. Un tale comportamento non è rimasto senza risposta; l'atmosfera si è surriscaldata e l'aria puzzava di sangue. Sono usciti in strada. Era solo con la sua ragazza contro tre uomini adulti di nazionalità indeterminata. E anche in questa proporzione, il provocatore sfacciato si nascondeva dietro un coltello, agitandolo, urlando e sputando saliva.</p>
+    
+    <p>Se solo sapessero con chi avevano a che fare. Colui che sopravviveva nelle strade delle piccole città provinciali russe era più terrificante di qualsiasi teppista delle forze speciali addestrato, capace, se necessario, di divorare non solo un ratto o una lucertola, ma anche il fegato del suo prossimo per raggiungere il suo obiettivo. In tali momenti, l'eccitazione scompariva senza lasciare traccia, e uno stato di ferocia a sangue freddo si impadroniva del compagno goffo e bonario che non aveva mai offeso una mosca in vita sua. Un acuto senso di giustizia e un'opposizione implacabile al male formavano la base del suo giovane carattere.</p>
+    
+    <p>Coprendo il cuore con la mano sinistra, il ragazzo, con gli occhi che brillavano di un orrore opaco e un sorriso gelido sul viso, è avanzato dritto sul coltello sotto l'urlo straziante della sua compagna. Che fosse per orrore o per malvagità traboccante, il provocatore ha colpito. La difesa era impostata correttamente: il meridionale arrabbiato ha colpito sotto l'espirazione, direttamente al cuore. Il coltello ha colpito il braccio tra il gomito e il polso, trapassandolo da parte a parte, ed è rimasto lì, perché in quel momento un terribile e pesante come un martello gancio destro è atterrato sulla testa del discendente turco. Un devastante gancio rotante. Il ragazzo non aveva mai colpito così, e nessuno, né nelle risse di strada, né tanto meno nei match da campionato sul ring. Nel suo pugno era stretto un pesante mazzo di chiavi di casa: l'unica arma con cui intendeva difendersi dai nuovi arrivati sfacciati.</p>
+    
+    <p>Le gambe del provocatore sono volate sopra la sua testa; si è piegato in due e si è schiantato con il cranio sull'asfalto con il rumore di una noce che si rompe sotto un colpo di martello. Il povero diavolo si è allungato e si è zittito. Le sue condizioni erano pessime, se non del tutto disperate. Questo era evidente. Il ragazzo ha strappato il coltello dal suo braccio. Il sangue è sgorgato come una fontana, inzuppando la sua camicia bianca e il marciapiede. I suoi occhi non vedevano nessuno se non i teppisti abbronzati e sbalorditi, che hanno istantaneamente realizzato l'assoluta inutilità dei coltellini nelle loro mani, di cui ora non sapevano cosa fare. Il ragazzo, coperto di sangue, con un sorriso ridicolo di un fantasma sinistro congelato sul viso, si è avventato su di loro, stringendo il loro stesso coltello nel pugno. Si è avventato come un bull terrier, incapace di rinunciare a una missione di combattimento. I meridionali sono saltati nei cespugli con tali balzi che difficilmente qualcosa di vivo avrebbe potuto raggiungerli.</p>
+    
+    <p>La gente è fuoriuscita dal ristorante. Il provocatore, che mostrava segni di vita, è stato caricato in un'ambulanza. La ragazza, gemendo piano, ha bendato il braccio perforato del ragazzo con un fazzoletto, mentre lui la guardava con occhi folli e sorrideva di un sorriso beato, o per la perdita di sangue o per essersi ripreso dallo stress vissuto.</p>
+    
+    <p>In quel momento, la coppia felice ha realized che da ora in poi, erano due in questo mondo.</p>
+    
+    <p>Il matrimonio è stato grandioso e allegro. Gli amici hanno accompagnato il loro compagno di battaglia nella vita adulta, rendendosi conto con rassegnazione del crollo del loro piccolo mondo da scapolo.</p>
+    <p class="dialogue">"Dove siete ora, amici e amiche onesti e devoti? Vi ricordate della fraternità disperata?" si rivolgeva il vecchio al silenzio.</p>
+    <p class="dialogue">"Dove sono i jeans strappati e la maglietta con la scritta fatta a mano 'Stay with me only one night'?" chiedeva all'eternità, scoprendo con sorpresa che il mattino della giovinezza era ormai passato. La profonda vecchiaia si lisciava le piume fuori, ma tutte le sensazioni rimanevano nella loro forza primordiale. In un modo tale che non è necessaria la carne per rivivere l'acutezza dei piaceri passati.</p>
+    <p class="dialogue">"Incomprensibile, Signore, è la Tua creazione", sussurravano le labbra del vecchio.</p>
+    
+    <p>Era incredibile: bastava immergersi profondamente in un piccolo periodo della vita passata, concentrarsi su questo granello di sabbia infinitesimale nello spazio dell'aldilà, perché un mondo lontano ma familiare si aprisse in tutta la sua infinità di eventi e sensazioni.</p>
+    <p class="dialogue">"Un altro dei doni magici che non ci è dato di comprendere, ma solo di accettare e di cui godere", constatava.</p>
+    
+    <p>Dopotutto, gli eventi ricordati avevano più di mezzo secolo! La lunghezza di una vita umana. Aveva circa vent'anni allora...</p>
+    
+    <p>Un anno dopo il matrimonio, la giovane famiglia ha iniziato a sentire il bisogno di sfuggire allo stile di vita patriarcale della provincia e si è trasferita in un grande centro industriale per farsi strada verso un futuro luminoso. Il bagordone rinsavito è andato a conquistare il mondo per la felicità della sua piccola famiglia.</p>
+    
+    <p>Maria ha lasciato le borse nel corridoio e, come sempre ultimamente, si è seduta nella poltrona di fronte a lui.</p>
+    <p class="dialogue">"Ho comprato una spalla d'agnello, la cucino?"</p>
+    <p class="dialogue">"Stufala, come sai fare tu."</p>
+    <p class="dialogue">"Va bene. Ho anche preso una bottiglia di Saperavi."</p>
+    <p class="dialogue">"Brava ragazza!"</p>
+    
+    <p>Maria è andata in cucina, da dove presto hanno iniziato a emanare gli odori e i suoni familiari. Una scena di mezzo secolo fa è balenata nella sua memoria, quando erano una giovane coppia intelligente che acquisiva il gusto per una vita familiare felice. L'università alle spalle, il figlio era andato a scuola e iniziava una vita calma e misurata. Lui scriveva un articolo scientifico, lei cucinava la cena in cucina, producendo con le sue attività culinarie una massa di appetitosi gorgoglii, sfrigolii e odori esotici. Era impossibile rimanere seduti alla scrivania sotto l'assalto di suoni e odori così allettanti. La scienza perdeva nella lotta competitiva contro la tentazione culinaria.</p>
+    
+    <p class="dialogue">"Cotoletta fritta con cipolle!" ruggiva scherzosamente, irrompendo in cucina e inspirando avidamente attraverso le narici dilatate l'aroma del piatto in cottura. "Il mio naso entra in uno stato di erezione!"</p>
+    <p class="dialogue">"Solo il naso?" diceva lei con una delusione giocosa, incurvando in modo comico gli angoli delle labbra, voltando le spalle ai fornelli.</p>
+    
+    <p>Questo era il momento più sconsiderato della loro relazione. Si avvicinava a lei molto da vicino, lei inclinava leggermente il viso arrossato all'indietro e lo guardava con uno sguardo folle. Non è mai riuscito a cogliere il focus di quello sguardo, anche se si rendeva conto che lei lo guardava dritto negli occhi. Non riusciva a capire come si potesse guardare con un occhio in basso, l'altro in alto e entrambi contemporaneamente in direzioni diverse. E lei probabilmente pensava la stessa cosa del suo sguardo, ma si guardavano comunque l'un l'altro. Era uno scambio di sguardi di follia sessuale; una passione giovane, selvaggia, sfrenata e reciproca.</p>
+    <p class="dialogue">"Non solo", ruggiva scherzosamente in risposta, sentendo note terrificanti di una leggera ferocia primordiale apparire nella sua voce.</p>
+    
+    <p>Queste note la facevano tremare, la investivano con un'onda calda, distruggendo ogni resistenza. Lei si scioglieva letteralmente tra le sue braccia, perdendo la sua definizione. Era consumata da un solo desiderio: diventare una forma che lo contenesse come tutto il suo contenuto.</p>
+    
+    <p>Tutti i piani culinari sono falliti con un fracasso. E tuttavia, prima che lui, in un impeto folle, la raccogliesse e la trascinasse in camera da letto, ringhiando come un feroce predatore soddisfatto della sua preda, lei è riuscita a coprire la porta del forno con il piede e a chiudere la valvola del fornello a gas, tastandola con la mano senza staccare le labbra dal bacio prolungato.</p>
+    <p class="dialogue">"Da dove prende la ragazza di ieri una tale presa pragmatica e un'esecuzione virtuosa delle sciocchezze domestiche?!" si meravigliava.</p>
+    
+    <p>Tuttavia, sarebbe presto caduto in uno stupore ancora maggiore quando il letto veniva messo sottosopra sotto l'assalto della frenesia della fantasia sessuale di due giovani animali, impazziti di passione.</p>
+    
+    <p>Il vecchio è tornato in sé, ha guardato fuori dalla finestra. Il sole era finalmente rotolato sotto l'orizzonte, lasciando nel cielo un bagliore appena percettibile dell'antica grandezza. La notte si avvicinava.</p>
+    
+    <p class="dialogue">"Dopo immersioni serie, il cervello diventa vuoto e freddo come una casa abbandonata", borbottava il vecchio tra sé. "Non c'è niente in esso tranne polvere e ragnatele negli angoli, e piccole paure sbirciano dalle fessure come scarafaggi. Non come la coscienza che si crogiola nel relax e nel comfort del sole serale. Tutto in essa scintilla di calore vivente e scintilla di un arcobaleno. È qui che nascono e svaniscono gli universi, che i soli si accendono, che nani multicolori vagano tra i buchi neri, che galassie sconosciute scintillano. È qui che tutte le dimensioni si mescolano, che si intraprendono i viaggi più inimmaginabili, che si raggiungono conoscenze trascendentali", pensava.</p>
+    
+    <p>Le sue tempie e la nuca gli facevano male. La coscienza si riempiva di un flusso di parole: parole dure, sarcastiche, biliari, gettate nel vuoto come una sfida, come un'accusa contro qualcuno di sconosciuto e per qualcosa di sconosciuto. Non c'era risentimento, solo fastidio che non ci fosse nessuno nelle vicinanze che, insieme a lui, avesse conosciuto e amato il mondo scomparso.</p>
+    
+    <p class="dialogue">"La magia dei ricordi ti copre come una nuvola celeste, arrivando non invitata e chissà da dove. E se ne va, senza chiedere o spiegare. All'anima stupita rimane solo un aroma appena percettibile del vero senso dell'esistenza. È inutile indignarsi o pregare, ridere o piangere. C'è solo la possibilità di guardare negli occhi della propria essenza e di scoprire lì la solitudine. Una solitudine infinita, terrificante, che tenta la morte. Dio l'ha vista sulla Croce, e ora noi la viviamo lasciando il mondo. Questa aura risveglia nell'uomo il ricordo di un viaggiatore cosmico, gettato nel mondo dalla volontà casuale dell'eternità. La signora dominante non rinnega i suoi figli e chiama, chiama, chiama... Il tempo verrà per tutti. Lo sapremo quando capiremo che la magia di questa vita ci ha lasciati per sempre. Ci perdiamo inevitabilmente nell'infinito. Dio dalla Croce dice: 'Affrettatevi a godere dell'amore gli uni per gli altri.' Questo è l'unico vero tesoro di questa valle di lacrime terrestre. Non fate tardi", parole sconosciute pulsavano nella testa del vecchio.</p>
+    
+    <p>Improvvisamente, un sentimento incomprensibile gli ha stretto il cuore. I ricordi sono sbiaditi e sono scomparsi completamente. Il dolore è arrivato. Dolore lancinante di perdita e solitudine nel suo grado più estremo, il grado in cui la difesa filosofica è impotente. In questa fase, le piccole campanelle non tintinnano più vicino alle orecchie, le loro incantevoli proprietarie non volteggiano più intorno alla testa. Le narici non catturano più l'aroma più sottile della presenza delle piccole incantatrici. Era chiaro: il focolare del mondo delle fiabe si era spento. È diventato freddo in questo angolo un tempo accogliente e caldo dell'universo, e vuoto.</p>
+    
+    <p>Il vecchio ha capito: non c'era nessuno nella stanza tranne lui. E non c'era nessuno in questo mondo tranne lui. C'era solo il sole che declinava e la solitudine infinita, terrificante, che spaventava con la morte. La porta non si apriva, e Maria non veniva. Era solo una visione che osservava da vent'anni, da quando aveva perso la sua compagna ed era rimasto solo in un mondo che era per due. Ora tutto il respiro apparteneva solo a lui, e questo respiro premeva, riempiva il suo petto e la sua testa, causando spasmi di soffocamento e mal di testa insopportabili.</p>
+    
+    <p>Improvvisamente, qualcosa è esploso con un suono sordo nella sua testa, cospargendo lo spazio della coscienza di schizzi di luce brillante, e il dolore è passato...</p>
+    
+    <p>Il vecchio era ancora vivo quando il nipote, insieme all'agente di polizia di quartiere e a un'equipe di ambulanza, ha fatto irruzione nell'appartamento, sfondando la porta. Guardava il mondo con occhi vitrei, le sue labbra erano congelate nel tentativo di pronunciare una parola. Il nipote si è ricordato: il nonno storcereva le labbra in quel modo quando pronunciava il nome della nonna in un modo particolare, come nessun altro. Ha capito tutto... e, ingoiando i singhiozzi, ha completato la parola per il vecchio, guardando nei suoi occhi che si raffreddavano:</p>
+    <p class="dialogue">"Maria... Maria... Maria..."</p>
+    
+    <p>L'ammiratore del sole serale è morto, come se fosse andato a cercare la sua ragazza in mondi lontani e infiniti.</p>
+  </div>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="novella-body">
+    <p>Dominica è nata vent'anni fa nella città di San Fernando nella famiglia di un militare in pensione. È cresciuta allegra e intelligente, adorava i suoi genitori e sognava di diventare un'insegnante. La sua storia d'amore con un giovane calciatore venezuelano, Juanito, che visitava spesso i parenti nella loro città, è durata poco più di un anno. Le cose si dirigevano verso un matrimonio. Erano considerati una coppia felice, ma alla felicità non era destinato di realizzarsi. Juanito è morto tragicamente durante un grande scontro di tifosi di calcio in una partita in trasferta.</p>
+    
+    <p>La ragazza ha sofferto immensamente. Ha pianto tutte le lacrime che aveva, ha maledetto il cielo per averle portato via ciò che aveva di più caro. È caduta in una profonda depressione, restando a letto per giorni, non uscendo di casa e non ricevendo amici e conoscenti comprensivi. È stato il primo colpo del destino per un essere che non aveva in alcun modo meritato un tale colpo. Solo i suoi genitori hanno trovato parole di conforto per lei, hanno trattenuto i suoi slanci di disperazione e, gradualmente, con la loro pazienza e attenzione infinite, hanno riportato la sofferente alla vita. Non potevano nemmeno sopportare l'idea che la loro missione non sarebbe stata coronata da successo, perché Dominica portava un bambino sotto il cuore...</p>
+    
+    <p>Presto, lei stessa ha realized l'entità dell'evento imminente, e il dolore per la perdita del suo amato si è attenuato, lasciando il posto a un insolito senso di ansia per la vita del piccolo essere invisibile, che si manifestava sempre di più e in modo più realistico con tutti i sintomi noti.</p>
+    
+    <p>La gravidanza è progredita senza anomalie. Dominica sognava un bambino di nome Juanito, che sarebbe presto venuto al mondo. L'unica cosa che la preoccupava leggermente e la faceva cadere in uno stato di riflessione era un sogno strano e regolare di un vecchio seduto al tramonto con gli occhi chiusi in una sedia a dondolo davanti a un balcone. Aveva visto questo vecchio per tutto il tempo di cui poteva ricordare. Si era abituata a lui, ai suoi sentimenti per questa persona, tanto più che non erano stati così invadenti come ultimamente. Si meravigliava dei bei sogni che si scioglievano senza lasciare traccia immediatamente al risveglio.</p>
+    
+    <p>Ma ultimamente, i sogni erano diventati persistenti e così reali che Dominica, al risveglio, a volte confondeva il sogno con la realtà. Questo vecchio nella poltrona era qualcuno di molto vicino a lei. Sentiva uno strano amore per lui, non nemmeno l'amore stesso, ma qualcosa di simile a un ricordo di un amore antico. Quando erano insieme, il vecchio era giovane e bello, ma sapeva che era quello stesso vecchio nella poltrona che aveva visto per tutta la sua vita. E conosceva questa città sconosciuta, questa strada con i pioppi, questa casa e l'appartamento accogliente in cui tutto le era familiare fino al minimo dettaglio. Da dove lo sapesse rimaneva poco chiaro, ma sentiva questo piccolo mondo come familiare e come suo.</p>
+    
+    <p>Il parto è stato difficile, richiedendo un intervento chirurgico. Sotto anestesia, Dominica ha improvvisamente visto il vecchio su una barella medica circondato da medici e da un giovane che gli assomigliava in qualche modo. Questo giovane ha pronunciato una parola che l'ha fatta tremare. La stava chiamando! Lei specificamente, anche se pronunciava un nome diverso. Il nome che, per qualche motivo, le era sempre piaciuto così tanto: Maria!</p>
+    
+    <p>I medici che circondavano il vecchio hanno improvvisamente bloccato la vista su di lui e le hanno presentato un bambino, un maschio. Dominica si è svegliata. Medici sorridenti in camici blu stavano davanti a lei. Uno di loro teneva in braccio un neonato, il suo bambino, lo sapeva. Il bambino ha pianto. Ha allungato le mani verso di lui e si è improvvisamente ricordata...</p>
+    
+    <p class="dialogue">"Alessandro!"</p>
+    
+    <p>Il suo bambino si chiama Alessandro!</p>
+    
+    <p style="text-align: right; margin-top: 2rem; font-style: italic; color: var(--text-muted);">1999</p>
+  </div>
+
+  <div class="lang-switcher">
+    <a href="/preview/last-ray-novella.html">🇷🇺 Читать по-Русски</a>
+    <a href="/preview/last-ray-novella-en.html">🇬🇧 Read in English</a>
+    <a href="/preview/last-ray-novella-de.html">🇩🇪 Auf Deutsch lesen</a>
+    <a href="/preview/last-ray-novella-fr.html">🇫🇷 Lire en français</a>
+  </div>
+
+  <div class="back-to-collection">
+    <a href="/preview/last-ray-it.html">← Torna alla collezione</a>
+  </div>
+
+  <div class="preview-footer">
+    © 2026 Glen Marso. Tutti i diritti riservati.<br>
+    Dalla collezione "L'Ultimo Raggio".
+  </div>
+
+</div>
+
+<script>
+  const box = document.getElementById('stars');
+  for (let i = 0; i < 120; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    const size = Math.random() * 3 + 1;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;
+    box.appendChild(s);
+  }
+  document.addEventListener('contextmenu',e=>{e.preventDefault();return false;});
+  document.addEventListener('keydown',e=>{
+    if(e.ctrlKey&&['c','u','s','a','p'].includes(e.key.toLowerCase())){e.preventDefault();return false;}
+    if(e.key==='F12'){e.preventDefault();return false;}
+    if(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key)){e.preventDefault();return false;}
+  });
+  document.addEventListener('dragstart',e=>{e.preventDefault();return false;});
+  document.addEventListener('copy',e=>{
+    e.preventDefault();
+    const cr='\n\n© Glen Marso, 2026. Fonte: glenmarso.com/';
+    if(e.clipboardData){e.clipboardData.setData('text/plain',(window.getSelection().toString()||'')+cr);}
+  });
+</script>
+</body>
+</html>
